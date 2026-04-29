@@ -1,0 +1,772 @@
+{
+    "meta": {
+        "title": "Ad Networks Directory",
+        "description": "Comprehensive directory of 100+ ad networks for publishers and advertisers",
+        "lastUpdated": "2026-02-24",
+        "source": "https://monetizedev.com/ad-networks",
+        "totalNetworks": 100,
+        "totalCategories": 25
+    },
+    "directory": {
+        "general-publisher-advertiser-networks": {
+            "category_name": "Top Publisher & Advertiser Networks",
+            "providers": [
+                "Google AdSense",
+                "AdMob",
+                "Adcash",
+                "Adsterra",
+                "Publift"
+            ]
+        },
+        "performance-based-networks": {
+            "affiliate-ads-networks": {
+                "name": "Affiliate Ads Networks",
+                "providers": [
+                    "ShareASale",
+                    "CJ Affiliate",
+                    "Impact",
+                    "Rakuten Advertising",
+                    "Awin"
+                ]
+            },
+            "cpa-ads-networks": {
+                "name": "CPA (Cost Per Action) Ads Networks",
+                "providers": [
+                    "Perform[cb]",
+                    "MaxBounty",
+                    "Admitad",
+                    "CrakRevenue",
+                    "CPAlead"
+                ]
+            },
+            "cpc-ads-networks": {
+                "name": "CPC (Cost Per Click) Ads Networks",
+                "providers": [
+                    "Google Ads",
+                    "Microsoft Advertising",
+                    "Bidvertiser",
+                    "Infolinks",
+                    "ClickAdilla"
+                ]
+            },
+            "cpm-ads-networks": {
+                "name": "CPM (Cost Per Mille) Ads Networks",
+                "providers": [
+                    "PropellerAds",
+                    "HilltopAds",
+                    "Monetag",
+                    "Exponential",
+                    "BuySellAds"
+                ]
+            },
+            "cpl-ads-networks": {
+                "name": "CPL (Cost Per Lead) Ads Networks",
+                "providers": [
+                    "Leadbolt",
+                    "Revcontent",
+                    "Quizzstar",
+                    "AdWork Media",
+                    "BlueTrack Media"
+                ]
+            },
+            "cpi-ads-networks": {
+                "name": "CPI (Cost Per Install) Ads Networks",
+                "providers": [
+                    "IronSource",
+                    "AppLovin",
+                    "Unity Ads",
+                    "Mintegral",
+                    "Vungle"
+                ]
+            }
+        },
+        "specialized-networks": {
+            "ai-ads-networks": {
+                "name": "AI (Artificial Intelligence) Ads Networks",
+                "providers": [
+                    "Ezoic",
+                    "Nexus AI",
+                    "GumGum",
+                    "Yieldbird",
+                    "Quantcast"
+                ]
+            },
+            "sponsorship-content-ads-networks": {
+                "name": "Sponsorship Content Ads Networks",
+                "providers": [
+                    "beehiiv",
+                    "BuySellAds",
+                    "Paved",
+                    "Grapeshot",
+                    "Passionfroot"
+                ]
+            },
+            "influencer-ads-networks": {
+                "name": "Influencer Ads Networks",
+                "providers": [
+                    "Upfluence",
+                    "Aspire",
+                    "Grin",
+                    "LTK",
+                    "Captiv8"
+                ]
+            }
+        },
+        "ad-formats": {
+            "video-ads-networks": [
+                "Teads",
+                "SpotX",
+                "Chocolate Platform",
+                "Primis",
+                "Unruly"
+            ],
+            "native-ads-networks": [
+                "Taboola",
+                "Outbrain",
+                "MGID",
+                "Revcontent",
+                "TripleLift"
+            ],
+            "display-banner-ads-networks": [
+                "Criteo",
+                "Media.net",
+                "Adform",
+                "AdRoll",
+                "Amazon DSP"
+            ],
+            "push-notification-ads-networks": [
+                "RichAds",
+                "Pushground",
+                "EvaDav",
+                "AdMaven",
+                "RollerAds"
+            ],
+            "interstitial-ads-networks": [
+                "Start.io",
+                "ExoClick",
+                "AdXXX",
+                "ClickAdu",
+                "AdSelection"
+            ],
+            "offerwall-ads-networks": [
+                "Tapjoy",
+                "Fyber",
+                "BitLabs",
+                "AyetStudios",
+                "OfferToro"
+            ],
+            "pop-under-ads-networks": [
+                "PopAds",
+                "PopCash",
+                "Clickadu",
+                "PropellerAds",
+                "AdMaven"
+            ],
+            "search-ads-for-publishers": [
+                "Google Custom Search",
+                "Bing for Partners",
+                "System1",
+                "Sovern",
+                "CodeFuel"
+            ]
+        },
+        "niche-industry": {
+            "mobile-apps-ads-networks": [
+                "Google AdMob",
+                "Meta Audience Network",
+                "AppLovin",
+                "Unity Ads",
+                "IronSource"
+            ],
+            "gaming-ads-networks": [
+                "Chartboost",
+                "Tapjoy",
+                "Unity Gaming",
+                "Playwire",
+                "Gadsme"
+            ],
+            "finance-ads-networks": [
+                "Bankrate",
+                "Ad-Maven Finance",
+                "Investopedia (Dotdash)",
+                "WiseAds",
+                "FinancialAds"
+            ],
+            "crypto-ads-networks": [
+                "Coinzilla",
+                "Bitmedia",
+                "Cointraffic",
+                "Blockchain-Ads",
+                "A-Ads"
+            ],
+            "social-media-ads-networks": [
+                "Meta Ads",
+                "LinkedIn Ads",
+                "TikTok For Business",
+                "Snapchat Ads",
+                "Twitter (X) Ads"
+            ],
+            "telegram-ads-networks": [
+                "Telegram Ad Platform",
+                "Telega.io",
+                "Collaborator",
+                "Adgram",
+                "TeleTarget"
+            ],
+            "dating-ads-networks": [
+                "ExoClick",
+                "TrafficStars",
+                "JuicyAds",
+                "Adsterra Dating",
+                "LosPollos"
+            ],
+            "gambling-betting-ads-networks": [
+                "Alpha Affiliates",
+                "RichAds Gambling",
+                "Bet365 Partners",
+                "Betaffiliate",
+                "AdCombo"
+            ],
+            "ecommerce-ads-networks": [
+                "Amazon Advertising",
+                "eBay Partner Network",
+                "Walmart Connect",
+                "Rakuten Advertising",
+                "Criteo Commerce"
+            ],
+            "health-nutra-ads-networks": [
+                "NutraCash",
+                "Dr. Cash",
+                "TerraLeads",
+                "AdCombo",
+                "LemonAD"
+            ]
+        }
+    },
+    "detailed": [
+        {
+            "id": "general-publisher-networks",
+            "name": "Top Publisher & Advertiser Networks",
+            "description": "Top ad networks for publishers and advertisers with broad reach and multiple ad formats.",
+            "networks": [
+                {
+                    "name": "Google AdSense",
+                    "domain": "adsense.google.com",
+                    "bestOf": "Best for Beginners",
+                    "verified": true,
+                    "popularity": "Extremely High",
+                    "revenueModel": "CPC, CPM",
+                    "fillRate": "95-100%",
+                    "approvalCriteria": "Quality content, 6+ months old site preferred",
+                    "minimumWithdraw": "$100",
+                    "paymentCycle": "NET 21",
+                    "adFormats": "Display, Native, Video, In-feed"
+                },
+                {
+                    "name": "AdMob",
+                    "domain": "admob.google.com",
+                    "bestOf": "Best for Mobile Apps",
+                    "verified": true,
+                    "popularity": "Extremely High",
+                    "revenueModel": "CPC, CPM, CPI",
+                    "fillRate": "95-100%",
+                    "approvalCriteria": "Published app on Play Store/App Store",
+                    "minimumWithdraw": "$100",
+                    "paymentCycle": "NET 21",
+                    "adFormats": "Banner, Interstitial, Rewarded, Native"
+                },
+                {
+                    "name": "Adcash",
+                    "domain": "adcash.com",
+                    "bestOf": "Best for Global Traffic",
+                    "verified": true,
+                    "popularity": "Very High",
+                    "revenueModel": "CPM, CPC, CPA",
+                    "fillRate": "90-95%",
+                    "approvalCriteria": "No minimum traffic requirement",
+                    "minimumWithdraw": "$25",
+                    "paymentCycle": "NET 30",
+                    "adFormats": "Pop-under, Push, Native, Display"
+                },
+                {
+                    "name": "Adsterra",
+                    "domain": "adsterra.com",
+                    "bestOf": "Best for Pop Traffic",
+                    "verified": true,
+                    "popularity": "Very High",
+                    "revenueModel": "CPM, CPC, CPA, CPI",
+                    "fillRate": "100%",
+                    "approvalCriteria": "Instant approval for most sites",
+                    "minimumWithdraw": "$5",
+                    "paymentCycle": "NET 7/15",
+                    "adFormats": "Popunder, Social Bar, Native, Banner, Video"
+                },
+                {
+                    "name": "Publift",
+                    "domain": "publift.com",
+                    "bestOf": "Best for Premium Publishers",
+                    "verified": true,
+                    "popularity": "High",
+                    "revenueModel": "CPM Revenue Share",
+                    "fillRate": "95-100%",
+                    "approvalCriteria": "500K+ monthly pageviews",
+                    "minimumWithdraw": "$50",
+                    "paymentCycle": "NET 30",
+                    "adFormats": "Display, Video, Native, Header Bidding"
+                }
+            ]
+        },
+        {
+            "id": "affiliate-networks",
+            "name": "Affiliate Ads Networks",
+            "description": "Performance-based networks where you earn commission on sales and leads.",
+            "networks": [
+                {
+                    "name": "ShareASale",
+                    "domain": "shareasale.com",
+                    "bestOf": "Best for Variety",
+                    "verified": true,
+                    "popularity": "Extremely High",
+                    "revenueModel": "CPA, Revenue Share",
+                    "fillRate": "N/A",
+                    "approvalCriteria": "Website with quality content",
+                    "minimumWithdraw": "$50",
+                    "paymentCycle": "NET 20",
+                    "adFormats": "Text Links, Banners, Data Feeds"
+                },
+                {
+                    "name": "CJ Affiliate",
+                    "domain": "cj.com",
+                    "bestOf": "Best for Big Brands",
+                    "verified": true,
+                    "popularity": "Extremely High",
+                    "revenueModel": "CPA, CPS",
+                    "fillRate": "N/A",
+                    "approvalCriteria": "Established website required",
+                    "minimumWithdraw": "$50",
+                    "paymentCycle": "NET 20",
+                    "adFormats": "Links, Banners, Widgets, Product Feeds"
+                },
+                {
+                    "name": "Impact",
+                    "domain": "impact.com",
+                    "bestOf": "Best for Enterprise",
+                    "verified": true,
+                    "popularity": "Very High",
+                    "revenueModel": "CPA, CPS, CPL",
+                    "fillRate": "N/A",
+                    "approvalCriteria": "Quality content, niche relevance",
+                    "minimumWithdraw": "$25",
+                    "paymentCycle": "NET 30",
+                    "adFormats": "Links, Banners, Native Widgets"
+                },
+                {
+                    "name": "Rakuten Advertising",
+                    "domain": "rakutenadvertising.com",
+                    "bestOf": "Best for Retail",
+                    "verified": true,
+                    "popularity": "Very High",
+                    "revenueModel": "CPA, CPS",
+                    "fillRate": "N/A",
+                    "approvalCriteria": "Approval per advertiser",
+                    "minimumWithdraw": "$50",
+                    "paymentCycle": "NET 60",
+                    "adFormats": "Links, Banners, Product APIs"
+                },
+                {
+                    "name": "Awin",
+                    "domain": "awin.com",
+                    "bestOf": "Best for EU Market",
+                    "verified": true,
+                    "popularity": "Very High",
+                    "revenueModel": "CPA, CPS, CPL",
+                    "fillRate": "N/A",
+                    "approvalCriteria": "$5 deposit (refundable)",
+                    "minimumWithdraw": "$20",
+                    "paymentCycle": "Bi-weekly",
+                    "adFormats": "Links, Banners, Feeds, Widgets"
+                }
+            ]
+        },
+        {
+            "id": "cpm-networks",
+            "name": "CPM (Cost Per Mille) Networks",
+            "description": "Earn money per 1000 impressions. Great for high-traffic websites.",
+            "networks": [
+                {
+                    "name": "PropellerAds",
+                    "domain": "propellerads.com",
+                    "bestOf": "Best Overall CPM",
+                    "verified": true,
+                    "popularity": "Extremely High",
+                    "revenueModel": "CPM, CPC, CPA",
+                    "fillRate": "100%",
+                    "approvalCriteria": "Instant approval",
+                    "minimumWithdraw": "$5",
+                    "paymentCycle": "NET 7",
+                    "adFormats": "Push, Popunder, Interstitial, Native"
+                },
+                {
+                    "name": "HilltopAds",
+                    "domain": "hilltopads.com",
+                    "bestOf": "Best for Mixed Traffic",
+                    "verified": true,
+                    "popularity": "High",
+                    "revenueModel": "CPM, CPC",
+                    "fillRate": "95%",
+                    "approvalCriteria": "1000+ daily visitors",
+                    "minimumWithdraw": "$50",
+                    "paymentCycle": "NET 7",
+                    "adFormats": "Popunder, Banner, Video, Native"
+                },
+                {
+                    "name": "Monetag",
+                    "domain": "monetag.com",
+                    "bestOf": "Best for Quick Payouts",
+                    "verified": true,
+                    "popularity": "Very High",
+                    "revenueModel": "CPM",
+                    "fillRate": "100%",
+                    "approvalCriteria": "No minimum traffic",
+                    "minimumWithdraw": "$5",
+                    "paymentCycle": "NET 7",
+                    "adFormats": "Push, Interstitial, Vignette, Onclick"
+                },
+                {
+                    "name": "BuySellAds",
+                    "domain": "buysellads.com",
+                    "bestOf": "Best for Tech Sites",
+                    "verified": true,
+                    "popularity": "High",
+                    "revenueModel": "CPM, Flat Rate",
+                    "fillRate": "Varies",
+                    "approvalCriteria": "10K+ monthly pageviews",
+                    "minimumWithdraw": "$20",
+                    "paymentCycle": "NET 30",
+                    "adFormats": "Display, Native, Sponsored"
+                },
+                {
+                    "name": "Exponential",
+                    "domain": "exponential.com",
+                    "bestOf": "Best for Premium CPM",
+                    "verified": true,
+                    "popularity": "High",
+                    "revenueModel": "CPM",
+                    "fillRate": "85-95%",
+                    "approvalCriteria": "500K+ monthly impressions",
+                    "minimumWithdraw": "$50",
+                    "paymentCycle": "NET 45",
+                    "adFormats": "Video, Rising Star, Display"
+                }
+            ]
+        },
+        {
+            "id": "video-networks",
+            "name": "Video Ads Networks",
+            "description": "Monetize video content with pre-roll, mid-roll, and outstream video ads.",
+            "networks": [
+                {
+                    "name": "Teads",
+                    "domain": "teads.com",
+                    "bestOf": "Best for Outstream",
+                    "verified": true,
+                    "popularity": "Extremely High",
+                    "revenueModel": "CPM, CPCV",
+                    "fillRate": "80-90%",
+                    "approvalCriteria": "Premium publishers only",
+                    "minimumWithdraw": "$50",
+                    "paymentCycle": "NET 60",
+                    "adFormats": "Outstream, inRead, Inboard"
+                },
+                {
+                    "name": "Primis",
+                    "domain": "primis.tech",
+                    "bestOf": "Best for Discovery",
+                    "verified": true,
+                    "popularity": "Very High",
+                    "revenueModel": "CPM",
+                    "fillRate": "90-95%",
+                    "approvalCriteria": "Quality content sites",
+                    "minimumWithdraw": "$100",
+                    "paymentCycle": "NET 45",
+                    "adFormats": "Instream, Outstream, Discovery"
+                },
+                {
+                    "name": "Unruly",
+                    "domain": "unruly.co",
+                    "bestOf": "Best for Emotional Ads",
+                    "verified": true,
+                    "popularity": "High",
+                    "revenueModel": "CPM, CPV",
+                    "fillRate": "75-85%",
+                    "approvalCriteria": "50K+ daily pageviews",
+                    "minimumWithdraw": "$100",
+                    "paymentCycle": "NET 60",
+                    "adFormats": "Outstream, In-article, Sticky"
+                }
+            ]
+        },
+        {
+            "id": "native-networks",
+            "name": "Native Ads Networks",
+            "description": "Non-intrusive ads that match your site's look and feel for better engagement.",
+            "networks": [
+                {
+                    "name": "Taboola",
+                    "domain": "taboola.com",
+                    "bestOf": "Best for Content Discovery",
+                    "verified": true,
+                    "popularity": "Extremely High",
+                    "revenueModel": "CPC, CPM",
+                    "fillRate": "95-100%",
+                    "approvalCriteria": "500K+ monthly pageviews",
+                    "minimumWithdraw": "$100",
+                    "paymentCycle": "NET 45",
+                    "adFormats": "Content Recommendation, Native"
+                },
+                {
+                    "name": "Outbrain",
+                    "domain": "outbrain.com",
+                    "bestOf": "Best for Premium Sites",
+                    "verified": true,
+                    "popularity": "Extremely High",
+                    "revenueModel": "CPC",
+                    "fillRate": "90-95%",
+                    "approvalCriteria": "10M+ monthly pageviews",
+                    "minimumWithdraw": "$50",
+                    "paymentCycle": "NET 60",
+                    "adFormats": "Smartfeed, Native, Carousel"
+                },
+                {
+                    "name": "MGID",
+                    "domain": "mgid.com",
+                    "bestOf": "Best for Global Reach",
+                    "verified": true,
+                    "popularity": "Very High",
+                    "revenueModel": "CPC, CPM",
+                    "fillRate": "95-100%",
+                    "approvalCriteria": "Easy approval process",
+                    "minimumWithdraw": "$100",
+                    "paymentCycle": "NET 30",
+                    "adFormats": "Native, Content Widgets"
+                },
+                {
+                    "name": "Revcontent",
+                    "domain": "revcontent.com",
+                    "bestOf": "Best for Engagement",
+                    "verified": true,
+                    "popularity": "Very High",
+                    "revenueModel": "CPC, vCPM",
+                    "fillRate": "80-90%",
+                    "approvalCriteria": "50K+ monthly visitors",
+                    "minimumWithdraw": "$50",
+                    "paymentCycle": "NET 30",
+                    "adFormats": "Native Widgets, In-feed"
+                },
+                {
+                    "name": "TripleLift",
+                    "domain": "triplelift.com",
+                    "bestOf": "Best for Programmatic",
+                    "verified": true,
+                    "popularity": "High",
+                    "revenueModel": "CPM",
+                    "fillRate": "85-95%",
+                    "approvalCriteria": "Premium publishers",
+                    "minimumWithdraw": "$50",
+                    "paymentCycle": "NET 60",
+                    "adFormats": "Native Display, Video, CTV"
+                }
+            ]
+        },
+        {
+            "id": "crypto-networks",
+            "name": "Crypto & Web3 Ad Networks",
+            "description": "Specialized networks for cryptocurrency and blockchain-related content.",
+            "networks": [
+                {
+                    "name": "Coinzilla",
+                    "domain": "coinzilla.com",
+                    "bestOf": "Best for Crypto Sites",
+                    "verified": true,
+                    "popularity": "Very High",
+                    "revenueModel": "CPM, CPC",
+                    "fillRate": "85-95%",
+                    "approvalCriteria": "Crypto/finance content",
+                    "minimumWithdraw": "$50",
+                    "paymentCycle": "NET 45",
+                    "adFormats": "Banner, Native, Sticky, Pop"
+                },
+                {
+                    "name": "Bitmedia",
+                    "domain": "bitmedia.io",
+                    "bestOf": "Best for Bitcoin Traffic",
+                    "verified": true,
+                    "popularity": "High",
+                    "revenueModel": "CPM, CPC",
+                    "fillRate": "80-90%",
+                    "approvalCriteria": "Crypto-related websites",
+                    "minimumWithdraw": "0.001 BTC",
+                    "paymentCycle": "NET 30",
+                    "adFormats": "Banner, HTML5, Rich Media"
+                },
+                {
+                    "name": "Cointraffic",
+                    "domain": "cointraffic.io",
+                    "bestOf": "Best for NFT Sites",
+                    "verified": true,
+                    "popularity": "High",
+                    "revenueModel": "CPM, CPC",
+                    "fillRate": "75-85%",
+                    "approvalCriteria": "Blockchain/crypto focus",
+                    "minimumWithdraw": "$100",
+                    "paymentCycle": "NET 30",
+                    "adFormats": "Banner, Native, Press Release"
+                },
+                {
+                    "name": "A-Ads",
+                    "domain": "a-ads.com",
+                    "bestOf": "Best for Anonymous",
+                    "verified": true,
+                    "popularity": "High",
+                    "revenueModel": "CPD (Daily)",
+                    "fillRate": "100%",
+                    "approvalCriteria": "No approval needed",
+                    "minimumWithdraw": "No minimum",
+                    "paymentCycle": "Daily",
+                    "adFormats": "Banner, Text"
+                }
+            ]
+        },
+        {
+            "id": "mobile-app-networks",
+            "name": "Mobile App Ad Networks",
+            "description": "Monetize your mobile applications with various ad formats.",
+            "networks": [
+                {
+                    "name": "Unity Ads",
+                    "domain": "unity.com",
+                    "bestOf": "Best for Gaming Apps",
+                    "verified": true,
+                    "popularity": "Extremely High",
+                    "revenueModel": "CPM, CPI",
+                    "fillRate": "90-100%",
+                    "approvalCriteria": "Unity or non-Unity games",
+                    "minimumWithdraw": "$100",
+                    "paymentCycle": "NET 60",
+                    "adFormats": "Rewarded Video, Interstitial, Banner"
+                },
+                {
+                    "name": "AppLovin",
+                    "domain": "applovin.com",
+                    "bestOf": "Best for MAX Mediation",
+                    "verified": true,
+                    "popularity": "Extremely High",
+                    "revenueModel": "CPM, CPI",
+                    "fillRate": "95-100%",
+                    "approvalCriteria": "Published mobile app",
+                    "minimumWithdraw": "$20",
+                    "paymentCycle": "NET 15",
+                    "adFormats": "Rewarded, Interstitial, Native, Banner"
+                },
+                {
+                    "name": "IronSource",
+                    "domain": "is.com",
+                    "bestOf": "Best for Mediation",
+                    "verified": true,
+                    "popularity": "Extremely High",
+                    "revenueModel": "CPM, CPI",
+                    "fillRate": "95-100%",
+                    "approvalCriteria": "Live app on stores",
+                    "minimumWithdraw": "$100",
+                    "paymentCycle": "NET 30",
+                    "adFormats": "Rewarded, Interstitial, Offerwall"
+                },
+                {
+                    "name": "Vungle",
+                    "domain": "vungle.com",
+                    "bestOf": "Best for Video Ads",
+                    "verified": true,
+                    "popularity": "Very High",
+                    "revenueModel": "CPM, CPCV",
+                    "fillRate": "85-95%",
+                    "approvalCriteria": "Quality mobile apps",
+                    "minimumWithdraw": "$50",
+                    "paymentCycle": "NET 30",
+                    "adFormats": "Rewarded Video, Playable, Interstitial"
+                },
+                {
+                    "name": "Mintegral",
+                    "domain": "mintegral.com",
+                    "bestOf": "Best for APAC",
+                    "verified": true,
+                    "popularity": "Very High",
+                    "revenueModel": "CPM, CPI",
+                    "fillRate": "90-95%",
+                    "approvalCriteria": "Published mobile app",
+                    "minimumWithdraw": "$100",
+                    "paymentCycle": "NET 45",
+                    "adFormats": "Rewarded, Interactive, Native"
+                }
+            ]
+        },
+        {
+            "id": "push-notification-networks",
+            "name": "Push Notification Ad Networks",
+            "description": "Monetize through browser push notifications with high engagement rates.",
+            "networks": [
+                {
+                    "name": "RichAds",
+                    "domain": "richads.com",
+                    "bestOf": "Best for Push CPM",
+                    "verified": true,
+                    "popularity": "Very High",
+                    "revenueModel": "CPC, CPM",
+                    "fillRate": "95-100%",
+                    "approvalCriteria": "No minimum traffic",
+                    "minimumWithdraw": "$100",
+                    "paymentCycle": "NET 30",
+                    "adFormats": "Push, In-page Push, Pop"
+                },
+                {
+                    "name": "Pushground",
+                    "domain": "pushground.com",
+                    "bestOf": "Best for Subscribers",
+                    "verified": true,
+                    "popularity": "High",
+                    "revenueModel": "RevShare, CPC",
+                    "fillRate": "90-95%",
+                    "approvalCriteria": "Clean traffic sites",
+                    "minimumWithdraw": "$50",
+                    "paymentCycle": "NET 7",
+                    "adFormats": "Push, In-page Push"
+                },
+                {
+                    "name": "EvaDav",
+                    "domain": "evadav.com",
+                    "bestOf": "Best for Native Push",
+                    "verified": true,
+                    "popularity": "High",
+                    "revenueModel": "CPC, CPM",
+                    "fillRate": "85-95%",
+                    "approvalCriteria": "500+ daily visitors",
+                    "minimumWithdraw": "$25",
+                    "paymentCycle": "NET 7",
+                    "adFormats": "Push, Native, Popunder"
+                },
+                {
+                    "name": "RollerAds",
+                    "domain": "rollerads.com",
+                    "bestOf": "Best for Fast Approval",
+                    "verified": true,
+                    "popularity": "High",
+                    "revenueModel": "CPC",
+                    "fillRate": "95-100%",
+                    "approvalCriteria": "Instant approval",
+                    "minimumWithdraw": "$50",
+                    "paymentCycle": "NET 7",
+                    "adFormats": "Push, OnClick, In-page Push"
+                }
+            ]
+        }
+    ]
+}

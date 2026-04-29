@@ -1,0 +1,847 @@
+{
+    "stats": {
+        "totalPlatforms": 45,
+        "totalCategories": 9,
+        "globalDevs": "28M+",
+        "avgEarnings": "$95K"
+    },
+    "categories": [
+        {
+            "id": "app-developers",
+            "name": "App Developers",
+            "icon": "smartphone",
+            "description": "Top monetization platforms for mobile app developers on iOS and Android",
+            "platforms": [
+                {
+                    "name": "Google AdMob",
+                    "domain": "admob.google.com",
+                    "bestOf": "Best for Android & iOS Apps",
+                    "verified": true,
+                    "popularity": "Very High",
+                    "revenueModel": "CPC, CPM, CPI",
+                    "features": [
+                        "Mediation",
+                        "Analytics",
+                        "Firebase Integration",
+                        "Smart Banners",
+                        "Rewarded Ads"
+                    ],
+                    "minPayout": "$100",
+                    "paymentCycle": "Monthly (Net 21)"
+                },
+                {
+                    "name": "Unity Ads",
+                    "domain": "unity.com/products/unity-ads",
+                    "bestOf": "Best for Gaming Apps",
+                    "verified": true,
+                    "popularity": "High",
+                    "revenueModel": "CPM, CPI",
+                    "features": [
+                        "Rewarded Video",
+                        "Interstitials",
+                        "Playable Ads",
+                        "Unity Dashboard",
+                        "High eCPMs"
+                    ],
+                    "minPayout": "$100",
+                    "paymentCycle": "Monthly (Net 60)"
+                },
+                {
+                    "name": "AppLovin MAX",
+                    "domain": "applovin.com",
+                    "bestOf": "Best Mediation Platform",
+                    "verified": true,
+                    "popularity": "High",
+                    "revenueModel": "CPM, CPI",
+                    "features": [
+                        "In-App Bidding",
+                        "Mediation",
+                        "Analytics",
+                        "A/B Testing",
+                        "Waterfall + Bidding"
+                    ],
+                    "minPayout": "$50",
+                    "paymentCycle": "Monthly (Net 15)"
+                },
+                {
+                    "name": "ironSource",
+                    "domain": "ironsource.com",
+                    "bestOf": "Best for Hyper-Casual Games",
+                    "verified": true,
+                    "popularity": "High",
+                    "revenueModel": "CPM, CPI, CPA",
+                    "features": [
+                        "LevelPlay Mediation",
+                        "Offerwall",
+                        "Rewarded Video",
+                        "A/B Testing",
+                        "User Segmentation"
+                    ],
+                    "minPayout": "$100",
+                    "paymentCycle": "Monthly (Net 30)"
+                },
+                {
+                    "name": "Meta Audience Network",
+                    "domain": "facebook.com/audiencenetwork",
+                    "bestOf": "Best Fill Rates",
+                    "verified": true,
+                    "popularity": "High",
+                    "revenueModel": "CPM, CPC",
+                    "features": [
+                        "Native Ads",
+                        "Banner Ads",
+                        "Interstitials",
+                        "Rewarded Video",
+                        "Facebook Integration"
+                    ],
+                    "minPayout": "$100",
+                    "paymentCycle": "Monthly (Net 21)"
+                }
+            ]
+        },
+        {
+            "id": "game-developers",
+            "name": "Game Developers",
+            "icon": "game-controller",
+            "description": "Monetization and publishing platforms specifically designed for game developers",
+            "platforms": [
+                {
+                    "name": "Steam",
+                    "domain": "store.steampowered.com",
+                    "bestOf": "Best PC Game Distribution",
+                    "verified": true,
+                    "popularity": "Very High",
+                    "revenueModel": "Revenue Share (70/30)",
+                    "features": [
+                        "Workshop",
+                        "Achievements",
+                        "Cloud Saves",
+                        "Community Hub",
+                        "Trading Cards"
+                    ],
+                    "minPayout": "$100",
+                    "paymentCycle": "Monthly (Net 30)"
+                },
+                {
+                    "name": "Epic Games Store",
+                    "domain": "store.epicgames.com",
+                    "bestOf": "Best Revenue Share (88%)",
+                    "verified": true,
+                    "popularity": "High",
+                    "revenueModel": "Revenue Share (88/12)",
+                    "features": [
+                        "Epic Online Services",
+                        "Cross-Platform",
+                        "Achievements",
+                        "Mod Support",
+                        "Free Games Program"
+                    ],
+                    "minPayout": "$100",
+                    "paymentCycle": "Monthly"
+                },
+                {
+                    "name": "itch.io",
+                    "domain": "itch.io",
+                    "bestOf": "Best for Indie Games",
+                    "verified": true,
+                    "popularity": "Medium",
+                    "revenueModel": "Open Revenue Share",
+                    "features": [
+                        "Name Your Price",
+                        "Game Jams",
+                        "Devlogs",
+                        "Butler CLI",
+                        "Community Tools"
+                    ],
+                    "minPayout": "No Minimum",
+                    "paymentCycle": "On-Demand"
+                },
+                {
+                    "name": "GOG.com",
+                    "domain": "gog.com",
+                    "bestOf": "Best DRM-Free Platform",
+                    "verified": true,
+                    "popularity": "Medium",
+                    "revenueModel": "Revenue Share (70/30)",
+                    "features": [
+                        "DRM-Free",
+                        "Galaxy Client",
+                        "Rollback",
+                        "Offline Installers",
+                        "Retro Games Focus"
+                    ],
+                    "minPayout": "$100",
+                    "paymentCycle": "Monthly (Net 30)"
+                },
+                {
+                    "name": "Humble Bundle",
+                    "domain": "humblebundle.com",
+                    "bestOf": "Best Charity Integration",
+                    "verified": true,
+                    "popularity": "Medium",
+                    "revenueModel": "Flexible Split",
+                    "features": [
+                        "Bundle Deals",
+                        "Humble Keys",
+                        "Charity Support",
+                        "DRM-Free Options",
+                        "Monthly Subscription"
+                    ],
+                    "minPayout": "$25",
+                    "paymentCycle": "Monthly"
+                }
+            ]
+        },
+        {
+            "id": "extension-developers",
+            "name": "Extension Developers",
+            "icon": "puzzle-piece",
+            "description": "Monetization options for browser extension and plugin developers",
+            "platforms": [
+                {
+                    "name": "Chrome Web Store",
+                    "domain": "chrome.google.com/webstore",
+                    "bestOf": "Largest Extension Marketplace",
+                    "verified": true,
+                    "popularity": "Very High",
+                    "revenueModel": "One-Time, Subscription",
+                    "features": [
+                        "Inline Install",
+                        "Auto-Updates",
+                        "User Reviews",
+                        "Analytics Dashboard",
+                        "Team Publishing"
+                    ],
+                    "minPayout": "$1 (via Google Payments)",
+                    "paymentCycle": "Monthly"
+                },
+                {
+                    "name": "Firefox Add-ons",
+                    "domain": "addons.mozilla.org",
+                    "bestOf": "Best Open-Source Friendly",
+                    "verified": true,
+                    "popularity": "High",
+                    "revenueModel": "Donations, Freemium",
+                    "features": [
+                        "AMO Reviews",
+                        "Automatic Signing",
+                        "Version History",
+                        "Statistics",
+                        "Promoted Add-ons"
+                    ],
+                    "minPayout": "N/A (External)",
+                    "paymentCycle": "External Payment"
+                },
+                {
+                    "name": "Microsoft Edge Add-ons",
+                    "domain": "microsoftedge.microsoft.com/addons",
+                    "bestOf": "Growing Windows Market",
+                    "verified": true,
+                    "popularity": "Medium",
+                    "revenueModel": "Free, Freemium",
+                    "features": [
+                        "Edge Dev Tools",
+                        "Chromium Compatible",
+                        "Partner Center",
+                        "Enterprise Support",
+                        "Bing Integration"
+                    ],
+                    "minPayout": "N/A (External)",
+                    "paymentCycle": "External Payment"
+                },
+                {
+                    "name": "ExtensionPay",
+                    "domain": "extensionpay.com",
+                    "bestOf": "Easy Extension Payments",
+                    "verified": false,
+                    "popularity": "Medium",
+                    "revenueModel": "Subscription, One-Time",
+                    "features": [
+                        "Stripe Integration",
+                        "License Keys",
+                        "User Management",
+                        "Multi-Browser",
+                        "Webhook Support"
+                    ],
+                    "minPayout": "$10 (via Stripe)",
+                    "paymentCycle": "Instant (Stripe)"
+                },
+                {
+                    "name": "Gumroad",
+                    "domain": "gumroad.com",
+                    "bestOf": "Best for Digital Products",
+                    "verified": true,
+                    "popularity": "High",
+                    "revenueModel": "One-Time, Subscription",
+                    "features": [
+                        "License Keys",
+                        "Updates Delivery",
+                        "Email Marketing",
+                        "Affiliates",
+                        "Memberships"
+                    ],
+                    "minPayout": "$10",
+                    "paymentCycle": "Weekly/Instant"
+                }
+            ]
+        },
+        {
+            "id": "web-developers",
+            "name": "Web Developers",
+            "icon": "globe",
+            "description": "Hosting, deployment, and monetization platforms for web developers",
+            "platforms": [
+                {
+                    "name": "Vercel",
+                    "domain": "vercel.com",
+                    "bestOf": "Best for Next.js & Frontend",
+                    "verified": true,
+                    "popularity": "Very High",
+                    "revenueModel": "Hosting Credits, Pro Plans",
+                    "features": [
+                        "Edge Functions",
+                        "Analytics",
+                        "Serverless",
+                        "Preview Deployments",
+                        "Team Collaboration"
+                    ],
+                    "minPayout": "N/A (Service)",
+                    "paymentCycle": "N/A"
+                },
+                {
+                    "name": "Netlify",
+                    "domain": "netlify.com",
+                    "bestOf": "Best for JAMstack Sites",
+                    "verified": true,
+                    "popularity": "Very High",
+                    "revenueModel": "Hosting, Functions",
+                    "features": [
+                        "Forms",
+                        "Identity",
+                        "Split Testing",
+                        "Edge Handlers",
+                        "Build Plugins"
+                    ],
+                    "minPayout": "N/A (Service)",
+                    "paymentCycle": "N/A"
+                },
+                {
+                    "name": "Cloudflare Pages",
+                    "domain": "pages.cloudflare.com",
+                    "bestOf": "Best Free Tier & Speed",
+                    "verified": true,
+                    "popularity": "High",
+                    "revenueModel": "Free + Workers",
+                    "features": [
+                        "Workers Integration",
+                        "Web Analytics",
+                        "Access Control",
+                        "Unlimited Bandwidth",
+                        "Git Integration"
+                    ],
+                    "minPayout": "N/A (Service)",
+                    "paymentCycle": "N/A"
+                },
+                {
+                    "name": "Railway",
+                    "domain": "railway.app",
+                    "bestOf": "Best for Full-Stack Apps",
+                    "verified": true,
+                    "popularity": "High",
+                    "revenueModel": "Usage-Based Hosting",
+                    "features": [
+                        "Database Hosting",
+                        "Auto Scaling",
+                        "Team Management",
+                        "Templates",
+                        "CLI Tools"
+                    ],
+                    "minPayout": "N/A (Service)",
+                    "paymentCycle": "N/A"
+                },
+                {
+                    "name": "DigitalOcean",
+                    "domain": "digitalocean.com",
+                    "bestOf": "Best VPS for Developers",
+                    "verified": true,
+                    "popularity": "Very High",
+                    "revenueModel": "Cloud Hosting",
+                    "features": [
+                        "Droplets",
+                        "App Platform",
+                        "Managed DB",
+                        "Kubernetes",
+                        "Spaces Storage"
+                    ],
+                    "minPayout": "N/A (Service)",
+                    "paymentCycle": "N/A"
+                }
+            ]
+        },
+        {
+            "id": "wordpress-developers",
+            "name": "WordPress/Plugin Developers",
+            "icon": "pencil",
+            "description": "Marketplaces and platforms for selling WordPress plugins and themes",
+            "platforms": [
+                {
+                    "name": "CodeCanyon",
+                    "domain": "codecanyon.net",
+                    "bestOf": "Largest Plugin Marketplace",
+                    "verified": true,
+                    "popularity": "Very High",
+                    "revenueModel": "Revenue Share (37-87%)",
+                    "features": [
+                        "Global Reach",
+                        "Review System",
+                        "Support System",
+                        "Affiliate Program",
+                        "Featured Listings"
+                    ],
+                    "minPayout": "$50",
+                    "paymentCycle": "Monthly"
+                },
+                {
+                    "name": "WordPress.org",
+                    "domain": "wordpress.org/plugins",
+                    "bestOf": "Official Free Repository",
+                    "verified": true,
+                    "popularity": "Very High",
+                    "revenueModel": "Freemium, Donations",
+                    "features": [
+                        "Massive Audience",
+                        "SVN Hosting",
+                        "Support Forums",
+                        "Stats Dashboard",
+                        "Auto Updates"
+                    ],
+                    "minPayout": "N/A (External)",
+                    "paymentCycle": "External"
+                },
+                {
+                    "name": "Freemius",
+                    "domain": "freemius.com",
+                    "bestOf": "Best In-Plugin Monetization",
+                    "verified": true,
+                    "popularity": "High",
+                    "revenueModel": "7% Transaction Fee",
+                    "features": [
+                        "Licensing",
+                        "Subscriptions",
+                        "Analytics",
+                        "Affiliation",
+                        "EU VAT Handling"
+                    ],
+                    "minPayout": "$100",
+                    "paymentCycle": "Monthly (Net 7)"
+                },
+                {
+                    "name": "Gumroad",
+                    "domain": "gumroad.com",
+                    "bestOf": "Simple Digital Sales",
+                    "verified": true,
+                    "popularity": "High",
+                    "revenueModel": "10% + Processing",
+                    "features": [
+                        "License Keys",
+                        "Updates",
+                        "Email Marketing",
+                        "Memberships",
+                        "Affiliates"
+                    ],
+                    "minPayout": "$10",
+                    "paymentCycle": "Weekly"
+                },
+                {
+                    "name": "LemonSqueezy",
+                    "domain": "lemonsqueezy.com",
+                    "bestOf": "Best for SaaS & Subscriptions",
+                    "verified": true,
+                    "popularity": "Medium",
+                    "revenueModel": "5% + Processing",
+                    "features": [
+                        "License Management",
+                        "Tax Handling",
+                        "Subscriptions",
+                        "Affiliates",
+                        "Multi-Currency"
+                    ],
+                    "minPayout": "$50",
+                    "paymentCycle": "Weekly"
+                }
+            ]
+        },
+        {
+            "id": "theme-developers",
+            "name": "Theme/Template Developers",
+            "icon": "color-swatch",
+            "description": "Marketplaces for selling website themes, templates, and UI kits",
+            "platforms": [
+                {
+                    "name": "ThemeForest",
+                    "domain": "themeforest.net",
+                    "bestOf": "Largest Theme Marketplace",
+                    "verified": true,
+                    "popularity": "Very High",
+                    "revenueModel": "Revenue Share (37-87%)",
+                    "features": [
+                        "Massive Traffic",
+                        "Review System",
+                        "Buyer Protection",
+                        "Featured Items",
+                        "Author Levels"
+                    ],
+                    "minPayout": "$50",
+                    "paymentCycle": "Monthly"
+                },
+                {
+                    "name": "Creative Market",
+                    "domain": "creativemarket.com",
+                    "bestOf": "Best for Design Assets",
+                    "verified": true,
+                    "popularity": "High",
+                    "revenueModel": "60% Revenue Share",
+                    "features": [
+                        "Shop Customization",
+                        "Bundles",
+                        "Free Goods Program",
+                        "Affiliate Earnings",
+                        "Direct Messages"
+                    ],
+                    "minPayout": "$20",
+                    "paymentCycle": "Monthly"
+                },
+                {
+                    "name": "TemplateMonster",
+                    "domain": "templatemonster.com",
+                    "bestOf": "Multi-CMS Templates",
+                    "verified": true,
+                    "popularity": "High",
+                    "revenueModel": "40-70% Revenue Share",
+                    "features": [
+                        "Multiple Platforms",
+                        "Subscription Model",
+                        "Lifetime Support",
+                        "Author Dashboard",
+                        "Promotion Tools"
+                    ],
+                    "minPayout": "$100",
+                    "paymentCycle": "Bi-Weekly"
+                },
+                {
+                    "name": "UI8",
+                    "domain": "ui8.net",
+                    "bestOf": "Best for UI/UX Designers",
+                    "verified": true,
+                    "popularity": "High",
+                    "revenueModel": "70% Revenue Share",
+                    "features": [
+                        "Curated Quality",
+                        "Design Systems",
+                        "Figma/Sketch",
+                        "Featured Products",
+                        "Subscriptions"
+                    ],
+                    "minPayout": "$50",
+                    "paymentCycle": "Monthly"
+                },
+                {
+                    "name": "Dribbble Marketplace",
+                    "domain": "dribbble.com/marketplace",
+                    "bestOf": "Best for Design Community",
+                    "verified": true,
+                    "popularity": "High",
+                    "revenueModel": "85% Revenue Share",
+                    "features": [
+                        "Designer Network",
+                        "Pro Exposure",
+                        "Portfolio Integration",
+                        "Hiring Board",
+                        "Team Features"
+                    ],
+                    "minPayout": "$50",
+                    "paymentCycle": "Monthly"
+                }
+            ]
+        },
+        {
+            "id": "opensource-developers",
+            "name": "Open Source Developers",
+            "icon": "heart",
+            "description": "Sponsorship and funding platforms for open source maintainers",
+            "platforms": [
+                {
+                    "name": "GitHub Sponsors",
+                    "domain": "github.com/sponsors",
+                    "bestOf": "Best GitHub Integration",
+                    "verified": true,
+                    "popularity": "Very High",
+                    "revenueModel": "100% to Developer",
+                    "features": [
+                        "No Fees",
+                        "Tiers",
+                        "One-Time Donations",
+                        "Org Sponsors",
+                        "Sponsor Badge"
+                    ],
+                    "minPayout": "$100",
+                    "paymentCycle": "Monthly"
+                },
+                {
+                    "name": "Open Collective",
+                    "domain": "opencollective.com",
+                    "bestOf": "Best for Fiscal Hosting",
+                    "verified": true,
+                    "popularity": "High",
+                    "revenueModel": "5-10% Platform Fee",
+                    "features": [
+                        "Transparent Finances",
+                        "Expense Management",
+                        "Fiscal Host",
+                        "Recurring Support",
+                        "Events"
+                    ],
+                    "minPayout": "$10",
+                    "paymentCycle": "Weekly"
+                },
+                {
+                    "name": "Patreon",
+                    "domain": "patreon.com",
+                    "bestOf": "Best for Creator Community",
+                    "verified": true,
+                    "popularity": "Very High",
+                    "revenueModel": "5-12% Platform Fee",
+                    "features": [
+                        "Membership Tiers",
+                        "Posts",
+                        "Messaging",
+                        "Discord Integration",
+                        "Merch"
+                    ],
+                    "minPayout": "$25",
+                    "paymentCycle": "Monthly"
+                },
+                {
+                    "name": "Ko-fi",
+                    "domain": "ko-fi.com",
+                    "bestOf": "Best No-Fee Donations",
+                    "verified": true,
+                    "popularity": "High",
+                    "revenueModel": "0% Platform Fee",
+                    "features": [
+                        "Tips",
+                        "Memberships",
+                        "Shop",
+                        "Commissions",
+                        "Supporter Wall"
+                    ],
+                    "minPayout": "$0 (PayPal/Stripe)",
+                    "paymentCycle": "Instant"
+                },
+                {
+                    "name": "Buy Me a Coffee",
+                    "domain": "buymeacoffee.com",
+                    "bestOf": "Simplest Donation Flow",
+                    "verified": true,
+                    "popularity": "High",
+                    "revenueModel": "5% Platform Fee",
+                    "features": [
+                        "One-Click Donations",
+                        "Memberships",
+                        "Extras",
+                        "Thank You Messages",
+                        "Analytics"
+                    ],
+                    "minPayout": "$5",
+                    "paymentCycle": "Instant"
+                }
+            ]
+        },
+        {
+            "id": "freelance-developers",
+            "name": "Freelance Developers",
+            "icon": "briefcase",
+            "description": "Freelancing platforms to find development work and clients",
+            "platforms": [
+                {
+                    "name": "Upwork",
+                    "domain": "upwork.com",
+                    "bestOf": "Largest Freelance Platform",
+                    "verified": true,
+                    "popularity": "Very High",
+                    "revenueModel": "10% Service Fee",
+                    "features": [
+                        "Escrow Protection",
+                        "Time Tracking",
+                        "Contracts",
+                        "Connects System",
+                        "Top Rated Badge"
+                    ],
+                    "minPayout": "$100",
+                    "paymentCycle": "Weekly"
+                },
+                {
+                    "name": "Fiverr",
+                    "domain": "fiverr.com",
+                    "bestOf": "Best for Gigs & Packages",
+                    "verified": true,
+                    "popularity": "Very High",
+                    "revenueModel": "20% Service Fee",
+                    "features": [
+                        "Gig Packages",
+                        "Seller Levels",
+                        "Buyer Requests",
+                        "Pro Sellers",
+                        "Quick Turnaround"
+                    ],
+                    "minPayout": "$50",
+                    "paymentCycle": "14 Days Clearance"
+                },
+                {
+                    "name": "Toptal",
+                    "domain": "toptal.com",
+                    "bestOf": "Best for Top 3% Talent",
+                    "verified": true,
+                    "popularity": "High",
+                    "revenueModel": "Premium Rates",
+                    "features": [
+                        "Rigorous Vetting",
+                        "High-End Clients",
+                        "Dedicated Support",
+                        "Trial Period",
+                        "Global Network"
+                    ],
+                    "minPayout": "$1000",
+                    "paymentCycle": "Bi-Weekly"
+                },
+                {
+                    "name": "Freelancer.com",
+                    "domain": "freelancer.com",
+                    "bestOf": "Contest-Based Projects",
+                    "verified": true,
+                    "popularity": "High",
+                    "revenueModel": "10% + 3% Fee",
+                    "features": [
+                        "Contests",
+                        "Milestone Payments",
+                        "Preferred Freelancer",
+                        "Local Jobs",
+                        "Enterprise"
+                    ],
+                    "minPayout": "$30",
+                    "paymentCycle": "On Withdrawal"
+                },
+                {
+                    "name": "Contra",
+                    "domain": "contra.com",
+                    "bestOf": "Commission-Free Platform",
+                    "verified": true,
+                    "popularity": "Medium",
+                    "revenueModel": "0% Commission",
+                    "features": [
+                        "No Fees",
+                        "Portfolio",
+                        "Proposals",
+                        "Contracts",
+                        "Instant Payouts"
+                    ],
+                    "minPayout": "$0",
+                    "paymentCycle": "Instant"
+                }
+            ]
+        },
+        {
+            "id": "bot-developers",
+            "name": "Bot/Automation Developers",
+            "icon": "chip",
+            "description": "Platforms for monetizing Discord bots, Telegram bots, and automation tools",
+            "platforms": [
+                {
+                    "name": "Discord Bot List",
+                    "domain": "top.gg",
+                    "bestOf": "Largest Discord Bot Directory",
+                    "verified": true,
+                    "popularity": "Very High",
+                    "revenueModel": "Donations, Premium",
+                    "features": [
+                        "Server Count",
+                        "Voting System",
+                        "Premium Listing",
+                        "Widgets",
+                        "Analytics"
+                    ],
+                    "minPayout": "N/A (External)",
+                    "paymentCycle": "External"
+                },
+                {
+                    "name": "Patreon",
+                    "domain": "patreon.com",
+                    "bestOf": "Best for Bot Subscriptions",
+                    "verified": true,
+                    "popularity": "Very High",
+                    "revenueModel": "5-12% Fee",
+                    "features": [
+                        "Tiers",
+                        "Discord Integration",
+                        "Patron Benefits",
+                        "Posts",
+                        "Analytics"
+                    ],
+                    "minPayout": "$25",
+                    "paymentCycle": "Monthly"
+                },
+                {
+                    "name": "Telegram Bot Store",
+                    "domain": "telegram.org/bots",
+                    "bestOf": "Official Telegram Platform",
+                    "verified": true,
+                    "popularity": "High",
+                    "revenueModel": "Payments API, Ads",
+                    "features": [
+                        "Bot Payments",
+                        "Inline Mode",
+                        "Games Platform",
+                        "Bot API",
+                        "Channels Integration"
+                    ],
+                    "minPayout": "Via Payment Provider",
+                    "paymentCycle": "Provider-Based"
+                },
+                {
+                    "name": "Zapier",
+                    "domain": "zapier.com/platform",
+                    "bestOf": "Best for Automation Apps",
+                    "verified": true,
+                    "popularity": "Very High",
+                    "revenueModel": "Partner Program",
+                    "features": [
+                        "Integration Directory",
+                        "Partner Perks",
+                        "API Access",
+                        "Marketing Support",
+                        "Co-Branding"
+                    ],
+                    "minPayout": "Partnership Based",
+                    "paymentCycle": "Quarterly"
+                },
+                {
+                    "name": "Make (Integromat)",
+                    "domain": "make.com",
+                    "bestOf": "Advanced Automation Builder",
+                    "verified": true,
+                    "popularity": "High",
+                    "revenueModel": "Partner Revenue Share",
+                    "features": [
+                        "App Development",
+                        "Marketplace",
+                        "Visual Builder",
+                        "Templates",
+                        "Partner Program"
+                    ],
+                    "minPayout": "Partnership Based",
+                    "paymentCycle": "Monthly"
+                }
+            ]
+        }
+    ]
+}

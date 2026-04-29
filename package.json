@@ -1,0 +1,108 @@
+{
+    "name": "monetizedev",
+    "version": "1.0.0",
+    "description": "Comprehensive database of 500+ ad networks, monetization platforms, and digital creator tools. Curated data for publishers, advertisers, content creators, developers, freelancers, influencers & podcasters.",
+    "main": "dist/index.js",
+    "module": "dist/index.mjs",
+    "types": "dist/index.d.ts",
+    "exports": {
+        ".": {
+            "require": "./dist/index.js",
+            "import": "./dist/index.mjs",
+            "types": "./dist/index.d.ts"
+        },
+        "./ad-networks": {
+            "require": "./dist/ad-networks.js",
+            "import": "./dist/ad-networks.mjs",
+            "types": "./dist/ad-networks.d.ts"
+        },
+        "./platforms/content-creators": {
+            "require": "./dist/platforms/content-creators.js",
+            "import": "./dist/platforms/content-creators.mjs",
+            "types": "./dist/platforms/content-creators.d.ts"
+        },
+        "./platforms/developers": {
+            "require": "./dist/platforms/developers.js",
+            "import": "./dist/platforms/developers.mjs",
+            "types": "./dist/platforms/developers.d.ts"
+        },
+        "./platforms/freelancers": {
+            "require": "./dist/platforms/freelancers.js",
+            "import": "./dist/platforms/freelancers.mjs",
+            "types": "./dist/platforms/freelancers.d.ts"
+        },
+        "./platforms/influencers": {
+            "require": "./dist/platforms/influencers.js",
+            "import": "./dist/platforms/influencers.mjs",
+            "types": "./dist/platforms/influencers.d.ts"
+        },
+        "./platforms/podcasts": {
+            "require": "./dist/platforms/podcasts.js",
+            "import": "./dist/platforms/podcasts.mjs",
+            "types": "./dist/platforms/podcasts.d.ts"
+        },
+        "./platforms/publishers": {
+            "require": "./dist/platforms/publishers.js",
+            "import": "./dist/platforms/publishers.mjs",
+            "types": "./dist/platforms/publishers.d.ts"
+        },
+        "./platforms/advertisers": {
+            "require": "./dist/platforms/advertisers.js",
+            "import": "./dist/platforms/advertisers.mjs",
+            "types": "./dist/platforms/advertisers.d.ts"
+        },
+        "./json": "./src/data/index.json",
+        "./json/*": "./src/data/*.json"
+    },
+    "files": [
+        "dist",
+        "src/data",
+        "types",
+        "LICENSE",
+        "README.md"
+    ],
+    "scripts": {
+        "build": "node scripts/build.js",
+        "prepublishOnly": "npm run build",
+        "test": "node scripts/test.js",
+        "validate": "node scripts/validate.js"
+    },
+    "repository": {
+        "type": "git",
+        "url": "git+https://github.com/monetize-dev/monetizedev.git"
+    },
+    "keywords": [
+        "ad-network",
+        "advertising",
+        "monetization",
+        "publisher",
+        "adsense",
+        "admob",
+        "digital-marketing",
+        "content-creator",
+        "influencer",
+        "affiliate",
+        "cpm",
+        "cpc",
+        "cpa",
+        "ad-tech",
+        "programmatic",
+        "native-ads",
+        "video-ads",
+        "podcast-platforms",
+        "freelance-platforms",
+        "developer-tools",
+        "monetizedev",
+        "open-data"
+    ],
+    "author": "MonetizeDev.com <info@monetizedev.com>",
+    "license": "MIT",
+    "bugs": {
+        "url": "https://github.com/monetize-dev/monetizedev/issues"
+    },
+    "homepage": "https://monetizedev.com",
+    "engines": {
+        "node": ">=14.0.0"
+    },
+    "sideEffects": false
+}

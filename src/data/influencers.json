@@ -1,0 +1,950 @@
+{
+    "stats": {
+        "totalPlatforms": 50,
+        "totalCategories": 10,
+        "globalInfluencers": "50M+",
+        "marketSize": "$21B"
+    },
+    "categories": [
+        {
+            "id": "brand-partnerships",
+            "name": "Brand Partnership Platforms",
+            "icon": "handshake",
+            "iconColor": "#10B981",
+            "description": "Connect with brands for sponsored content and long-term partnerships",
+            "platforms": [
+                {
+                    "name": "AspireIQ (Aspire)",
+                    "domain": "aspire.io",
+                    "bestOf": "Enterprise Brand Deals",
+                    "verified": true,
+                    "popularity": "Very High",
+                    "revenueModel": "Free for Creators",
+                    "features": [
+                        "Campaign Matching",
+                        "Content Analytics",
+                        "Payment Protection",
+                        "Relationship CRM",
+                        "Portfolio"
+                    ],
+                    "requirements": "1K+ followers",
+                    "paymentMethods": "Bank, PayPal"
+                },
+                {
+                    "name": "Upfluence",
+                    "domain": "upfluence.com",
+                    "bestOf": "AI-Powered Matching",
+                    "verified": true,
+                    "popularity": "High",
+                    "revenueModel": "Brand Pays Platform",
+                    "features": [
+                        "AI Discovery",
+                        "Campaign Management",
+                        "Affiliate Links",
+                        "ROI Tracking",
+                        "Influencer CRM"
+                    ],
+                    "requirements": "Apply",
+                    "paymentMethods": "Direct from Brands"
+                },
+                {
+                    "name": "Grin",
+                    "domain": "grin.co",
+                    "bestOf": "DTC Brand Partnerships",
+                    "verified": true,
+                    "popularity": "High",
+                    "revenueModel": "Free for Creators",
+                    "features": [
+                        "Product Seeding",
+                        "Content Rights",
+                        "Payments",
+                        "Analytics",
+                        "Relationship Management"
+                    ],
+                    "requirements": "eCommerce focus",
+                    "paymentMethods": "PayPal, Bank"
+                },
+                {
+                    "name": "CreatorIQ",
+                    "domain": "creatoriq.com",
+                    "bestOf": "Fortune 500 Brands",
+                    "verified": true,
+                    "popularity": "High",
+                    "revenueModel": "Enterprise Platform",
+                    "features": [
+                        "Brand Safety",
+                        "Fraud Detection",
+                        "Global Reach",
+                        "Analytics",
+                        "Campaign Tools"
+                    ],
+                    "requirements": "Mid-tier+",
+                    "paymentMethods": "Enterprise"
+                },
+                {
+                    "name": "Klear",
+                    "domain": "klear.com",
+                    "bestOf": "Data-Driven Matching",
+                    "verified": true,
+                    "popularity": "Medium",
+                    "revenueModel": "Free for Creators",
+                    "features": [
+                        "Social Listening",
+                        "Influencer Score",
+                        "Campaign Tracking",
+                        "Competitor Analysis",
+                        "Reports"
+                    ],
+                    "requirements": "Apply",
+                    "paymentMethods": "Direct"
+                }
+            ]
+        },
+        {
+            "id": "influencer-marketplaces",
+            "name": "Influencer Marketplaces",
+            "icon": "store",
+            "iconColor": "#8B5CF6",
+            "description": "Discover and get discovered for paid collaborations",
+            "platforms": [
+                {
+                    "name": "Collabstr",
+                    "domain": "collabstr.com",
+                    "bestOf": "Direct Booking Platform",
+                    "verified": true,
+                    "popularity": "Very High",
+                    "revenueModel": "0% Fee for Creators",
+                    "features": [
+                        "Free Listings",
+                        "Secure Payments",
+                        "Reviews",
+                        "Multi-Platform",
+                        "Instant Booking"
+                    ],
+                    "requirements": "No minimum",
+                    "paymentMethods": "Stripe"
+                },
+                {
+                    "name": "Tribe",
+                    "domain": "tribegroup.co",
+                    "bestOf": "Self-Serve Campaigns",
+                    "verified": true,
+                    "popularity": "High",
+                    "revenueModel": "Per Campaign",
+                    "features": [
+                        "Pitch to Brands",
+                        "Content Library",
+                        "Analytics",
+                        "Fast Payments",
+                        "Mobile App"
+                    ],
+                    "requirements": "3K+ followers",
+                    "paymentMethods": "Bank Transfer"
+                },
+                {
+                    "name": "Heepsy",
+                    "domain": "heepsy.com",
+                    "bestOf": "Influencer Discovery",
+                    "verified": true,
+                    "popularity": "High",
+                    "revenueModel": "Free Profile",
+                    "features": [
+                        "Search Filters",
+                        "Audience Analytics",
+                        "Fake Follower Check",
+                        "Contact Info",
+                        "Lists"
+                    ],
+                    "requirements": "5K+ followers",
+                    "paymentMethods": "Direct"
+                },
+                {
+                    "name": "Influence.co",
+                    "domain": "influence.co",
+                    "bestOf": "Influencer Community",
+                    "verified": true,
+                    "popularity": "High",
+                    "revenueModel": "Free + Premium",
+                    "features": [
+                        "Profile Pages",
+                        "Job Board",
+                        "Rate Calculator",
+                        "Media Kit",
+                        "Networking"
+                    ],
+                    "requirements": "No minimum",
+                    "paymentMethods": "Direct"
+                },
+                {
+                    "name": "Brybe",
+                    "domain": "brybe.com",
+                    "bestOf": "Micro-Influencer Focus",
+                    "verified": true,
+                    "popularity": "Medium",
+                    "revenueModel": "Commission",
+                    "features": [
+                        "Campaign Briefs",
+                        "Content Approval",
+                        "Payments",
+                        "Analytics",
+                        "Chat"
+                    ],
+                    "requirements": "1K+ followers",
+                    "paymentMethods": "PayPal"
+                }
+            ]
+        },
+        {
+            "id": "sponsorship-platforms",
+            "name": "Sponsorship Platforms",
+            "icon": "sponsor",
+            "iconColor": "#F59E0B",
+            "description": "Find sponsorships for content, events, and personal brand",
+            "platforms": [
+                {
+                    "name": "YouTube BrandConnect",
+                    "domain": "youtube.com/brandconnect",
+                    "bestOf": "Official YouTube Sponsors",
+                    "verified": true,
+                    "popularity": "Very High",
+                    "revenueModel": "Revenue Share",
+                    "features": [
+                        "Brand Matching",
+                        "FTC Compliance",
+                        "Analytics",
+                        "Direct Deals",
+                        "Shopping Integration"
+                    ],
+                    "requirements": "YPP Members",
+                    "paymentMethods": "AdSense"
+                },
+                {
+                    "name": "Sponso",
+                    "domain": "sponso.io",
+                    "bestOf": "Podcast/Newsletter Sponsors",
+                    "verified": true,
+                    "popularity": "Medium",
+                    "revenueModel": "% of Deal",
+                    "features": [
+                        "Sponsor Matching",
+                        "Rate Negotiation",
+                        "Campaign Management",
+                        "Analytics",
+                        "Invoicing"
+                    ],
+                    "requirements": "1K+ audience",
+                    "paymentMethods": "Bank, PayPal"
+                },
+                {
+                    "name": "Podcorn",
+                    "domain": "podcorn.com",
+                    "bestOf": "Podcast Sponsorships",
+                    "verified": true,
+                    "popularity": "High",
+                    "revenueModel": "10% Fee",
+                    "features": [
+                        "Host-Read Ads",
+                        "Brand Matching",
+                        "Campaign Tracking",
+                        "Payments",
+                        "Marketplace"
+                    ],
+                    "requirements": "Active podcast",
+                    "paymentMethods": "PayPal"
+                },
+                {
+                    "name": "SponsorGap",
+                    "domain": "sponsorgap.com",
+                    "bestOf": "Sports & Gaming Sponsors",
+                    "verified": true,
+                    "popularity": "Medium",
+                    "revenueModel": "Free Listings",
+                    "features": [
+                        "Esports",
+                        "Athletes",
+                        "Events",
+                        "Brand Directory",
+                        "Proposals"
+                    ],
+                    "requirements": "No minimum",
+                    "paymentMethods": "Direct"
+                },
+                {
+                    "name": "OpenSponsorship",
+                    "domain": "opensponsorship.com",
+                    "bestOf": "Athlete Sponsorships",
+                    "verified": true,
+                    "popularity": "High",
+                    "revenueModel": "Platform Fee",
+                    "features": [
+                        "Brand Deals",
+                        "Product Sponsorships",
+                        "Events",
+                        "Negotiations",
+                        "Contracts"
+                    ],
+                    "requirements": "Athletes/Sports",
+                    "paymentMethods": "Bank"
+                }
+            ]
+        },
+        {
+            "id": "affiliate-marketing",
+            "name": "Affiliate Marketing",
+            "icon": "link",
+            "iconColor": "#EC4899",
+            "description": "Earn commissions by promoting products to your audience",
+            "platforms": [
+                {
+                    "name": "Amazon Associates",
+                    "domain": "affiliate-program.amazon.com",
+                    "bestOf": "Largest Product Range",
+                    "verified": true,
+                    "popularity": "Very High",
+                    "revenueModel": "1-10% Commission",
+                    "features": [
+                        "Millions of Products",
+                        "24hr Cookie",
+                        "Link Builder",
+                        "Reports",
+                        "Native Ads"
+                    ],
+                    "requirements": "Website/Social",
+                    "paymentMethods": "Direct Deposit, Check, Gift Card"
+                },
+                {
+                    "name": "LTK (LikeToKnowIt)",
+                    "domain": "shopltk.com",
+                    "bestOf": "Fashion & Lifestyle",
+                    "verified": true,
+                    "popularity": "Very High",
+                    "revenueModel": "Commission per Sale",
+                    "features": [
+                        "Shop Links",
+                        "Collabs",
+                        "Analytics",
+                        "App Features",
+                        "Brand Partnerships"
+                    ],
+                    "requirements": "Apply",
+                    "paymentMethods": "PayPal, Bank"
+                },
+                {
+                    "name": "ShareASale",
+                    "domain": "shareasale.com",
+                    "bestOf": "Multi-Brand Affiliate",
+                    "verified": true,
+                    "popularity": "High",
+                    "revenueModel": "Varies by Merchant",
+                    "features": [
+                        "6K+ Merchants",
+                        "Deep Linking",
+                        "Product API",
+                        "Reports",
+                        "Custom Tools"
+                    ],
+                    "requirements": "Website required",
+                    "paymentMethods": "Direct Deposit, Check"
+                },
+                {
+                    "name": "Impact",
+                    "domain": "impact.com",
+                    "bestOf": "Enterprise Affiliates",
+                    "verified": true,
+                    "popularity": "High",
+                    "revenueModel": "Performance-Based",
+                    "features": [
+                        "Partnership Cloud",
+                        "Tracking",
+                        "Attribution",
+                        "Fraud Protection",
+                        "Automation"
+                    ],
+                    "requirements": "Apply",
+                    "paymentMethods": "Various"
+                },
+                {
+                    "name": "Rakuten Advertising",
+                    "domain": "rakutenadvertising.com",
+                    "bestOf": "Global Brand Affiliates",
+                    "verified": true,
+                    "popularity": "High",
+                    "revenueModel": "Commission",
+                    "features": [
+                        "Premium Brands",
+                        "Global Reach",
+                        "Curated Network",
+                        "Deep Insights",
+                        "Support"
+                    ],
+                    "requirements": "Apply",
+                    "paymentMethods": "PayPal, Check"
+                }
+            ]
+        },
+        {
+            "id": "ugc-platforms",
+            "name": "UGC Creator Platforms",
+            "icon": "camera",
+            "iconColor": "#06B6D4",
+            "description": "Create user-generated content for brands without posting on your own channels",
+            "platforms": [
+                {
+                    "name": "Billo",
+                    "domain": "billo.app",
+                    "bestOf": "Video UGC for Brands",
+                    "verified": true,
+                    "popularity": "Very High",
+                    "revenueModel": "$100-500 per Video",
+                    "features": [
+                        "Video Briefs",
+                        "Fast Payments",
+                        "No Posting Required",
+                        "Mobile App",
+                        "Revisions"
+                    ],
+                    "requirements": "Apply",
+                    "paymentMethods": "PayPal"
+                },
+                {
+                    "name": "Trend",
+                    "domain": "trend.io",
+                    "bestOf": "Premium UGC Network",
+                    "verified": true,
+                    "popularity": "High",
+                    "revenueModel": "Per Project",
+                    "features": [
+                        "Top Brands",
+                        "Product Seeding",
+                        "Content Rights",
+                        "Fast Turnaround",
+                        "Support"
+                    ],
+                    "requirements": "Portfolio",
+                    "paymentMethods": "Stripe"
+                },
+                {
+                    "name": "JoinBrands",
+                    "domain": "joinbrands.com",
+                    "bestOf": "Marketplace for UGC",
+                    "verified": true,
+                    "popularity": "High",
+                    "revenueModel": "Per Content Piece",
+                    "features": [
+                        "Browse Campaigns",
+                        "Quick Apply",
+                        "Payments",
+                        "Reviews",
+                        "Portfolio"
+                    ],
+                    "requirements": "No minimum",
+                    "paymentMethods": "PayPal"
+                },
+                {
+                    "name": "Insense",
+                    "domain": "insense.pro",
+                    "bestOf": "UGC + Paid Ads",
+                    "verified": true,
+                    "popularity": "High",
+                    "revenueModel": "Per Asset",
+                    "features": [
+                        "Creative Briefs",
+                        "Whitelisting",
+                        "Spark Ads",
+                        "Fast Matching",
+                        "Chat"
+                    ],
+                    "requirements": "Apply",
+                    "paymentMethods": "PayPal, Bank"
+                },
+                {
+                    "name": "Cohley",
+                    "domain": "cohley.com",
+                    "bestOf": "Enterprise UGC",
+                    "verified": true,
+                    "popularity": "Medium",
+                    "revenueModel": "Per Project",
+                    "features": [
+                        "Photo & Video",
+                        "Content Rights",
+                        "Brand Guidelines",
+                        "Quality Control",
+                        "Licensing"
+                    ],
+                    "requirements": "Apply",
+                    "paymentMethods": "Bank"
+                }
+            ]
+        },
+        {
+            "id": "talent-agencies",
+            "name": "Talent Management & Agencies",
+            "icon": "users",
+            "iconColor": "#EF4444",
+            "description": "Professional representation for brand deals, PR, and career management",
+            "platforms": [
+                {
+                    "name": "Viral Nation",
+                    "domain": "viralnation.com",
+                    "bestOf": "Full-Service Talent Agency",
+                    "verified": true,
+                    "popularity": "Very High",
+                    "revenueModel": "Management %",
+                    "features": [
+                        "Brand Deals",
+                        "Content Strategy",
+                        "PR",
+                        "Legal Support",
+                        "Global Reach"
+                    ],
+                    "requirements": "100K+ followers",
+                    "paymentMethods": "Contract-Based"
+                },
+                {
+                    "name": "Digital Brand Architects",
+                    "domain": "digitalbrandarchitects.com",
+                    "bestOf": "Lifestyle Influencers",
+                    "verified": true,
+                    "popularity": "High",
+                    "revenueModel": "Commission",
+                    "features": [
+                        "Brand Partnerships",
+                        "Content Development",
+                        "Business Building",
+                        "Legal",
+                        "PR"
+                    ],
+                    "requirements": "Mid-tier+",
+                    "paymentMethods": "Contract-Based"
+                },
+                {
+                    "name": "Gleam Futures",
+                    "domain": "gleamfutures.com",
+                    "bestOf": "UK Top Agency",
+                    "verified": true,
+                    "popularity": "High",
+                    "revenueModel": "Management %",
+                    "features": [
+                        "Talent Management",
+                        "Brand Deals",
+                        "Book Deals",
+                        "Merchandise",
+                        "Events"
+                    ],
+                    "requirements": "Apply",
+                    "paymentMethods": "Contract-Based"
+                },
+                {
+                    "name": "Select Management",
+                    "domain": "selectmanagement.com",
+                    "bestOf": "Premium Creator Talent",
+                    "verified": true,
+                    "popularity": "Medium",
+                    "revenueModel": "Commission",
+                    "features": [
+                        "Campaign Execution",
+                        "IP Development",
+                        "Legal Affairs",
+                        "Media Training",
+                        "PR"
+                    ],
+                    "requirements": "Apply",
+                    "paymentMethods": "Contract-Based"
+                },
+                {
+                    "name": "Night Media",
+                    "domain": "night.co",
+                    "bestOf": "YouTube/Gaming Focus",
+                    "verified": true,
+                    "popularity": "High",
+                    "revenueModel": "Management Fee",
+                    "features": [
+                        "YouTube Focus",
+                        "Merchandise",
+                        "Podcasts",
+                        "Ventures",
+                        "360 Management"
+                    ],
+                    "requirements": "Top-tier",
+                    "paymentMethods": "Contract-Based"
+                }
+            ]
+        },
+        {
+            "id": "analytics-tools",
+            "name": "Analytics & Insights",
+            "icon": "chart",
+            "iconColor": "#3B82F6",
+            "description": "Track your growth, engagement, and optimize your influencer strategy",
+            "platforms": [
+                {
+                    "name": "Social Blade",
+                    "domain": "socialblade.com",
+                    "bestOf": "Free Public Stats",
+                    "verified": true,
+                    "popularity": "Very High",
+                    "revenueModel": "Free + Premium",
+                    "features": [
+                        "Growth Tracking",
+                        "Earnings Estimates",
+                        "Comparisons",
+                        "Live Counts",
+                        "History"
+                    ],
+                    "requirements": "Public Profile",
+                    "paymentMethods": "N/A"
+                },
+                {
+                    "name": "HypeAuditor",
+                    "domain": "hypeauditor.com",
+                    "bestOf": "Audience Quality Analysis",
+                    "verified": true,
+                    "popularity": "High",
+                    "revenueModel": "Subscription",
+                    "features": [
+                        "Fake Follower Check",
+                        "Demographics",
+                        "Engagement Rate",
+                        "Market Reports",
+                        "Competitor Analysis"
+                    ],
+                    "requirements": "No minimum",
+                    "paymentMethods": "Card"
+                },
+                {
+                    "name": "Iconosquare",
+                    "domain": "iconosquare.com",
+                    "bestOf": "IG & TikTok Analytics",
+                    "verified": true,
+                    "popularity": "High",
+                    "revenueModel": "Subscription",
+                    "features": [
+                        "Analytics",
+                        "Scheduling",
+                        "Monitoring",
+                        "Reports",
+                        "Competitors"
+                    ],
+                    "requirements": "No minimum",
+                    "paymentMethods": "Card"
+                },
+                {
+                    "name": "Sprout Social",
+                    "domain": "sproutsocial.com",
+                    "bestOf": "Enterprise Analytics",
+                    "verified": true,
+                    "popularity": "High",
+                    "revenueModel": "Subscription",
+                    "features": [
+                        "Unified Inbox",
+                        "Publishing",
+                        "Analytics",
+                        "Listening",
+                        "Advocacy"
+                    ],
+                    "requirements": "No minimum",
+                    "paymentMethods": "Card"
+                },
+                {
+                    "name": "Not Just Analytics",
+                    "domain": "notjustanalytics.com",
+                    "bestOf": "Instagram Deep Insights",
+                    "verified": true,
+                    "popularity": "Medium",
+                    "revenueModel": "Free + Premium",
+                    "features": [
+                        "Profile Analysis",
+                        "Fake Followers",
+                        "Best Time to Post",
+                        "Hashtag Analysis",
+                        "Reports"
+                    ],
+                    "requirements": "No minimum",
+                    "paymentMethods": "Card"
+                }
+            ]
+        },
+        {
+            "id": "mediakit-tools",
+            "name": "Media Kit & Rate Cards",
+            "icon": "document",
+            "iconColor": "#14B8A6",
+            "description": "Create professional media kits and determine your rates",
+            "platforms": [
+                {
+                    "name": "Canva Media Kit",
+                    "domain": "canva.com",
+                    "bestOf": "Beautiful Templates",
+                    "verified": true,
+                    "popularity": "Very High",
+                    "revenueModel": "Free + Pro",
+                    "features": [
+                        "Templates",
+                        "Brand Kit",
+                        "Stats Graphics",
+                        "PDF Export",
+                        "Collaboration"
+                    ],
+                    "requirements": "No minimum",
+                    "paymentMethods": "N/A"
+                },
+                {
+                    "name": "MediaKits.com",
+                    "domain": "mediakits.com",
+                    "bestOf": "Auto-Updating Stats",
+                    "verified": true,
+                    "popularity": "High",
+                    "revenueModel": "Free + Premium",
+                    "features": [
+                        "Live Stats",
+                        "Rate Calculator",
+                        "One-Link",
+                        "Analytics",
+                        "Custom Branding"
+                    ],
+                    "requirements": "No minimum",
+                    "paymentMethods": "Card"
+                },
+                {
+                    "name": "Inzpire.me",
+                    "domain": "inzpire.me",
+                    "bestOf": "Rate Calculator",
+                    "verified": true,
+                    "popularity": "High",
+                    "revenueModel": "Free Tool",
+                    "features": [
+                        "Rate Suggestions",
+                        "Engagement Calc",
+                        "Industry Benchmarks",
+                        "Media Kit",
+                        "Brand Outreach"
+                    ],
+                    "requirements": "No minimum",
+                    "paymentMethods": "N/A"
+                },
+                {
+                    "name": "Influencer Rate Card",
+                    "domain": "influencerratecard.com",
+                    "bestOf": "Industry Rate Data",
+                    "verified": true,
+                    "popularity": "Medium",
+                    "revenueModel": "Free",
+                    "features": [
+                        "Rate Benchmarks",
+                        "Calculator",
+                        "Industry Data",
+                        "Comparisons",
+                        "Tips"
+                    ],
+                    "requirements": "No minimum",
+                    "paymentMethods": "N/A"
+                },
+                {
+                    "name": "Beacons",
+                    "domain": "beacons.ai",
+                    "bestOf": "All-in-One Creator Page",
+                    "verified": true,
+                    "popularity": "High",
+                    "revenueModel": "Free + Pro",
+                    "features": [
+                        "Media Kit",
+                        "Link in Bio",
+                        "Store",
+                        "Email Capture",
+                        "Analytics"
+                    ],
+                    "requirements": "No minimum",
+                    "paymentMethods": "Stripe"
+                }
+            ]
+        },
+        {
+            "id": "contracts-legal",
+            "name": "Contracts & Legal",
+            "icon": "shield",
+            "iconColor": "#6366F1",
+            "description": "Protect yourself with proper contracts and legal documentation",
+            "platforms": [
+                {
+                    "name": "Influencer Contract Templates",
+                    "domain": "influencercontracts.com",
+                    "bestOf": "Ready-to-Use Contracts",
+                    "verified": true,
+                    "popularity": "High",
+                    "revenueModel": "One-Time Purchase",
+                    "features": [
+                        "Brand Deal Templates",
+                        "Collaboration Agreements",
+                        "NDA Templates",
+                        "Usage Rights",
+                        "Customizable"
+                    ],
+                    "requirements": "No minimum",
+                    "paymentMethods": "Card"
+                },
+                {
+                    "name": "HelloSign",
+                    "domain": "hellosign.com",
+                    "bestOf": "Easy E-Signatures",
+                    "verified": true,
+                    "popularity": "Very High",
+                    "revenueModel": "Free + Paid",
+                    "features": [
+                        "E-Signatures",
+                        "Templates",
+                        "Audit Trail",
+                        "Mobile App",
+                        "Integrations"
+                    ],
+                    "requirements": "No minimum",
+                    "paymentMethods": "Card"
+                },
+                {
+                    "name": "DocuSign",
+                    "domain": "docusign.com",
+                    "bestOf": "Enterprise E-Signatures",
+                    "verified": true,
+                    "popularity": "Very High",
+                    "revenueModel": "Subscription",
+                    "features": [
+                        "Digital Signatures",
+                        "Contract Lifecycle",
+                        "Templates",
+                        "Mobile",
+                        "Security"
+                    ],
+                    "requirements": "No minimum",
+                    "paymentMethods": "Card"
+                },
+                {
+                    "name": "Honeybook",
+                    "domain": "honeybook.com",
+                    "bestOf": "Creator Business Management",
+                    "verified": true,
+                    "popularity": "High",
+                    "revenueModel": "Subscription",
+                    "features": [
+                        "Contracts",
+                        "Invoicing",
+                        "Payments",
+                        "Scheduling",
+                        "Automation"
+                    ],
+                    "requirements": "No minimum",
+                    "paymentMethods": "Card"
+                },
+                {
+                    "name": "LegalZoom",
+                    "domain": "legalzoom.com",
+                    "bestOf": "Business Formation",
+                    "verified": true,
+                    "popularity": "High",
+                    "revenueModel": "Per Service",
+                    "features": [
+                        "LLC Formation",
+                        "Trademarks",
+                        "Contracts",
+                        "Legal Advice",
+                        "Compliance"
+                    ],
+                    "requirements": "No minimum",
+                    "paymentMethods": "Card"
+                }
+            ]
+        },
+        {
+            "id": "payment-invoicing",
+            "name": "Payments & Invoicing",
+            "icon": "wallet",
+            "iconColor": "#84CC16",
+            "description": "Get paid professionally and manage your influencer income",
+            "platforms": [
+                {
+                    "name": "Wave",
+                    "domain": "waveapps.com",
+                    "bestOf": "Free Invoicing",
+                    "verified": true,
+                    "popularity": "Very High",
+                    "revenueModel": "Free",
+                    "features": [
+                        "Invoicing",
+                        "Accounting",
+                        "Receipts",
+                        "Reports",
+                        "Payments"
+                    ],
+                    "requirements": "No minimum",
+                    "paymentMethods": "Bank, Card"
+                },
+                {
+                    "name": "PayPal Business",
+                    "domain": "paypal.com/business",
+                    "bestOf": "Universal Payments",
+                    "verified": true,
+                    "popularity": "Very High",
+                    "revenueModel": "Transaction Fees",
+                    "features": [
+                        "Invoicing",
+                        "International",
+                        "Buyer Protection",
+                        "Business Account",
+                        "Reports"
+                    ],
+                    "requirements": "No minimum",
+                    "paymentMethods": "PayPal"
+                },
+                {
+                    "name": "Stripe",
+                    "domain": "stripe.com",
+                    "bestOf": "Developer-Friendly",
+                    "verified": true,
+                    "popularity": "Very High",
+                    "revenueModel": "2.9% + 30¢",
+                    "features": [
+                        "Payment Links",
+                        "Invoicing",
+                        "Subscriptions",
+                        "Global",
+                        "Dashboard"
+                    ],
+                    "requirements": "No minimum",
+                    "paymentMethods": "Bank"
+                },
+                {
+                    "name": "Payoneer",
+                    "domain": "payoneer.com",
+                    "bestOf": "Global Payments",
+                    "verified": true,
+                    "popularity": "High",
+                    "revenueModel": "Low Fees",
+                    "features": [
+                        "Multi-Currency",
+                        "Global Receiving",
+                        "Marketplace Payouts",
+                        "Card",
+                        "Working Capital"
+                    ],
+                    "requirements": "No minimum",
+                    "paymentMethods": "Bank, Card"
+                },
+                {
+                    "name": "Lumanu",
+                    "domain": "lumanu.com",
+                    "bestOf": "Influencer Payments",
+                    "verified": true,
+                    "popularity": "Medium",
+                    "revenueModel": "Free for Creators",
+                    "features": [
+                        "Fast Payments",
+                        "Contracts",
+                        "Tax Docs",
+                        "Expense Tracking",
+                        "Brand Payments"
+                    ],
+                    "requirements": "No minimum",
+                    "paymentMethods": "Bank"
+                }
+            ]
+        }
+    ]
+}

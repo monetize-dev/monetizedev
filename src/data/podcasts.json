@@ -1,0 +1,950 @@
+{
+    "stats": {
+        "totalPlatforms": 50,
+        "totalCategories": 10,
+        "globalPodcasts": "5M+",
+        "marketSize": "$4B"
+    },
+    "categories": [
+        {
+            "id": "hosting-platforms",
+            "name": "Podcast Hosting",
+            "icon": "server",
+            "iconColor": "#8B5CF6",
+            "description": "Host and distribute your podcast to all major platforms",
+            "platforms": [
+                {
+                    "name": "Spotify for Podcasters",
+                    "domain": "podcasters.spotify.com",
+                    "bestOf": "Free Hosting + Spotify",
+                    "verified": true,
+                    "popularity": "Very High",
+                    "revenueModel": "Free",
+                    "features": [
+                        "Unlimited Hosting",
+                        "Analytics",
+                        "Video Podcasts",
+                        "Subscriptions",
+                        "Music + Talk"
+                    ],
+                    "requirements": "Free",
+                    "paymentMethods": "Spotify Payouts"
+                },
+                {
+                    "name": "Buzzsprout",
+                    "domain": "buzzsprout.com",
+                    "bestOf": "Beginner Friendly",
+                    "verified": true,
+                    "popularity": "Very High",
+                    "revenueModel": "Free + $12/mo",
+                    "features": [
+                        "Easy Upload",
+                        "Distribution",
+                        "Analytics",
+                        "Transcription",
+                        "Affiliate"
+                    ],
+                    "requirements": "Free tier available",
+                    "paymentMethods": "PayPal"
+                },
+                {
+                    "name": "Transistor",
+                    "domain": "transistor.fm",
+                    "bestOf": "Multiple Shows",
+                    "verified": true,
+                    "popularity": "High",
+                    "revenueModel": "$19/mo+",
+                    "features": [
+                        "Unlimited Shows",
+                        "Private Podcasts",
+                        "Analytics",
+                        "Team Access",
+                        "Website"
+                    ],
+                    "requirements": "Paid only",
+                    "paymentMethods": "Stripe"
+                },
+                {
+                    "name": "Podbean",
+                    "domain": "podbean.com",
+                    "bestOf": "All-in-One Platform",
+                    "verified": true,
+                    "popularity": "High",
+                    "revenueModel": "Free + $9/mo",
+                    "features": [
+                        "Hosting",
+                        "Monetization",
+                        "Live Streaming",
+                        "App",
+                        "Premium Content"
+                    ],
+                    "requirements": "Free tier available",
+                    "paymentMethods": "PayPal, Payoneer"
+                },
+                {
+                    "name": "Captivate",
+                    "domain": "captivate.fm",
+                    "bestOf": "Growth Focused",
+                    "verified": true,
+                    "popularity": "High",
+                    "revenueModel": "$19/mo+",
+                    "features": [
+                        "AMIE Analytics",
+                        "Marketing Tools",
+                        "Sponsorship",
+                        "Team",
+                        "Website"
+                    ],
+                    "requirements": "Paid only",
+                    "paymentMethods": "Stripe"
+                }
+            ]
+        },
+        {
+            "id": "ad-networks",
+            "name": "Podcast Advertising",
+            "icon": "megaphone",
+            "iconColor": "#F59E0B",
+            "description": "Monetize your podcast with advertising networks",
+            "platforms": [
+                {
+                    "name": "Spotify Ad Studio",
+                    "domain": "ads.spotify.com",
+                    "bestOf": "Spotify Native Ads",
+                    "verified": true,
+                    "popularity": "Very High",
+                    "revenueModel": "CPM",
+                    "features": [
+                        "Audio Ads",
+                        "Video Ads",
+                        "Targeting",
+                        "Analytics",
+                        "Self-Serve"
+                    ],
+                    "requirements": "Spotify Hosted",
+                    "paymentMethods": "Via Spotify"
+                },
+                {
+                    "name": "Podcorn",
+                    "domain": "podcorn.com",
+                    "bestOf": "Host-Read Sponsorships",
+                    "verified": true,
+                    "popularity": "High",
+                    "revenueModel": "10% Fee",
+                    "features": [
+                        "Brand Matching",
+                        "Host-Read Ads",
+                        "Campaign Management",
+                        "Analytics",
+                        "Direct Deals"
+                    ],
+                    "requirements": "Active Podcast",
+                    "paymentMethods": "PayPal"
+                },
+                {
+                    "name": "AdvertiseCast",
+                    "domain": "advertisecast.com",
+                    "bestOf": "Podcast Ad Marketplace",
+                    "verified": true,
+                    "popularity": "High",
+                    "revenueModel": "30% Commission",
+                    "features": [
+                        "Ad Marketplace",
+                        "Dynamic Insertion",
+                        "Campaign Tools",
+                        "Analytics",
+                        "Programmatic"
+                    ],
+                    "requirements": "5K downloads/ep",
+                    "paymentMethods": "PayPal, Check"
+                },
+                {
+                    "name": "Acast",
+                    "domain": "acast.com",
+                    "bestOf": "Global Ad Network",
+                    "verified": true,
+                    "popularity": "High",
+                    "revenueModel": "Revenue Share",
+                    "features": [
+                        "Dynamic Ads",
+                        "Sponsorships",
+                        "Marketplace",
+                        "Analytics",
+                        "Distribution"
+                    ],
+                    "requirements": "Apply",
+                    "paymentMethods": "Bank Transfer"
+                },
+                {
+                    "name": "Megaphone",
+                    "domain": "megaphone.fm",
+                    "bestOf": "Enterprise Podcasting",
+                    "verified": true,
+                    "popularity": "High",
+                    "revenueModel": "Enterprise",
+                    "features": [
+                        "Dynamic Ads",
+                        "Targeting",
+                        "Analytics",
+                        "Network Tools",
+                        "Spotify Integration"
+                    ],
+                    "requirements": "Enterprise",
+                    "paymentMethods": "Enterprise"
+                }
+            ]
+        },
+        {
+            "id": "monetization",
+            "name": "Podcast Monetization",
+            "icon": "dollar",
+            "iconColor": "#10B981",
+            "description": "Multiple ways to monetize your podcast beyond ads",
+            "platforms": [
+                {
+                    "name": "Patreon",
+                    "domain": "patreon.com",
+                    "bestOf": "Fan Memberships",
+                    "verified": true,
+                    "popularity": "Very High",
+                    "revenueModel": "5-12% Fee",
+                    "features": [
+                        "Membership Tiers",
+                        "Exclusive Episodes",
+                        "Discord",
+                        "Merch",
+                        "Early Access"
+                    ],
+                    "requirements": "No minimum",
+                    "paymentMethods": "PayPal, Payoneer"
+                },
+                {
+                    "name": "Supercast",
+                    "domain": "supercast.com",
+                    "bestOf": "Premium Subscriptions",
+                    "verified": true,
+                    "popularity": "High",
+                    "revenueModel": "8.5% Fee",
+                    "features": [
+                        "Private Feed",
+                        "Apple Integration",
+                        "Trials",
+                        "Analytics",
+                        "Website"
+                    ],
+                    "requirements": "No minimum",
+                    "paymentMethods": "Stripe"
+                },
+                {
+                    "name": "Glow.fm",
+                    "domain": "glow.fm",
+                    "bestOf": "Listener Support",
+                    "verified": true,
+                    "popularity": "Medium",
+                    "revenueModel": "8.5% Fee",
+                    "features": [
+                        "Subscriptions",
+                        "Private Feed",
+                        "Easy Setup",
+                        "Analytics",
+                        "Integrations"
+                    ],
+                    "requirements": "No minimum",
+                    "paymentMethods": "Stripe"
+                },
+                {
+                    "name": "Buy Me a Coffee",
+                    "domain": "buymeacoffee.com",
+                    "bestOf": "One-Time Tips",
+                    "verified": true,
+                    "popularity": "High",
+                    "revenueModel": "5% Fee",
+                    "features": [
+                        "Tips",
+                        "Memberships",
+                        "Extras",
+                        "Shop",
+                        "Thank You Page"
+                    ],
+                    "requirements": "No minimum",
+                    "paymentMethods": "Stripe, PayPal"
+                },
+                {
+                    "name": "Memberful",
+                    "domain": "memberful.com",
+                    "bestOf": "Custom Memberships",
+                    "verified": true,
+                    "popularity": "High",
+                    "revenueModel": "4.9% Fee",
+                    "features": [
+                        "Memberships",
+                        "Private Podcast",
+                        "WordPress",
+                        "Custom Branding",
+                        "Gifts"
+                    ],
+                    "requirements": "No minimum",
+                    "paymentMethods": "Stripe"
+                }
+            ]
+        },
+        {
+            "id": "distribution",
+            "name": "Podcast Distribution",
+            "icon": "globe",
+            "iconColor": "#3B82F6",
+            "description": "Get your podcast on all major listening platforms",
+            "platforms": [
+                {
+                    "name": "Apple Podcasts",
+                    "domain": "podcasters.apple.com",
+                    "bestOf": "Largest Podcast Directory",
+                    "verified": true,
+                    "popularity": "Very High",
+                    "revenueModel": "Free + Subscriptions",
+                    "features": [
+                        "Global Reach",
+                        "Subscriptions",
+                        "Analytics",
+                        "Marketing",
+                        "Categories"
+                    ],
+                    "requirements": "RSS Feed",
+                    "paymentMethods": "Apple Pay"
+                },
+                {
+                    "name": "Spotify",
+                    "domain": "spotify.com/podcasters",
+                    "bestOf": "#1 Podcast Platform",
+                    "verified": true,
+                    "popularity": "Very High",
+                    "revenueModel": "Free",
+                    "features": [
+                        "Video Podcasts",
+                        "Analytics",
+                        "Q&A",
+                        "Polls",
+                        "Music + Talk"
+                    ],
+                    "requirements": "RSS Feed",
+                    "paymentMethods": "Spotify Payouts"
+                },
+                {
+                    "name": "YouTube Podcasts",
+                    "domain": "youtube.com/podcasts",
+                    "bestOf": "Video + Audio",
+                    "verified": true,
+                    "popularity": "Very High",
+                    "revenueModel": "Ad Revenue",
+                    "features": [
+                        "Video",
+                        "Shorts",
+                        "Community",
+                        "Analytics",
+                        "Monetization"
+                    ],
+                    "requirements": "Channel",
+                    "paymentMethods": "AdSense"
+                },
+                {
+                    "name": "Amazon Music",
+                    "domain": "music.amazon.com/podcasts",
+                    "bestOf": "Alexa Integration",
+                    "verified": true,
+                    "popularity": "High",
+                    "revenueModel": "Free",
+                    "features": [
+                        "Alexa Skills",
+                        "Wide Reach",
+                        "Analytics",
+                        "Categories",
+                        "Global"
+                    ],
+                    "requirements": "RSS Feed",
+                    "paymentMethods": "N/A"
+                },
+                {
+                    "name": "iHeartRadio",
+                    "domain": "iheart.com/podcast",
+                    "bestOf": "Radio Network",
+                    "verified": true,
+                    "popularity": "High",
+                    "revenueModel": "Free",
+                    "features": [
+                        "Radio Integration",
+                        "Wide Reach",
+                        "Premium Placement",
+                        "Analytics",
+                        "Cross-Promo"
+                    ],
+                    "requirements": "Apply",
+                    "paymentMethods": "N/A"
+                }
+            ]
+        },
+        {
+            "id": "analytics",
+            "name": "Podcast Analytics",
+            "icon": "chart",
+            "iconColor": "#EC4899",
+            "description": "Track downloads, listeners, and podcast performance",
+            "platforms": [
+                {
+                    "name": "Chartable",
+                    "domain": "chartable.com",
+                    "bestOf": "Advanced Analytics",
+                    "verified": true,
+                    "popularity": "Very High",
+                    "revenueModel": "Free + $20/mo",
+                    "features": [
+                        "SmartLinks",
+                        "Attribution",
+                        "Charts Tracking",
+                        "Team",
+                        "API"
+                    ],
+                    "requirements": "RSS Feed",
+                    "paymentMethods": "Card"
+                },
+                {
+                    "name": "Podtrac",
+                    "domain": "podtrac.com",
+                    "bestOf": "Industry Standard",
+                    "verified": true,
+                    "popularity": "High",
+                    "revenueModel": "Free",
+                    "features": [
+                        "Download Tracking",
+                        "Demographics",
+                        "Rankings",
+                        "Certification",
+                        "Publisher Tools"
+                    ],
+                    "requirements": "Free",
+                    "paymentMethods": "N/A"
+                },
+                {
+                    "name": "Spotify for Podcasters Analytics",
+                    "domain": "podcasters.spotify.com",
+                    "bestOf": "Spotify Insights",
+                    "verified": true,
+                    "popularity": "Very High",
+                    "revenueModel": "Free",
+                    "features": [
+                        "Listener Data",
+                        "Episode Stats",
+                        "Demographics",
+                        "Realtime",
+                        "Trends"
+                    ],
+                    "requirements": "Spotify Hosted",
+                    "paymentMethods": "N/A"
+                },
+                {
+                    "name": "OP3",
+                    "domain": "op3.dev",
+                    "bestOf": "Open Source Analytics",
+                    "verified": true,
+                    "popularity": "Medium",
+                    "revenueModel": "Free",
+                    "features": [
+                        "Open Source",
+                        "Privacy-First",
+                        "Basic Stats",
+                        "API",
+                        "Free Forever"
+                    ],
+                    "requirements": "RSS Prefix",
+                    "paymentMethods": "N/A"
+                },
+                {
+                    "name": "Blubrry Stats",
+                    "domain": "blubrry.com",
+                    "bestOf": "IAB Certified",
+                    "verified": true,
+                    "popularity": "High",
+                    "revenueModel": "$12/mo+",
+                    "features": [
+                        "IAB Certified",
+                        "Geo Data",
+                        "Apps Data",
+                        "Historical",
+                        "WordPress"
+                    ],
+                    "requirements": "Blubrry Hosting",
+                    "paymentMethods": "Card"
+                }
+            ]
+        },
+        {
+            "id": "recording",
+            "name": "Recording & Production",
+            "icon": "microphone",
+            "iconColor": "#EF4444",
+            "description": "Professional tools for recording podcast episodes",
+            "platforms": [
+                {
+                    "name": "Riverside.fm",
+                    "domain": "riverside.fm",
+                    "bestOf": "Studio Quality Remote",
+                    "verified": true,
+                    "popularity": "Very High",
+                    "revenueModel": "Free + $15/mo",
+                    "features": [
+                        "4K Video",
+                        "Lossless Audio",
+                        "Local Recording",
+                        "Transcription",
+                        "Clips"
+                    ],
+                    "requirements": "Browser",
+                    "paymentMethods": "Card"
+                },
+                {
+                    "name": "Zencastr",
+                    "domain": "zencastr.com",
+                    "bestOf": "Free Remote Recording",
+                    "verified": true,
+                    "popularity": "High",
+                    "revenueModel": "Free + $20/mo",
+                    "features": [
+                        "Separate Tracks",
+                        "Postproduction",
+                        "Soundboard",
+                        "Video",
+                        "Editing"
+                    ],
+                    "requirements": "Browser",
+                    "paymentMethods": "Card"
+                },
+                {
+                    "name": "SquadCast",
+                    "domain": "squadcast.fm",
+                    "bestOf": "Descript Integration",
+                    "verified": true,
+                    "popularity": "High",
+                    "revenueModel": "$12/mo+",
+                    "features": [
+                        "HD Video",
+                        "Separate Tracks",
+                        "Green Room",
+                        "Backup",
+                        "Cloud Recording"
+                    ],
+                    "requirements": "Browser",
+                    "paymentMethods": "Card"
+                },
+                {
+                    "name": "Streamyard",
+                    "domain": "streamyard.com",
+                    "bestOf": "Live + Recording",
+                    "verified": true,
+                    "popularity": "High",
+                    "revenueModel": "Free + $20/mo",
+                    "features": [
+                        "Multistream",
+                        "Guests",
+                        "Branding",
+                        "Recording",
+                        "Comments"
+                    ],
+                    "requirements": "Browser",
+                    "paymentMethods": "Card"
+                },
+                {
+                    "name": "Cleanfeed",
+                    "domain": "cleanfeed.net",
+                    "bestOf": "Radio-Quality Audio",
+                    "verified": true,
+                    "popularity": "Medium",
+                    "revenueModel": "Free + $22/mo",
+                    "features": [
+                        "Studio Audio",
+                        "Low Latency",
+                        "Recording",
+                        "Multi-Track",
+                        "Browser"
+                    ],
+                    "requirements": "Browser",
+                    "paymentMethods": "Card"
+                }
+            ]
+        },
+        {
+            "id": "editing",
+            "name": "Podcast Editing",
+            "icon": "scissors",
+            "iconColor": "#6366F1",
+            "description": "Edit and produce professional podcast episodes",
+            "platforms": [
+                {
+                    "name": "Descript",
+                    "domain": "descript.com",
+                    "bestOf": "Edit Audio Like Docs",
+                    "verified": true,
+                    "popularity": "Very High",
+                    "revenueModel": "Free + $12/mo",
+                    "features": [
+                        "Text-Based Editing",
+                        "Overdub AI",
+                        "Filler Removal",
+                        "Transcription",
+                        "Video"
+                    ],
+                    "requirements": "Desktop App",
+                    "paymentMethods": "Card"
+                },
+                {
+                    "name": "Adobe Podcast",
+                    "domain": "podcast.adobe.com",
+                    "bestOf": "AI Audio Enhancement",
+                    "verified": true,
+                    "popularity": "High",
+                    "revenueModel": "Free + CC",
+                    "features": [
+                        "Enhance Speech",
+                        "Transcription",
+                        "Remote Record",
+                        "AI Tools",
+                        "Browser"
+                    ],
+                    "requirements": "Browser/CC",
+                    "paymentMethods": "Adobe CC"
+                },
+                {
+                    "name": "Audacity",
+                    "domain": "audacityteam.org",
+                    "bestOf": "Free Open Source",
+                    "verified": true,
+                    "popularity": "Very High",
+                    "revenueModel": "Free",
+                    "features": [
+                        "Multi-Track",
+                        "Effects",
+                        "Plugins",
+                        "Cross-Platform",
+                        "No Limits"
+                    ],
+                    "requirements": "Desktop",
+                    "paymentMethods": "N/A"
+                },
+                {
+                    "name": "Hindenburg",
+                    "domain": "hindenburg.com",
+                    "bestOf": "Pro Podcast Editor",
+                    "verified": true,
+                    "popularity": "High",
+                    "revenueModel": "$95 one-time",
+                    "features": [
+                        "Voice Profiler",
+                        "Loudness",
+                        "Clipboard",
+                        "Auto-Level",
+                        "Publishing"
+                    ],
+                    "requirements": "Desktop",
+                    "paymentMethods": "Card"
+                },
+                {
+                    "name": "Alitu",
+                    "domain": "alitu.com",
+                    "bestOf": "Automated Editing",
+                    "verified": true,
+                    "popularity": "Medium",
+                    "revenueModel": "$38/mo",
+                    "features": [
+                        "Auto Cleanup",
+                        "Music Library",
+                        "Templates",
+                        "Publishing",
+                        "Call Recording"
+                    ],
+                    "requirements": "Browser",
+                    "paymentMethods": "Card"
+                }
+            ]
+        },
+        {
+            "id": "transcription",
+            "name": "Transcription & SEO",
+            "icon": "document",
+            "iconColor": "#14B8A6",
+            "description": "Transcribe episodes for accessibility and SEO",
+            "platforms": [
+                {
+                    "name": "Otter.ai",
+                    "domain": "otter.ai",
+                    "bestOf": "AI Transcription",
+                    "verified": true,
+                    "popularity": "Very High",
+                    "revenueModel": "Free + $10/mo",
+                    "features": [
+                        "Realtime Transcription",
+                        "Speaker ID",
+                        "Search",
+                        "Summary",
+                        "Export"
+                    ],
+                    "requirements": "Audio/Video",
+                    "paymentMethods": "Card"
+                },
+                {
+                    "name": "Rev",
+                    "domain": "rev.com",
+                    "bestOf": "Human Transcription",
+                    "verified": true,
+                    "popularity": "High",
+                    "revenueModel": "$1.50/min",
+                    "features": [
+                        "Human + AI",
+                        "Captions",
+                        "Translation",
+                        "Quick Turnaround",
+                        "Accuracy"
+                    ],
+                    "requirements": "Audio/Video",
+                    "paymentMethods": "Card"
+                },
+                {
+                    "name": "Descript Transcription",
+                    "domain": "descript.com",
+                    "bestOf": "Edit-Ready Transcripts",
+                    "verified": true,
+                    "popularity": "High",
+                    "revenueModel": "Included",
+                    "features": [
+                        "Auto-Sync",
+                        "Editable",
+                        "Speaker Labels",
+                        "Export",
+                        "Accurate"
+                    ],
+                    "requirements": "Descript Account",
+                    "paymentMethods": "Card"
+                },
+                {
+                    "name": "Happy Scribe",
+                    "domain": "happyscribe.com",
+                    "bestOf": "Multi-Language",
+                    "verified": true,
+                    "popularity": "High",
+                    "revenueModel": "$0.20/min",
+                    "features": [
+                        "120+ Languages",
+                        "AI + Human",
+                        "Editor",
+                        "Subtitles",
+                        "Integration"
+                    ],
+                    "requirements": "Audio/Video",
+                    "paymentMethods": "Card"
+                },
+                {
+                    "name": "Sonix",
+                    "domain": "sonix.ai",
+                    "bestOf": "Fast AI Transcription",
+                    "verified": true,
+                    "popularity": "High",
+                    "revenueModel": "$10/hr",
+                    "features": [
+                        "35+ Languages",
+                        "Editor",
+                        "Translation",
+                        "Subtitles",
+                        "API"
+                    ],
+                    "requirements": "Audio/Video",
+                    "paymentMethods": "Card"
+                }
+            ]
+        },
+        {
+            "id": "marketing",
+            "name": "Podcast Marketing",
+            "icon": "share",
+            "iconColor": "#84CC16",
+            "description": "Promote your podcast and grow your audience",
+            "platforms": [
+                {
+                    "name": "Headliner",
+                    "domain": "headliner.app",
+                    "bestOf": "Audiogram Creator",
+                    "verified": true,
+                    "popularity": "Very High",
+                    "revenueModel": "Free + $15/mo",
+                    "features": [
+                        "Audiograms",
+                        "Video Clips",
+                        "Transcription",
+                        "Templates",
+                        "Scheduling"
+                    ],
+                    "requirements": "Browser",
+                    "paymentMethods": "Card"
+                },
+                {
+                    "name": "Wavve",
+                    "domain": "wavve.co",
+                    "bestOf": "Social Audio Clips",
+                    "verified": true,
+                    "popularity": "High",
+                    "revenueModel": "Free + $10/mo",
+                    "features": [
+                        "Waveform Videos",
+                        "Branding",
+                        "Captions",
+                        "Templates",
+                        "Bulk Create"
+                    ],
+                    "requirements": "Browser",
+                    "paymentMethods": "Card"
+                },
+                {
+                    "name": "Podpage",
+                    "domain": "podpage.com",
+                    "bestOf": "Podcast Websites",
+                    "verified": true,
+                    "popularity": "High",
+                    "revenueModel": "$12/mo+",
+                    "features": [
+                        "Auto Website",
+                        "SEO",
+                        "Episodes",
+                        "Reviews",
+                        "Custom Domain"
+                    ],
+                    "requirements": "RSS Feed",
+                    "paymentMethods": "Card"
+                },
+                {
+                    "name": "Podnews",
+                    "domain": "podnews.net",
+                    "bestOf": "Industry Newsletter",
+                    "verified": true,
+                    "popularity": "High",
+                    "revenueModel": "Free + Listings",
+                    "features": [
+                        "Newsletter",
+                        "Press Releases",
+                        "Events",
+                        "Jobs",
+                        "Directory"
+                    ],
+                    "requirements": "Podcast",
+                    "paymentMethods": "Card"
+                },
+                {
+                    "name": "Podcast Addict Promo",
+                    "domain": "podcastaddict.com",
+                    "bestOf": "App Promotion",
+                    "verified": true,
+                    "popularity": "Medium",
+                    "revenueModel": "Free Listings",
+                    "features": [
+                        "App Listing",
+                        "Reviews",
+                        "Categories",
+                        "Discovery",
+                        "Promotion"
+                    ],
+                    "requirements": "RSS Feed",
+                    "paymentMethods": "N/A"
+                }
+            ]
+        },
+        {
+            "id": "sponsorship-marketplace",
+            "name": "Sponsorship Marketplaces",
+            "icon": "handshake",
+            "iconColor": "#F97316",
+            "description": "Connect directly with sponsors and brands",
+            "platforms": [
+                {
+                    "name": "Podmatch",
+                    "domain": "podmatch.com",
+                    "bestOf": "Guest Matching",
+                    "verified": true,
+                    "popularity": "High",
+                    "revenueModel": "Free + $29/mo",
+                    "features": [
+                        "Guest Matching",
+                        "Host Matching",
+                        "Scheduling",
+                        "Profiles",
+                        "AI Suggestions"
+                    ],
+                    "requirements": "Podcast",
+                    "paymentMethods": "Card"
+                },
+                {
+                    "name": "Gumball",
+                    "domain": "gumball.fm",
+                    "bestOf": "Premium Sponsors",
+                    "verified": true,
+                    "popularity": "High",
+                    "revenueModel": "Commission",
+                    "features": [
+                        "Host-Read Ads",
+                        "Campaign Dashboard",
+                        "Analytics",
+                        "Premium Brands",
+                        "Direct Deals"
+                    ],
+                    "requirements": "10K downloads",
+                    "paymentMethods": "Wire"
+                },
+                {
+                    "name": "RedCircle",
+                    "domain": "redcircle.com",
+                    "bestOf": "Hosting + Ads",
+                    "verified": true,
+                    "popularity": "High",
+                    "revenueModel": "Free + Ads",
+                    "features": [
+                        "Free Hosting",
+                        "Ad Platform",
+                        "Cross-Promo",
+                        "Analytics",
+                        "Dynamic Ads"
+                    ],
+                    "requirements": "No minimum",
+                    "paymentMethods": "PayPal, Stripe"
+                },
+                {
+                    "name": "Podscribe",
+                    "domain": "podscribe.com",
+                    "bestOf": "Attribution Platform",
+                    "verified": true,
+                    "popularity": "Medium",
+                    "revenueModel": "For Advertisers",
+                    "features": [
+                        "Attribution",
+                        "Analytics",
+                        "Verification",
+                        "Brand Lift",
+                        "Audience"
+                    ],
+                    "requirements": "For Advertisers",
+                    "paymentMethods": "Enterprise"
+                },
+                {
+                    "name": "True Native Media",
+                    "domain": "truenativemedia.com",
+                    "bestOf": "Podcast Rep Agency",
+                    "verified": true,
+                    "popularity": "Medium",
+                    "revenueModel": "Commission",
+                    "features": [
+                        "Sales Rep",
+                        "Brand Deals",
+                        "Campaign Management",
+                        "Negotiation",
+                        "Indie Focused"
+                    ],
+                    "requirements": "Apply",
+                    "paymentMethods": "Wire"
+                }
+            ]
+        }
+    ]
+}

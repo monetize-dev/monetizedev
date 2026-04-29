@@ -1,0 +1,1044 @@
+{
+    "stats": {
+        "totalPlatforms": 55,
+        "totalCategories": 11,
+        "globalCreators": "200M+",
+        "marketSize": "$250B"
+    },
+    "categories": [
+        {
+            "id": "youtube-creators",
+            "name": "YouTube Creators",
+            "icon": "youtube",
+            "iconColor": "#FF0000",
+            "description": "Monetization platforms and tools for YouTube content creators",
+            "platforms": [
+                {
+                    "name": "YouTube Partner Program",
+                    "domain": "youtube.com/creators",
+                    "bestOf": "Official YouTube Monetization",
+                    "verified": true,
+                    "popularity": "Very High",
+                    "revenueModel": "Ad Revenue Share (55%)",
+                    "features": [
+                        "AdSense",
+                        "Super Chat",
+                        "Channel Memberships",
+                        "Merch Shelf",
+                        "YouTube Premium Revenue"
+                    ],
+                    "requirements": "1K subs, 4K watch hours",
+                    "paymentMethods": "AdSense, Wire Transfer"
+                },
+                {
+                    "name": "Patreon",
+                    "domain": "patreon.com",
+                    "bestOf": "Best for Fan Memberships",
+                    "verified": true,
+                    "popularity": "Very High",
+                    "revenueModel": "5-12% Platform Fee",
+                    "features": [
+                        "Membership Tiers",
+                        "Exclusive Content",
+                        "Discord Integration",
+                        "Merch",
+                        "Posts"
+                    ],
+                    "requirements": "No minimum",
+                    "paymentMethods": "PayPal, Stripe, Payoneer"
+                },
+                {
+                    "name": "Ko-fi",
+                    "domain": "ko-fi.com",
+                    "bestOf": "Zero Fee Donations",
+                    "verified": true,
+                    "popularity": "High",
+                    "revenueModel": "0% Platform Fee",
+                    "features": [
+                        "Tips",
+                        "Memberships",
+                        "Shop",
+                        "Commissions",
+                        "Gold Features"
+                    ],
+                    "requirements": "No minimum",
+                    "paymentMethods": "PayPal, Stripe"
+                },
+                {
+                    "name": "Memberful",
+                    "domain": "memberful.com",
+                    "bestOf": "White-Label Memberships",
+                    "verified": true,
+                    "popularity": "Medium",
+                    "revenueModel": "4.9% + Monthly Fee",
+                    "features": [
+                        "Custom Branding",
+                        "WordPress Integration",
+                        "Podcasts",
+                        "Newsletters",
+                        "Gift Memberships"
+                    ],
+                    "requirements": "No minimum",
+                    "paymentMethods": "Stripe"
+                },
+                {
+                    "name": "Gumroad",
+                    "domain": "gumroad.com",
+                    "bestOf": "Sell Digital Products",
+                    "verified": true,
+                    "popularity": "High",
+                    "revenueModel": "10% + Processing",
+                    "features": [
+                        "Courses",
+                        "eBooks",
+                        "Presets",
+                        "Templates",
+                        "Memberships"
+                    ],
+                    "requirements": "No minimum",
+                    "paymentMethods": "PayPal, Stripe, Bank"
+                }
+            ]
+        },
+        {
+            "id": "instagram-creators",
+            "name": "Instagram Creators",
+            "icon": "instagram",
+            "iconColor": "#E4405F",
+            "description": "Monetization tools for Instagram influencers and creators",
+            "platforms": [
+                {
+                    "name": "Instagram Subscriptions",
+                    "domain": "instagram.com",
+                    "bestOf": "Official IG Monetization",
+                    "verified": true,
+                    "popularity": "Very High",
+                    "revenueModel": "Subscription Revenue",
+                    "features": [
+                        "Subscriber-Only Content",
+                        "Badges",
+                        "Exclusive Stories",
+                        "Reels Bonus",
+                        "Gifts"
+                    ],
+                    "requirements": "10K+ followers",
+                    "paymentMethods": "Bank Transfer"
+                },
+                {
+                    "name": "Aspire (AspireIQ)",
+                    "domain": "aspire.io",
+                    "bestOf": "Brand Partnerships",
+                    "verified": true,
+                    "popularity": "High",
+                    "revenueModel": "Brand Deals",
+                    "features": [
+                        "Campaign Matching",
+                        "Analytics",
+                        "Content Rights",
+                        "Payments",
+                        "Relationship Management"
+                    ],
+                    "requirements": "1K+ followers",
+                    "paymentMethods": "PayPal, Bank"
+                },
+                {
+                    "name": "Collabstr",
+                    "domain": "collabstr.com",
+                    "bestOf": "Influencer Marketplace",
+                    "verified": true,
+                    "popularity": "High",
+                    "revenueModel": "0% Fee for Creators",
+                    "features": [
+                        "Free Listings",
+                        "Direct Booking",
+                        "Secure Payments",
+                        "Reviews",
+                        "Multi-Platform"
+                    ],
+                    "requirements": "No minimum",
+                    "paymentMethods": "Stripe"
+                },
+                {
+                    "name": "Linktree",
+                    "domain": "linktr.ee",
+                    "bestOf": "Bio Link Monetization",
+                    "verified": true,
+                    "popularity": "Very High",
+                    "revenueModel": "Free + Pro Plans",
+                    "features": [
+                        "Payment Links",
+                        "Tip Jar",
+                        "Commerce",
+                        "Analytics",
+                        "Email Collection"
+                    ],
+                    "requirements": "No minimum",
+                    "paymentMethods": "PayPal, Stripe"
+                },
+                {
+                    "name": "Stan Store",
+                    "domain": "stan.store",
+                    "bestOf": "Creator Storefront",
+                    "verified": true,
+                    "popularity": "High",
+                    "revenueModel": "$29/month",
+                    "features": [
+                        "Digital Products",
+                        "Bookings",
+                        "Courses",
+                        "Email Funnels",
+                        "1-Tap Checkout"
+                    ],
+                    "requirements": "No minimum",
+                    "paymentMethods": "Stripe"
+                }
+            ]
+        },
+        {
+            "id": "tiktok-creators",
+            "name": "TikTok Creators",
+            "icon": "tiktok",
+            "iconColor": "#000000",
+            "description": "Monetization options for TikTok content creators",
+            "platforms": [
+                {
+                    "name": "TikTok Creator Fund",
+                    "domain": "tiktok.com/creators",
+                    "bestOf": "Official TikTok Monetization",
+                    "verified": true,
+                    "popularity": "Very High",
+                    "revenueModel": "Per 1K Views",
+                    "features": [
+                        "Creator Fund",
+                        "LIVE Gifts",
+                        "Tips",
+                        "Creator Marketplace",
+                        "Series"
+                    ],
+                    "requirements": "10K followers, 100K views",
+                    "paymentMethods": "PayPal, Zelle"
+                },
+                {
+                    "name": "TikTok Shop",
+                    "domain": "seller.tiktok.com",
+                    "bestOf": "In-App Commerce",
+                    "verified": true,
+                    "popularity": "Very High",
+                    "revenueModel": "Commission + Affiliate",
+                    "features": [
+                        "Product Showcase",
+                        "Affiliate Links",
+                        "Live Shopping",
+                        "Shop Tab",
+                        "Commissions"
+                    ],
+                    "requirements": "1K followers",
+                    "paymentMethods": "Bank Transfer"
+                },
+                {
+                    "name": "Fanfix (Passes)",
+                    "domain": "passes.com",
+                    "bestOf": "Exclusive Content Platform",
+                    "verified": true,
+                    "popularity": "High",
+                    "revenueModel": "Subscription Split",
+                    "features": [
+                        "Exclusive Content",
+                        "Messaging",
+                        "PPV Content",
+                        "Tips",
+                        "Community"
+                    ],
+                    "requirements": "Invite Only",
+                    "paymentMethods": "Bank Transfer"
+                },
+                {
+                    "name": "Koji",
+                    "domain": "koji.to",
+                    "bestOf": "Link-in-Bio Tools",
+                    "verified": true,
+                    "popularity": "High",
+                    "revenueModel": "Free + Premium",
+                    "features": [
+                        "Mini Apps",
+                        "Tip Jar",
+                        "Shoutouts",
+                        "Games",
+                        "Store Integration"
+                    ],
+                    "requirements": "No minimum",
+                    "paymentMethods": "Stripe"
+                },
+                {
+                    "name": "Pearpop",
+                    "domain": "pearpop.com",
+                    "bestOf": "Creator Collaborations",
+                    "verified": true,
+                    "popularity": "High",
+                    "revenueModel": "Per Collab/Campaign",
+                    "features": [
+                        "Brand Deals",
+                        "Creator Collabs",
+                        "Duets for Pay",
+                        "Challenges",
+                        "Analytics"
+                    ],
+                    "requirements": "10K+ followers",
+                    "paymentMethods": "PayPal"
+                }
+            ]
+        },
+        {
+            "id": "twitch-creators",
+            "name": "Twitch Streamers",
+            "icon": "twitch",
+            "iconColor": "#9146FF",
+            "description": "Monetization platforms for Twitch streamers and live content creators",
+            "platforms": [
+                {
+                    "name": "Twitch Partner/Affiliate",
+                    "domain": "twitch.tv",
+                    "bestOf": "Official Twitch Monetization",
+                    "verified": true,
+                    "popularity": "Very High",
+                    "revenueModel": "50-70% Sub Split",
+                    "features": [
+                        "Subscriptions",
+                        "Bits",
+                        "Ads",
+                        "Channel Points",
+                        "Emotes"
+                    ],
+                    "requirements": "50 followers, 500 mins",
+                    "paymentMethods": "Direct Deposit, PayPal"
+                },
+                {
+                    "name": "Streamlabs",
+                    "domain": "streamlabs.com",
+                    "bestOf": "Streaming Tools + Tips",
+                    "verified": true,
+                    "popularity": "Very High",
+                    "revenueModel": "Free + Premium",
+                    "features": [
+                        "Donations",
+                        "Alerts",
+                        "Merch",
+                        "Chatbot",
+                        "Multistream"
+                    ],
+                    "requirements": "No minimum",
+                    "paymentMethods": "PayPal, Credit Card"
+                },
+                {
+                    "name": "StreamElements",
+                    "domain": "streamelements.com",
+                    "bestOf": "Free Streaming Tools",
+                    "verified": true,
+                    "popularity": "High",
+                    "revenueModel": "Free + Merch Commission",
+                    "features": [
+                        "Overlays",
+                        "Tipping",
+                        "Loyalty Points",
+                        "Chatbot",
+                        "Merch Store"
+                    ],
+                    "requirements": "No minimum",
+                    "paymentMethods": "PayPal"
+                },
+                {
+                    "name": "Throne",
+                    "domain": "throne.com",
+                    "bestOf": "Wishlist Gifting",
+                    "verified": true,
+                    "popularity": "High",
+                    "revenueModel": "Free for Creators",
+                    "features": [
+                        "Gift Registry",
+                        "Anonymous Gifts",
+                        "Affiliate Earnings",
+                        "Alerts Integration",
+                        "No Address Sharing"
+                    ],
+                    "requirements": "No minimum",
+                    "paymentMethods": "Direct Shipping"
+                },
+                {
+                    "name": "Fourthwall",
+                    "domain": "fourthwall.com",
+                    "bestOf": "Creator Merch Store",
+                    "verified": true,
+                    "popularity": "High",
+                    "revenueModel": "Low Commission",
+                    "features": [
+                        "Custom Merch",
+                        "Digital Products",
+                        "Memberships",
+                        "Donations",
+                        "Integrations"
+                    ],
+                    "requirements": "No minimum",
+                    "paymentMethods": "Stripe, PayPal"
+                }
+            ]
+        },
+        {
+            "id": "facebook-creators",
+            "name": "Facebook Creators",
+            "icon": "facebook",
+            "iconColor": "#1877F2",
+            "description": "Monetization tools for Facebook page owners and video creators",
+            "platforms": [
+                {
+                    "name": "Facebook Creator Studio",
+                    "domain": "facebook.com/creators",
+                    "bestOf": "Official FB Monetization",
+                    "verified": true,
+                    "popularity": "Very High",
+                    "revenueModel": "55% Ad Revenue",
+                    "features": [
+                        "In-Stream Ads",
+                        "Stars",
+                        "Subscriptions",
+                        "Reels Bonus",
+                        "Brand Collabs"
+                    ],
+                    "requirements": "10K followers, 600K mins",
+                    "paymentMethods": "Bank Transfer, PayPal"
+                },
+                {
+                    "name": "Facebook Stars",
+                    "domain": "facebook.com/stars",
+                    "bestOf": "Live Donations",
+                    "verified": true,
+                    "popularity": "High",
+                    "revenueModel": "$0.01 per Star",
+                    "features": [
+                        "Virtual Gifts",
+                        "Star Challenges",
+                        "Top Fan Badges",
+                        "Gift Stars",
+                        "Animations"
+                    ],
+                    "requirements": "Gaming/Creator Page",
+                    "paymentMethods": "Monthly Payout"
+                },
+                {
+                    "name": "Meta Brand Collabs Manager",
+                    "domain": "facebook.com/collabsmanager",
+                    "bestOf": "Brand Partnerships",
+                    "verified": true,
+                    "popularity": "High",
+                    "revenueModel": "Brand Deals",
+                    "features": [
+                        "Brand Matching",
+                        "Campaign Management",
+                        "Insights",
+                        "Branded Content",
+                        "Portfolio"
+                    ],
+                    "requirements": "1K followers",
+                    "paymentMethods": "Direct from Brands"
+                },
+                {
+                    "name": "Restream",
+                    "domain": "restream.io",
+                    "bestOf": "Multi-Platform Streaming",
+                    "verified": true,
+                    "popularity": "High",
+                    "revenueModel": "Free + Paid Plans",
+                    "features": [
+                        "30+ Platforms",
+                        "Chat Aggregation",
+                        "Analytics",
+                        "Recording",
+                        "Scheduler"
+                    ],
+                    "requirements": "No minimum",
+                    "paymentMethods": "Via Platform"
+                },
+                {
+                    "name": "Buy Me a Coffee",
+                    "domain": "buymeacoffee.com",
+                    "bestOf": "Simple Donations",
+                    "verified": true,
+                    "popularity": "High",
+                    "revenueModel": "5% Platform Fee",
+                    "features": [
+                        "One-Click Tips",
+                        "Memberships",
+                        "Extras",
+                        "Thank You Page",
+                        "Integrations"
+                    ],
+                    "requirements": "No minimum",
+                    "paymentMethods": "Stripe, PayPal"
+                }
+            ]
+        },
+        {
+            "id": "telegram-creators",
+            "name": "Telegram Creators",
+            "icon": "telegram",
+            "iconColor": "#0088CC",
+            "description": "Monetization options for Telegram channel owners and bot developers",
+            "platforms": [
+                {
+                    "name": "Telegram Premium",
+                    "domain": "telegram.org/premium",
+                    "bestOf": "Channel Revenue Share",
+                    "verified": true,
+                    "popularity": "Very High",
+                    "revenueModel": "Ad Revenue Share",
+                    "features": [
+                        "Channel Ads",
+                        "Sponsored Messages",
+                        "Premium Access",
+                        "Paid Posts",
+                        "Reactions"
+                    ],
+                    "requirements": "1K+ channel members",
+                    "paymentMethods": "TON, Fragment"
+                },
+                {
+                    "name": "Fragment (TON)",
+                    "domain": "fragment.com",
+                    "bestOf": "Telegram Auctions & Ads",
+                    "verified": true,
+                    "popularity": "High",
+                    "revenueModel": "TON Blockchain",
+                    "features": [
+                        "Username Auctions",
+                        "Ad Platform",
+                        "Channel Payouts",
+                        "Crypto Payments",
+                        "TON Wallet"
+                    ],
+                    "requirements": "Channel with ads",
+                    "paymentMethods": "TON Crypto"
+                },
+                {
+                    "name": "Donate Bot",
+                    "domain": "t.me/donate",
+                    "bestOf": "Channel Donations",
+                    "verified": true,
+                    "popularity": "High",
+                    "revenueModel": "Low Fee",
+                    "features": [
+                        "Telegram Native",
+                        "Crypto Support",
+                        "Recurring Tips",
+                        "Thank You Messages",
+                        "Easy Setup"
+                    ],
+                    "requirements": "No minimum",
+                    "paymentMethods": "Crypto, Cards"
+                },
+                {
+                    "name": "Teletype",
+                    "domain": "teletype.in",
+                    "bestOf": "Paid Newsletter/Blog",
+                    "verified": true,
+                    "popularity": "Medium",
+                    "revenueModel": "Subscription Model",
+                    "features": [
+                        "Blog Platform",
+                        "Paid Posts",
+                        "Telegram Integration",
+                        "SEO",
+                        "Custom Domain"
+                    ],
+                    "requirements": "No minimum",
+                    "paymentMethods": "Various"
+                },
+                {
+                    "name": "Botfather Pro Bots",
+                    "domain": "core.telegram.org/bots",
+                    "bestOf": "Bot Monetization",
+                    "verified": true,
+                    "popularity": "High",
+                    "revenueModel": "Payments API",
+                    "features": [
+                        "In-Bot Payments",
+                        "Subscriptions",
+                        "Stars",
+                        "Telegram Pay",
+                        "Invoice API"
+                    ],
+                    "requirements": "Developer Account",
+                    "paymentMethods": "Via Payment Providers"
+                }
+            ]
+        },
+        {
+            "id": "x-creators",
+            "name": "X (Twitter) Creators",
+            "icon": "x-twitter",
+            "iconColor": "#000000",
+            "description": "Monetization tools for X/Twitter content creators and influencers",
+            "platforms": [
+                {
+                    "name": "X Premium Creator",
+                    "domain": "x.com",
+                    "bestOf": "Official X Monetization",
+                    "verified": true,
+                    "popularity": "Very High",
+                    "revenueModel": "Ad Revenue Share",
+                    "features": [
+                        "Ads Revenue",
+                        "Subscriptions",
+                        "Tips",
+                        "Super Follows",
+                        "Creator Hub"
+                    ],
+                    "requirements": "500 followers, Premium",
+                    "paymentMethods": "Stripe"
+                },
+                {
+                    "name": "X Subscriptions",
+                    "domain": "x.com",
+                    "bestOf": "Subscriber-Only Content",
+                    "verified": true,
+                    "popularity": "High",
+                    "revenueModel": "Monthly Subscription",
+                    "features": [
+                        "Exclusive Posts",
+                        "Subscriber Badge",
+                        "Exclusive Spaces",
+                        "Newsletter",
+                        "DM Access"
+                    ],
+                    "requirements": "10K followers",
+                    "paymentMethods": "Stripe"
+                },
+                {
+                    "name": "Revue (by Twitter)",
+                    "domain": "getrevue.co",
+                    "bestOf": "Newsletter Monetization",
+                    "verified": true,
+                    "popularity": "Medium",
+                    "revenueModel": "5% Fee",
+                    "features": [
+                        "Email Newsletter",
+                        "Twitter Integration",
+                        "Paid Subscriptions",
+                        "Analytics",
+                        "Archive"
+                    ],
+                    "requirements": "No minimum",
+                    "paymentMethods": "Stripe"
+                },
+                {
+                    "name": "Typefully",
+                    "domain": "typefully.com",
+                    "bestOf": "Tweet Scheduling + Growth",
+                    "verified": true,
+                    "popularity": "High",
+                    "revenueModel": "Subscription Tool",
+                    "features": [
+                        "Drafts",
+                        "Scheduling",
+                        "Analytics",
+                        "Threads",
+                        "Team Collab"
+                    ],
+                    "requirements": "No minimum",
+                    "paymentMethods": "Via Platform"
+                },
+                {
+                    "name": "Hypefury",
+                    "domain": "hypefury.com",
+                    "bestOf": "Automation + Sales",
+                    "verified": true,
+                    "popularity": "High",
+                    "revenueModel": "Monthly Subscription",
+                    "features": [
+                        "Auto-Plug",
+                        "Retweet Schedule",
+                        "Analytics",
+                        "Gumroad Integration",
+                        "Engagement"
+                    ],
+                    "requirements": "No minimum",
+                    "paymentMethods": "Card"
+                }
+            ]
+        },
+        {
+            "id": "linkedin-creators",
+            "name": "LinkedIn Creators",
+            "icon": "linkedin",
+            "iconColor": "#0A66C2",
+            "description": "Monetization strategies for LinkedIn influencers and thought leaders",
+            "platforms": [
+                {
+                    "name": "LinkedIn Creator Mode",
+                    "domain": "linkedin.com",
+                    "bestOf": "Official LinkedIn Tools",
+                    "verified": true,
+                    "popularity": "Very High",
+                    "revenueModel": "Indirect (Leads)",
+                    "features": [
+                        "Featured Section",
+                        "Follow Button",
+                        "LinkedIn Live",
+                        "Newsletter",
+                        "Audio Events"
+                    ],
+                    "requirements": "No minimum",
+                    "paymentMethods": "N/A (Lead Gen)"
+                },
+                {
+                    "name": "LinkedIn Newsletter",
+                    "domain": "linkedin.com/newsletters",
+                    "bestOf": "Built-in Audience",
+                    "verified": true,
+                    "popularity": "High",
+                    "revenueModel": "Lead Generation",
+                    "features": [
+                        "Auto-Subscribe",
+                        "SEO Benefits",
+                        "Analytics",
+                        "Native Platform",
+                        "Comments"
+                    ],
+                    "requirements": "Creator Mode On",
+                    "paymentMethods": "External Monetization"
+                },
+                {
+                    "name": "Taplio",
+                    "domain": "taplio.com",
+                    "bestOf": "LinkedIn Growth Tool",
+                    "verified": true,
+                    "popularity": "High",
+                    "revenueModel": "Monthly Subscription",
+                    "features": [
+                        "AI Writing",
+                        "Scheduling",
+                        "Analytics",
+                        "Carousel Maker",
+                        "Lead Gen"
+                    ],
+                    "requirements": "No minimum",
+                    "paymentMethods": "Card"
+                },
+                {
+                    "name": "Shield Analytics",
+                    "domain": "shieldapp.ai",
+                    "bestOf": "LinkedIn Analytics",
+                    "verified": true,
+                    "popularity": "Medium",
+                    "revenueModel": "Subscription",
+                    "features": [
+                        "Post Analytics",
+                        "Follower Insights",
+                        "Engagement Tracking",
+                        "Reports",
+                        "Team Features"
+                    ],
+                    "requirements": "No minimum",
+                    "paymentMethods": "Card"
+                },
+                {
+                    "name": "AuthoredUp",
+                    "domain": "authoredup.com",
+                    "bestOf": "Post Formatting",
+                    "verified": true,
+                    "popularity": "Medium",
+                    "revenueModel": "Freemium",
+                    "features": [
+                        "Rich Formatting",
+                        "Preview",
+                        "Drafts",
+                        "Analytics",
+                        "Browser Extension"
+                    ],
+                    "requirements": "No minimum",
+                    "paymentMethods": "Card"
+                }
+            ]
+        },
+        {
+            "id": "discord-creators",
+            "name": "Discord Creators",
+            "icon": "discord",
+            "iconColor": "#5865F2",
+            "description": "Monetization tools for Discord server owners and community builders",
+            "platforms": [
+                {
+                    "name": "Discord Server Subscriptions",
+                    "domain": "discord.com",
+                    "bestOf": "Official Discord Monetization",
+                    "verified": true,
+                    "popularity": "High",
+                    "revenueModel": "90% Revenue Share",
+                    "features": [
+                        "Premium Roles",
+                        "Exclusive Channels",
+                        "Custom Perks",
+                        "Tiered Pricing",
+                        "Server Shop"
+                    ],
+                    "requirements": "500 members, Partner/verified",
+                    "paymentMethods": "Stripe"
+                },
+                {
+                    "name": "Patreon + Discord",
+                    "domain": "patreon.com",
+                    "bestOf": "Membership + Discord Roles",
+                    "verified": true,
+                    "popularity": "Very High",
+                    "revenueModel": "5-12% Fee",
+                    "features": [
+                        "Auto Role Sync",
+                        "Tiered Access",
+                        "Exclusive Content",
+                        "Community",
+                        "Analytics"
+                    ],
+                    "requirements": "No minimum",
+                    "paymentMethods": "PayPal, Stripe"
+                },
+                {
+                    "name": "Whop",
+                    "domain": "whop.com",
+                    "bestOf": "Discord Monetization Hub",
+                    "verified": true,
+                    "popularity": "High",
+                    "revenueModel": "3% Transaction Fee",
+                    "features": [
+                        "Gated Access",
+                        "Courses",
+                        "SaaS Tools",
+                        "Affiliate System",
+                        "Checkout"
+                    ],
+                    "requirements": "No minimum",
+                    "paymentMethods": "Stripe"
+                },
+                {
+                    "name": "LaunchPass",
+                    "domain": "launchpass.com",
+                    "bestOf": "Paid Discord Communities",
+                    "verified": true,
+                    "popularity": "High",
+                    "revenueModel": "3% + Subscription",
+                    "features": [
+                        "Stripe Integration",
+                        "Free Trials",
+                        "Invite Links",
+                        "Member Management",
+                        "Analytics"
+                    ],
+                    "requirements": "No minimum",
+                    "paymentMethods": "Stripe"
+                },
+                {
+                    "name": "Gumroad + Discord",
+                    "domain": "gumroad.com",
+                    "bestOf": "Product + Community",
+                    "verified": true,
+                    "popularity": "High",
+                    "revenueModel": "10% + Processing",
+                    "features": [
+                        "Discord Integration",
+                        "Memberships",
+                        "Digital Products",
+                        "Courses",
+                        "Affiliates"
+                    ],
+                    "requirements": "No minimum",
+                    "paymentMethods": "PayPal, Stripe"
+                }
+            ]
+        },
+        {
+            "id": "snapchat-creators",
+            "name": "Snapchat Creators",
+            "icon": "snapchat",
+            "iconColor": "#FFFC00",
+            "description": "Monetization options for Snapchat content creators",
+            "platforms": [
+                {
+                    "name": "Snapchat Spotlight",
+                    "domain": "snapchat.com/spotlight",
+                    "bestOf": "Official Snap Monetization",
+                    "verified": true,
+                    "popularity": "Very High",
+                    "revenueModel": "Per View Bonus",
+                    "features": [
+                        "Spotlight Rewards",
+                        "Story Ad Revenue",
+                        "Creator Fund",
+                        "Trending Bonus",
+                        "Analytics"
+                    ],
+                    "requirements": "1K followers",
+                    "paymentMethods": "Bank Transfer"
+                },
+                {
+                    "name": "Snap Star Program",
+                    "domain": "snapchat.com/creators",
+                    "bestOf": "Verified Creator Benefits",
+                    "verified": true,
+                    "popularity": "High",
+                    "revenueModel": "Brand Deals + Revenue",
+                    "features": [
+                        "Verified Badge",
+                        "Story Revenue",
+                        "Gifting",
+                        "Early Access",
+                        "Support"
+                    ],
+                    "requirements": "Apply/Invitation",
+                    "paymentMethods": "Snapchat Pay"
+                },
+                {
+                    "name": "Snapchat Gifting",
+                    "domain": "snapchat.com",
+                    "bestOf": "Live Gift Monetization",
+                    "verified": true,
+                    "popularity": "High",
+                    "revenueModel": "Gift Revenue Share",
+                    "features": [
+                        "Virtual Gifts",
+                        "Tokens",
+                        "Gems Conversion",
+                        "Live Stories",
+                        "Reactions"
+                    ],
+                    "requirements": "Snap Star Status",
+                    "paymentMethods": "Snapchat Pay"
+                },
+                {
+                    "name": "Snapchat Brand Profiles",
+                    "domain": "forbusiness.snapchat.com",
+                    "bestOf": "Brand Partnerships",
+                    "verified": true,
+                    "popularity": "Medium",
+                    "revenueModel": "Brand Deals",
+                    "features": [
+                        "AR Lenses",
+                        "Sponsored Stories",
+                        "Takeovers",
+                        "Product Catalog",
+                        "Insights"
+                    ],
+                    "requirements": "Business Account",
+                    "paymentMethods": "Direct from Brands"
+                },
+                {
+                    "name": "Linktree for Snapchat",
+                    "domain": "linktr.ee",
+                    "bestOf": "External Monetization",
+                    "verified": true,
+                    "popularity": "High",
+                    "revenueModel": "Free + Pro",
+                    "features": [
+                        "Bio Link",
+                        "Tip Jar",
+                        "Store Links",
+                        "Analytics",
+                        "Integrations"
+                    ],
+                    "requirements": "No minimum",
+                    "paymentMethods": "PayPal, Stripe"
+                }
+            ]
+        },
+        {
+            "id": "pinterest-creators",
+            "name": "Pinterest Creators",
+            "icon": "pinterest",
+            "iconColor": "#E60023",
+            "description": "Monetization tools for Pinterest content creators and influencers",
+            "platforms": [
+                {
+                    "name": "Pinterest Creator Rewards",
+                    "domain": "pinterest.com/creators",
+                    "bestOf": "Official Pinterest Program",
+                    "verified": true,
+                    "popularity": "High",
+                    "revenueModel": "Performance Bonus",
+                    "features": [
+                        "Idea Pins Bonus",
+                        "Creator Fund",
+                        "Analytics",
+                        "Trends Tool",
+                        "Creator Hub"
+                    ],
+                    "requirements": "Apply to Program",
+                    "paymentMethods": "Bank Transfer"
+                },
+                {
+                    "name": "Pinterest Shopping",
+                    "domain": "pinterest.com/shopping",
+                    "bestOf": "Product Tagging",
+                    "verified": true,
+                    "popularity": "High",
+                    "revenueModel": "Affiliate + Sales",
+                    "features": [
+                        "Product Pins",
+                        "Shop Tab",
+                        "Catalogs",
+                        "Checkout",
+                        "Verified Merchant"
+                    ],
+                    "requirements": "Business Account",
+                    "paymentMethods": "Via E-commerce"
+                },
+                {
+                    "name": "Tailwind",
+                    "domain": "tailwindapp.com",
+                    "bestOf": "Pinterest Scheduler",
+                    "verified": true,
+                    "popularity": "Very High",
+                    "revenueModel": "Subscription",
+                    "features": [
+                        "SmartSchedule",
+                        "Tribes",
+                        "Analytics",
+                        "Pin Inspector",
+                        "Looping"
+                    ],
+                    "requirements": "No minimum",
+                    "paymentMethods": "Card"
+                },
+                {
+                    "name": "Canva for Pinterest",
+                    "domain": "canva.com",
+                    "bestOf": "Pin Design Tool",
+                    "verified": true,
+                    "popularity": "Very High",
+                    "revenueModel": "Freemium",
+                    "features": [
+                        "Pin Templates",
+                        "Brand Kit",
+                        "Bulk Create",
+                        "Scheduler",
+                        "Resize"
+                    ],
+                    "requirements": "No minimum",
+                    "paymentMethods": "Card"
+                },
+                {
+                    "name": "LTK (LikeToKnowIt)",
+                    "domain": "shopltk.com",
+                    "bestOf": "Affiliate Shopping",
+                    "verified": true,
+                    "popularity": "High",
+                    "revenueModel": "Affiliate Commission",
+                    "features": [
+                        "Shop Links",
+                        "Product Tags",
+                        "Commission Tracking",
+                        "Multi-Platform",
+                        "Analytics"
+                    ],
+                    "requirements": "Apply to Program",
+                    "paymentMethods": "Bank Transfer"
+                }
+            ]
+        }
+    ]
+}

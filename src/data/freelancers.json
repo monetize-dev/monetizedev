@@ -1,0 +1,940 @@
+{
+    "stats": {
+        "totalPlatforms": 50,
+        "totalCategories": 10,
+        "globalFreelancers": "1.57B",
+        "avgHourlyRate": "$28"
+    },
+    "categories": [
+        {
+            "id": "general-freelance",
+            "name": "General Freelance Platforms",
+            "icon": "🌐",
+            "description": "All-in-one freelance marketplaces for various skills and services",
+            "platforms": [
+                {
+                    "name": "Upwork",
+                    "domain": "upwork.com",
+                    "bestOf": "Largest Freelance Marketplace",
+                    "verified": true,
+                    "popularity": "Very High",
+                    "feeStructure": "10% Service Fee",
+                    "features": [
+                        "Escrow Protection",
+                        "Time Tracking",
+                        "Connects System",
+                        "Top Rated Badge",
+                        "Contracts"
+                    ],
+                    "avgRate": "$15-150/hr",
+                    "paymentMethods": "Direct, PayPal, Payoneer"
+                },
+                {
+                    "name": "Fiverr",
+                    "domain": "fiverr.com",
+                    "bestOf": "Best for Gig-Based Work",
+                    "verified": true,
+                    "popularity": "Very High",
+                    "feeStructure": "20% Service Fee",
+                    "features": [
+                        "Gig Packages",
+                        "Seller Levels",
+                        "Buyer Requests",
+                        "Pro Sellers",
+                        "Quick Delivery"
+                    ],
+                    "avgRate": "$5-500/gig",
+                    "paymentMethods": "PayPal, Bank, Payoneer"
+                },
+                {
+                    "name": "Freelancer.com",
+                    "domain": "freelancer.com",
+                    "bestOf": "Contest-Based Projects",
+                    "verified": true,
+                    "popularity": "High",
+                    "feeStructure": "10% + 3% Fee",
+                    "features": [
+                        "Contests",
+                        "Milestone Payments",
+                        "Preferred Freelancer",
+                        "Local Jobs",
+                        "Enterprise"
+                    ],
+                    "avgRate": "$10-100/hr",
+                    "paymentMethods": "PayPal, Bank, Skrill"
+                },
+                {
+                    "name": "Contra",
+                    "domain": "contra.com",
+                    "bestOf": "Commission-Free Platform",
+                    "verified": true,
+                    "popularity": "Medium",
+                    "feeStructure": "0% Commission",
+                    "features": [
+                        "No Fees",
+                        "Portfolio",
+                        "Proposals",
+                        "Contracts",
+                        "Instant Payouts"
+                    ],
+                    "avgRate": "$25-200/hr",
+                    "paymentMethods": "Bank, Stripe"
+                },
+                {
+                    "name": "PeoplePerHour",
+                    "domain": "peopleperhour.com",
+                    "bestOf": "UK-Based Marketplace",
+                    "verified": true,
+                    "popularity": "High",
+                    "feeStructure": "5-20% Fee",
+                    "features": [
+                        "Hourlies",
+                        "WorkStream",
+                        "AI Matching",
+                        "Invoice Tool",
+                        "Escrow"
+                    ],
+                    "avgRate": "£15-100/hr",
+                    "paymentMethods": "PayPal, Bank"
+                }
+            ]
+        },
+        {
+            "id": "writing-content",
+            "name": "Writing & Content",
+            "icon": "✍️",
+            "description": "Platforms for writers, bloggers, copywriters, and content creators",
+            "platforms": [
+                {
+                    "name": "Contently",
+                    "domain": "contently.com",
+                    "bestOf": "Premium Content Marketing",
+                    "verified": true,
+                    "popularity": "High",
+                    "feeStructure": "Platform Fee Varies",
+                    "features": [
+                        "Brand Clients",
+                        "Portfolio",
+                        "Analytics",
+                        "Editorial Calendar",
+                        "Enterprise"
+                    ],
+                    "avgRate": "$0.50-2/word",
+                    "paymentMethods": "Bank Transfer"
+                },
+                {
+                    "name": "Medium Partner Program",
+                    "domain": "medium.com",
+                    "bestOf": "Best for Blog Monetization",
+                    "verified": true,
+                    "popularity": "Very High",
+                    "feeStructure": "Revenue Share",
+                    "features": [
+                        "Member Reads",
+                        "Publications",
+                        "Stats Dashboard",
+                        "Followers",
+                        "Boost Nominations"
+                    ],
+                    "avgRate": "$100-5000/month",
+                    "paymentMethods": "Stripe"
+                },
+                {
+                    "name": "Scripted",
+                    "domain": "scripted.com",
+                    "bestOf": "Vetted Writers Only",
+                    "verified": true,
+                    "popularity": "Medium",
+                    "feeStructure": "Per-Project",
+                    "features": [
+                        "Acceptance Program",
+                        "SmartMatch",
+                        "Revisions",
+                        "Style Guides",
+                        "Agency Clients"
+                    ],
+                    "avgRate": "$0.10-0.25/word",
+                    "paymentMethods": "PayPal, Bank"
+                },
+                {
+                    "name": "Skyword",
+                    "domain": "skyword.com",
+                    "bestOf": "Enterprise Content Platform",
+                    "verified": true,
+                    "popularity": "Medium",
+                    "feeStructure": "Premium Rates",
+                    "features": [
+                        "Fortune 500 Clients",
+                        "SEO Tools",
+                        "Content Strategy",
+                        "Brand Guidelines",
+                        "Analytics"
+                    ],
+                    "avgRate": "$150-500/article",
+                    "paymentMethods": "Bank Transfer"
+                },
+                {
+                    "name": "Substack",
+                    "domain": "substack.com",
+                    "bestOf": "Newsletter Monetization",
+                    "verified": true,
+                    "popularity": "Very High",
+                    "feeStructure": "10% Platform Fee",
+                    "features": [
+                        "Paid Subscriptions",
+                        "Free Tier",
+                        "Community",
+                        "Podcast",
+                        "App Distribution"
+                    ],
+                    "avgRate": "$5-50/month/subscriber",
+                    "paymentMethods": "Stripe"
+                }
+            ]
+        },
+        {
+            "id": "design-creative",
+            "name": "Design & Creative",
+            "icon": "🎨",
+            "description": "Platforms for graphic designers, UI/UX designers, and creative professionals",
+            "platforms": [
+                {
+                    "name": "99designs",
+                    "domain": "99designs.com",
+                    "bestOf": "Design Contests",
+                    "verified": true,
+                    "popularity": "High",
+                    "feeStructure": "Platform Fee 5-15%",
+                    "features": [
+                        "Contests",
+                        "1-on-1 Projects",
+                        "Designer Levels",
+                        "Money-Back Guarantee",
+                        "Briefs"
+                    ],
+                    "avgRate": "$299-1299/project",
+                    "paymentMethods": "PayPal, Payoneer"
+                },
+                {
+                    "name": "Dribbble",
+                    "domain": "dribbble.com",
+                    "bestOf": "Designer Portfolio & Jobs",
+                    "verified": true,
+                    "popularity": "Very High",
+                    "feeStructure": "Pro Subscription",
+                    "features": [
+                        "Shots Portfolio",
+                        "Job Board",
+                        "Hiring",
+                        "Marketplace",
+                        "Playoffs"
+                    ],
+                    "avgRate": "$50-200/hr",
+                    "paymentMethods": "External"
+                },
+                {
+                    "name": "Behance",
+                    "domain": "behance.net",
+                    "bestOf": "Adobe Creative Portfolio",
+                    "verified": true,
+                    "popularity": "Very High",
+                    "feeStructure": "Free Platform",
+                    "features": [
+                        "Project Showcase",
+                        "Adobe Integration",
+                        "Job Listings",
+                        "Live Streams",
+                        "Moodboards"
+                    ],
+                    "avgRate": "Varies",
+                    "paymentMethods": "External"
+                },
+                {
+                    "name": "DesignCrowd",
+                    "domain": "designcrowd.com",
+                    "bestOf": "Crowdsourced Design",
+                    "verified": true,
+                    "popularity": "Medium",
+                    "feeStructure": "15% Fee",
+                    "features": [
+                        "Design Contests",
+                        "1-to-1 Projects",
+                        "Poll Feature",
+                        "Revisions",
+                        "Fast Turnaround"
+                    ],
+                    "avgRate": "$100-500/project",
+                    "paymentMethods": "PayPal, Payoneer"
+                },
+                {
+                    "name": "Toptal Design",
+                    "domain": "toptal.com/designers",
+                    "bestOf": "Top 3% Designers",
+                    "verified": true,
+                    "popularity": "High",
+                    "feeStructure": "Premium Rates",
+                    "features": [
+                        "Rigorous Vetting",
+                        "Enterprise Clients",
+                        "Dedicated Manager",
+                        "Trial Period",
+                        "Global Network"
+                    ],
+                    "avgRate": "$60-150/hr",
+                    "paymentMethods": "Bank Transfer"
+                }
+            ]
+        },
+        {
+            "id": "development-tech",
+            "name": "Development & Tech",
+            "icon": "💻",
+            "description": "Platforms for developers, programmers, and tech professionals",
+            "platforms": [
+                {
+                    "name": "Toptal",
+                    "domain": "toptal.com",
+                    "bestOf": "Top 3% Developers",
+                    "verified": true,
+                    "popularity": "Very High",
+                    "feeStructure": "Premium Rates",
+                    "features": [
+                        "Rigorous Vetting",
+                        "Enterprise Clients",
+                        "Trial Period",
+                        "Dedicated Support",
+                        "Global Talent"
+                    ],
+                    "avgRate": "$60-200/hr",
+                    "paymentMethods": "Bank Transfer"
+                },
+                {
+                    "name": "Gun.io",
+                    "domain": "gun.io",
+                    "bestOf": "Vetted Senior Developers",
+                    "verified": true,
+                    "popularity": "High",
+                    "feeStructure": "Agency Model",
+                    "features": [
+                        "Senior-Only",
+                        "Startup Clients",
+                        "W-2 or 1099",
+                        "Benefits Option",
+                        "Mentorship"
+                    ],
+                    "avgRate": "$100-200/hr",
+                    "paymentMethods": "Direct Deposit"
+                },
+                {
+                    "name": "Arc.dev",
+                    "domain": "arc.dev",
+                    "bestOf": "Remote Developer Jobs",
+                    "verified": true,
+                    "popularity": "High",
+                    "feeStructure": "Free for Developers",
+                    "features": [
+                        "HireAI Matching",
+                        "Skill Assessments",
+                        "Interview Prep",
+                        "Job Board",
+                        "Community"
+                    ],
+                    "avgRate": "$50-150/hr",
+                    "paymentMethods": "Via Employer"
+                },
+                {
+                    "name": "Codementor",
+                    "domain": "codementor.io",
+                    "bestOf": "1-on-1 Mentoring",
+                    "verified": true,
+                    "popularity": "High",
+                    "feeStructure": "20% Fee",
+                    "features": [
+                        "Live Sessions",
+                        "Code Review",
+                        "Freelance Jobs",
+                        "Screen Share",
+                        "Expert Network"
+                    ],
+                    "avgRate": "$15-300/15min",
+                    "paymentMethods": "PayPal, Payoneer"
+                },
+                {
+                    "name": "Turing",
+                    "domain": "turing.com",
+                    "bestOf": "AI-Matched Remote Jobs",
+                    "verified": true,
+                    "popularity": "High",
+                    "feeStructure": "Free for Developers",
+                    "features": [
+                        "AI Vetting",
+                        "US Companies",
+                        "Long-Term Roles",
+                        "Benefits",
+                        "Career Growth"
+                    ],
+                    "avgRate": "$50-100/hr",
+                    "paymentMethods": "Direct Deposit"
+                }
+            ]
+        },
+        {
+            "id": "video-animation",
+            "name": "Video & Animation",
+            "icon": "🎬",
+            "description": "Platforms for video editors, animators, and motion graphics artists",
+            "platforms": [
+                {
+                    "name": "Vimeo Stock",
+                    "domain": "vimeo.com/stock",
+                    "bestOf": "Premium Video Licensing",
+                    "verified": true,
+                    "popularity": "High",
+                    "feeStructure": "Revenue Share",
+                    "features": [
+                        "4K+ Quality",
+                        "Editorial Use",
+                        "Commercial License",
+                        "Curated Content",
+                        "Fast Payouts"
+                    ],
+                    "avgRate": "$100-600/clip",
+                    "paymentMethods": "PayPal"
+                },
+                {
+                    "name": "VideoHive",
+                    "domain": "videohive.net",
+                    "bestOf": "After Effects Templates",
+                    "verified": true,
+                    "popularity": "Very High",
+                    "feeStructure": "37-87% Revenue",
+                    "features": [
+                        "Templates",
+                        "Stock Footage",
+                        "Motion Graphics",
+                        "Author Levels",
+                        "Envato Network"
+                    ],
+                    "avgRate": "$10-200/item",
+                    "paymentMethods": "PayPal, Payoneer, Bank"
+                },
+                {
+                    "name": "Pond5",
+                    "domain": "pond5.com",
+                    "bestOf": "Largest Video Marketplace",
+                    "verified": true,
+                    "popularity": "Very High",
+                    "feeStructure": "40-60% Royalty",
+                    "features": [
+                        "Video",
+                        "Music",
+                        "SFX",
+                        "3D Models",
+                        "Photographer Rights"
+                    ],
+                    "avgRate": "$25-200/clip",
+                    "paymentMethods": "PayPal, Payoneer"
+                },
+                {
+                    "name": "Artlist",
+                    "domain": "artlist.io",
+                    "bestOf": "Music & SFX Licensing",
+                    "verified": true,
+                    "popularity": "High",
+                    "feeStructure": "Subscription Royalties",
+                    "features": [
+                        "Unlimited License",
+                        "Sync Rights",
+                        "High Quality",
+                        "Artist Community",
+                        "Fast Approval"
+                    ],
+                    "avgRate": "Royalty Based",
+                    "paymentMethods": "Bank Transfer"
+                },
+                {
+                    "name": "Mandy.com",
+                    "domain": "mandy.com",
+                    "bestOf": "Film & TV Production Jobs",
+                    "verified": true,
+                    "popularity": "High",
+                    "feeStructure": "Subscription",
+                    "features": [
+                        "Crew Jobs",
+                        "Casting",
+                        "Production Listings",
+                        "Portfolio",
+                        "Industry Network"
+                    ],
+                    "avgRate": "$200-1000/day",
+                    "paymentMethods": "Via Production"
+                }
+            ]
+        },
+        {
+            "id": "voice-audio",
+            "name": "Voice & Audio",
+            "icon": "🎙️",
+            "description": "Platforms for voice actors, audio engineers, and podcasters",
+            "platforms": [
+                {
+                    "name": "Voices.com",
+                    "domain": "voices.com",
+                    "bestOf": "Largest Voice Marketplace",
+                    "verified": true,
+                    "popularity": "Very High",
+                    "feeStructure": "20% Platform Fee",
+                    "features": [
+                        "Auditions",
+                        "SurePay Escrow",
+                        "Talent Profiles",
+                        "Direct Booking",
+                        "Enterprise"
+                    ],
+                    "avgRate": "$100-5000/job",
+                    "paymentMethods": "PayPal, Check"
+                },
+                {
+                    "name": "ACX (Audible)",
+                    "domain": "acx.com",
+                    "bestOf": "Audiobook Narration",
+                    "verified": true,
+                    "popularity": "Very High",
+                    "feeStructure": "Royalty Share or PFH",
+                    "features": [
+                        "Audible Distribution",
+                        "Royalty Options",
+                        "Rights Holder Match",
+                        "ACX University",
+                        "Bounties"
+                    ],
+                    "avgRate": "$50-400/PFH",
+                    "paymentMethods": "ACX Payments"
+                },
+                {
+                    "name": "Voice123",
+                    "domain": "voice123.com",
+                    "bestOf": "Global Voice Talent",
+                    "verified": true,
+                    "popularity": "High",
+                    "feeStructure": "Subscription + No Commission",
+                    "features": [
+                        "SmartCast AI",
+                        "Voice Samples",
+                        "Direct Contact",
+                        "Project Management",
+                        "100+ Languages"
+                    ],
+                    "avgRate": "$100-3000/job",
+                    "paymentMethods": "Direct"
+                },
+                {
+                    "name": "Fiverr Voice Over",
+                    "domain": "fiverr.com/categories/music-audio/voice-overs",
+                    "bestOf": "Budget-Friendly VO",
+                    "verified": true,
+                    "popularity": "Very High",
+                    "feeStructure": "20% Fee",
+                    "features": [
+                        "Gig Packages",
+                        "Fast Delivery",
+                        "Revisions",
+                        "Various Styles",
+                        "Global Talent"
+                    ],
+                    "avgRate": "$5-500/gig",
+                    "paymentMethods": "PayPal, Payoneer"
+                },
+                {
+                    "name": "Bunny Studio",
+                    "domain": "bunnystudio.com",
+                    "bestOf": "Managed Voice Projects",
+                    "verified": true,
+                    "popularity": "Medium",
+                    "feeStructure": "Per-Word/Project",
+                    "features": [
+                        "Project Management",
+                        "Quality Assurance",
+                        "Fast Turnaround",
+                        "Multiple Revisions",
+                        "API Access"
+                    ],
+                    "avgRate": "$0.15-0.40/word",
+                    "paymentMethods": "PayPal, Bank"
+                }
+            ]
+        },
+        {
+            "id": "marketing-seo",
+            "name": "Marketing & SEO",
+            "icon": "📈",
+            "description": "Platforms for digital marketers, SEO specialists, and growth hackers",
+            "platforms": [
+                {
+                    "name": "Mayple",
+                    "domain": "mayple.com",
+                    "bestOf": "Vetted Marketing Experts",
+                    "verified": true,
+                    "popularity": "High",
+                    "feeStructure": "Monthly Retainer",
+                    "features": [
+                        "AI Matching",
+                        "Performance Tracking",
+                        "Vetted Experts",
+                        "Dedicated Manager",
+                        "Data-Driven"
+                    ],
+                    "avgRate": "$1500-5000/month",
+                    "paymentMethods": "Bank Transfer"
+                },
+                {
+                    "name": "GrowthMentor",
+                    "domain": "growthmentor.com",
+                    "bestOf": "Marketing Mentorship",
+                    "verified": true,
+                    "popularity": "Medium",
+                    "feeStructure": "Subscription Model",
+                    "features": [
+                        "1-on-1 Calls",
+                        "Expert Network",
+                        "Startup Focus",
+                        "Async Advice",
+                        "Community"
+                    ],
+                    "avgRate": "$75-300/session",
+                    "paymentMethods": "Stripe"
+                },
+                {
+                    "name": "MarketerHire",
+                    "domain": "marketerhire.com",
+                    "bestOf": "Pre-Vetted Marketers",
+                    "verified": true,
+                    "popularity": "High",
+                    "feeStructure": "Hourly/Retainer",
+                    "features": [
+                        "3-Day Matching",
+                        "Fractional CMOs",
+                        "Specialized Roles",
+                        "Performance Guarantee",
+                        "Flexible"
+                    ],
+                    "avgRate": "$75-200/hr",
+                    "paymentMethods": "Bank Transfer"
+                },
+                {
+                    "name": "SEOClerks",
+                    "domain": "seoclerks.com",
+                    "bestOf": "SEO Services Marketplace",
+                    "verified": true,
+                    "popularity": "High",
+                    "feeStructure": "20% Fee",
+                    "features": [
+                        "SEO Gigs",
+                        "Link Building",
+                        "Audits",
+                        "Seller Levels",
+                        "Bulk Orders"
+                    ],
+                    "avgRate": "$5-500/service",
+                    "paymentMethods": "PayPal, Payoneer"
+                },
+                {
+                    "name": "CloudPeeps",
+                    "domain": "cloudpeeps.com",
+                    "bestOf": "Content & Marketing Pros",
+                    "verified": true,
+                    "popularity": "Medium",
+                    "feeStructure": "Subscription",
+                    "features": [
+                        "Curated Talent",
+                        "Content Strategy",
+                        "Social Media",
+                        "Email Marketing",
+                        "Startup Focus"
+                    ],
+                    "avgRate": "$50-150/hr",
+                    "paymentMethods": "Direct"
+                }
+            ]
+        },
+        {
+            "id": "virtual-assistant",
+            "name": "Virtual Assistants",
+            "icon": "👩‍💼",
+            "description": "Platforms for virtual assistants and administrative support professionals",
+            "platforms": [
+                {
+                    "name": "Belay",
+                    "domain": "belaysolutions.com",
+                    "bestOf": "US-Based Premium VAs",
+                    "verified": true,
+                    "popularity": "High",
+                    "feeStructure": "Monthly Retainer",
+                    "features": [
+                        "US Only",
+                        "Bookkeeping",
+                        "Social Media",
+                        "Dedicated VA",
+                        "Business Support"
+                    ],
+                    "avgRate": "$1500-3000/month",
+                    "paymentMethods": "Bank Transfer"
+                },
+                {
+                    "name": "Time Etc",
+                    "domain": "timeetc.com",
+                    "bestOf": "Experienced US/UK VAs",
+                    "verified": true,
+                    "popularity": "High",
+                    "feeStructure": "Hourly Packages",
+                    "features": [
+                        "10hr+ Experience",
+                        "Task Management",
+                        "Dedicated VA",
+                        "Rollover Hours",
+                        "Priority Support"
+                    ],
+                    "avgRate": "$25-45/hr",
+                    "paymentMethods": "Credit Card, Bank"
+                },
+                {
+                    "name": "Fancy Hands",
+                    "domain": "fancyhands.com",
+                    "bestOf": "Quick Task Delegation",
+                    "verified": true,
+                    "popularity": "Medium",
+                    "feeStructure": "Request-Based",
+                    "features": [
+                        "US Assistants",
+                        "Quick Tasks",
+                        "Phone Calls",
+                        "Research",
+                        "Browser Extension"
+                    ],
+                    "avgRate": "$25-65/month",
+                    "paymentMethods": "Credit Card"
+                },
+                {
+                    "name": "Zirtual",
+                    "domain": "zirtual.com",
+                    "bestOf": "Executive Assistants",
+                    "verified": true,
+                    "popularity": "High",
+                    "feeStructure": "Monthly Plans",
+                    "features": [
+                        "US College Grads",
+                        "Dedicated VA",
+                        "Calendar Management",
+                        "Travel Booking",
+                        "Inbox Management"
+                    ],
+                    "avgRate": "$398-798/month",
+                    "paymentMethods": "Credit Card"
+                },
+                {
+                    "name": "Boldly",
+                    "domain": "boldly.com",
+                    "bestOf": "Premium Executive Support",
+                    "verified": true,
+                    "popularity": "Medium",
+                    "feeStructure": "Subscription",
+                    "features": [
+                        "Fortune 500 Experience",
+                        "C-Suite Support",
+                        "Project Management",
+                        "US/Europe",
+                        "Premium Talent"
+                    ],
+                    "avgRate": "$2000-5000/month",
+                    "paymentMethods": "Bank Transfer"
+                }
+            ]
+        },
+        {
+            "id": "translation-language",
+            "name": "Translation & Language",
+            "icon": "🌍",
+            "description": "Platforms for translators, interpreters, and language professionals",
+            "platforms": [
+                {
+                    "name": "ProZ",
+                    "domain": "proz.com",
+                    "bestOf": "Largest Translator Network",
+                    "verified": true,
+                    "popularity": "Very High",
+                    "feeStructure": "Free/Pro Membership",
+                    "features": [
+                        "Job Board",
+                        "KudoZ Q&A",
+                        "BlueBoard Reviews",
+                        "Glossaries",
+                        "Training"
+                    ],
+                    "avgRate": "$0.05-0.25/word",
+                    "paymentMethods": "Direct"
+                },
+                {
+                    "name": "Gengo",
+                    "domain": "gengo.com",
+                    "bestOf": "Fast Translation at Scale",
+                    "verified": true,
+                    "popularity": "High",
+                    "feeStructure": "Per-Word Rate",
+                    "features": [
+                        "API Integration",
+                        "Quality Tiers",
+                        "70+ Languages",
+                        "Dashboard",
+                        "Enterprise"
+                    ],
+                    "avgRate": "$0.03-0.12/word",
+                    "paymentMethods": "PayPal, Payoneer"
+                },
+                {
+                    "name": "TranslatorsCafe",
+                    "domain": "translatorscafe.com",
+                    "bestOf": "Translation Community",
+                    "verified": true,
+                    "popularity": "High",
+                    "feeStructure": "Free Platform",
+                    "features": [
+                        "Job Postings",
+                        "Forum",
+                        "Dictionary",
+                        "Rates Database",
+                        "Specializations"
+                    ],
+                    "avgRate": "$0.04-0.20/word",
+                    "paymentMethods": "Direct"
+                },
+                {
+                    "name": "Smartling",
+                    "domain": "smartling.com",
+                    "bestOf": "Enterprise Translation",
+                    "verified": true,
+                    "popularity": "High",
+                    "feeStructure": "Enterprise Pricing",
+                    "features": [
+                        "TMS Platform",
+                        "Neural MT",
+                        "Workflow Automation",
+                        "Quality Metrics",
+                        "150+ Languages"
+                    ],
+                    "avgRate": "Enterprise Rates",
+                    "paymentMethods": "Enterprise"
+                },
+                {
+                    "name": "One Hour Translation",
+                    "domain": "onehourtranslation.com",
+                    "bestOf": "Fast Turnaround",
+                    "verified": true,
+                    "popularity": "Medium",
+                    "feeStructure": "Per-Word + Rush",
+                    "features": [
+                        "Quick Delivery",
+                        "Quality Guarantee",
+                        "100+ Languages",
+                        "API",
+                        "MT + Human"
+                    ],
+                    "avgRate": "$0.05-0.16/word",
+                    "paymentMethods": "PayPal, Credit Card"
+                }
+            ]
+        },
+        {
+            "id": "consulting-coaching",
+            "name": "Consulting & Coaching",
+            "icon": "🎯",
+            "description": "Platforms for consultants, coaches, and advisory professionals",
+            "platforms": [
+                {
+                    "name": "Clarity.fm",
+                    "domain": "clarity.fm",
+                    "bestOf": "Expert Phone Consultations",
+                    "verified": true,
+                    "popularity": "High",
+                    "feeStructure": "15% Platform Fee",
+                    "features": [
+                        "Per-Minute Billing",
+                        "Scheduling",
+                        "Ratings",
+                        "Call Recording",
+                        "Expert Profiles"
+                    ],
+                    "avgRate": "$1-20/minute",
+                    "paymentMethods": "PayPal"
+                },
+                {
+                    "name": "Coach.me",
+                    "domain": "coach.me",
+                    "bestOf": "Habit & Life Coaching",
+                    "verified": true,
+                    "popularity": "Medium",
+                    "feeStructure": "Subscription Split",
+                    "features": [
+                        "Habit Tracking",
+                        "Daily Check-ins",
+                        "Coaching Chat",
+                        "Goal Setting",
+                        "Community"
+                    ],
+                    "avgRate": "$25-100/week",
+                    "paymentMethods": "Stripe"
+                },
+                {
+                    "name": "GLG (Gerson Lehrman)",
+                    "domain": "glg.it",
+                    "bestOf": "Expert Network Consulting",
+                    "verified": true,
+                    "popularity": "Very High",
+                    "feeStructure": "Hourly Consulting",
+                    "features": [
+                        "Investment Research",
+                        "Phone Consults",
+                        "Surveys",
+                        "Expert Witnesses",
+                        "Fortune 500"
+                    ],
+                    "avgRate": "$200-1500/hr",
+                    "paymentMethods": "Bank Transfer"
+                },
+                {
+                    "name": "Maven",
+                    "domain": "maven.co",
+                    "bestOf": "Business Expert Calls",
+                    "verified": true,
+                    "popularity": "High",
+                    "feeStructure": "Hourly Rate",
+                    "features": [
+                        "Expert Matching",
+                        "Quick Scheduling",
+                        "Industry Insights",
+                        "Compliance",
+                        "Enterprise"
+                    ],
+                    "avgRate": "$200-1000/hr",
+                    "paymentMethods": "Bank Transfer"
+                },
+                {
+                    "name": "Intro",
+                    "domain": "intro.co",
+                    "bestOf": "Celebrity & Athlete Coaching",
+                    "verified": true,
+                    "popularity": "Medium",
+                    "feeStructure": "Per-Session",
+                    "features": [
+                        "Video Calls",
+                        "Famous Experts",
+                        "Personalized",
+                        "Gift Option",
+                        "Various Categories"
+                    ],
+                    "avgRate": "$50-1000/session",
+                    "paymentMethods": "Credit Card"
+                }
+            ]
+        }
+    ]
+}

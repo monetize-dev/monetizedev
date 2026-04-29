@@ -1,0 +1,764 @@
+{
+    "categories": [
+        {
+            "id": "influencer-marketing",
+            "name": "Promote Via Influencer (Influencer Marketing)",
+            "icon": "👥",
+            "description": "Connect with influencers to promote your brand authentically",
+            "platforms": [
+                {
+                    "name": "Upfluence",
+                    "domain": "upfluence.com",
+                    "bestOf": "Best Overall Influencer Platform",
+                    "verified": true,
+                    "popularity": "Extremely High",
+                    "pricingModel": "Custom Enterprise",
+                    "features": ["AI-Powered Matching", "Campaign Management", "Analytics Dashboard"],
+                    "minBudget": "$500/month"
+                },
+                {
+                    "name": "AspireIQ",
+                    "domain": "aspire.io",
+                    "bestOf": "Best for E-commerce Brands",
+                    "verified": true,
+                    "popularity": "Very High",
+                    "pricingModel": "Subscription",
+                    "features": ["Creator Marketplace", "Content Rights", "ROI Tracking"],
+                    "minBudget": "$1,000/month"
+                },
+                {
+                    "name": "Grin",
+                    "domain": "grin.co",
+                    "bestOf": "Best for DTC Brands",
+                    "verified": true,
+                    "popularity": "Very High",
+                    "pricingModel": "Annual License",
+                    "features": ["Relationship Management", "Product Seeding", "Reporting"],
+                    "minBudget": "$2,500/month"
+                },
+                {
+                    "name": "CreatorIQ",
+                    "domain": "creatoriq.com",
+                    "bestOf": "Best for Enterprise",
+                    "verified": true,
+                    "popularity": "High",
+                    "pricingModel": "Enterprise Custom",
+                    "features": ["Data-Driven Discovery", "Fraud Detection", "Multi-Platform"],
+                    "minBudget": "$5,000/month"
+                },
+                {
+                    "name": "Heepsy",
+                    "domain": "heepsy.com",
+                    "bestOf": "Best for Small Business",
+                    "verified": true,
+                    "popularity": "High",
+                    "pricingModel": "Monthly Plans",
+                    "features": ["Influencer Search", "Audience Analytics", "Lists & Exports"],
+                    "minBudget": "$49/month"
+                }
+            ]
+        },
+        {
+            "id": "app-promotion",
+            "name": "Promote Apps",
+            "icon": "📱",
+            "description": "Drive app installs and engagement with specialized networks",
+            "platforms": [
+                {
+                    "name": "Apple Search Ads",
+                    "domain": "searchads.apple.com",
+                    "bestOf": "Best for iOS Apps",
+                    "verified": true,
+                    "popularity": "Extremely High",
+                    "pricingModel": "CPT/CPA",
+                    "features": ["App Store Placement", "Keyword Targeting", "Attribution API"],
+                    "minBudget": "No Minimum"
+                },
+                {
+                    "name": "Google App Campaigns",
+                    "domain": "ads.google.com",
+                    "bestOf": "Best for Android Apps",
+                    "verified": true,
+                    "popularity": "Extremely High",
+                    "pricingModel": "CPI/CPA",
+                    "features": ["Cross-Network Reach", "Machine Learning", "Play Store Integration"],
+                    "minBudget": "$10/day"
+                },
+                {
+                    "name": "AppLovin",
+                    "domain": "applovin.com",
+                    "bestOf": "Best for Gaming Apps",
+                    "verified": true,
+                    "popularity": "Very High",
+                    "pricingModel": "CPI/CPM",
+                    "features": ["MAX Mediation", "AppDiscovery", "Analytics Suite"],
+                    "minBudget": "$1,000"
+                },
+                {
+                    "name": "ironSource",
+                    "domain": "is.com",
+                    "bestOf": "Best for Mobile Games",
+                    "verified": true,
+                    "popularity": "Very High",
+                    "pricingModel": "CPI/ROAS",
+                    "features": ["LevelPlay", "Aura Distribution", "Growth Intelligence"],
+                    "minBudget": "$500"
+                },
+                {
+                    "name": "Liftoff",
+                    "domain": "liftoff.io",
+                    "bestOf": "Best for User Quality",
+                    "verified": true,
+                    "popularity": "High",
+                    "pricingModel": "CPA/ROAS",
+                    "features": ["Programmatic UA", "Creative Studio", "Incrementality"],
+                    "minBudget": "$2,000"
+                }
+            ]
+        },
+        {
+            "id": "game-promotion",
+            "name": "Promote Games",
+            "icon": "🎮",
+            "description": "Specialized platforms for gaming user acquisition",
+            "platforms": [
+                {
+                    "name": "Unity Ads",
+                    "domain": "unity.com/products/unity-ads",
+                    "bestOf": "Best for Unity Games",
+                    "verified": true,
+                    "popularity": "Extremely High",
+                    "pricingModel": "CPI/CPM",
+                    "features": ["Playable Ads", "Rewarded Video", "Cross-Promo"],
+                    "minBudget": "$500"
+                },
+                {
+                    "name": "Mistplay",
+                    "domain": "mistplay.com",
+                    "bestOf": "Best for Android Games",
+                    "verified": true,
+                    "popularity": "Very High",
+                    "pricingModel": "CPI",
+                    "features": ["Loyalty Program", "Player Retention", "Engagement Rewards"],
+                    "minBudget": "$1,000"
+                },
+                {
+                    "name": "Chartboost",
+                    "domain": "chartboost.com",
+                    "bestOf": "Best for Interstitials",
+                    "verified": true,
+                    "popularity": "Very High",
+                    "pricingModel": "CPI/CPM",
+                    "features": ["Direct Deals", "Helium Mediation", "Creative Testing"],
+                    "minBudget": "$250"
+                },
+                {
+                    "name": "Mintegral",
+                    "domain": "mintegral.com",
+                    "bestOf": "Best for APAC Market",
+                    "verified": true,
+                    "popularity": "High",
+                    "pricingModel": "CPI/CPM",
+                    "features": ["Playturbo", "DMP Integration", "AI Optimization"],
+                    "minBudget": "$1,000"
+                },
+                {
+                    "name": "Vungle",
+                    "domain": "vungle.com",
+                    "bestOf": "Best for Video Ads",
+                    "verified": true,
+                    "popularity": "High",
+                    "pricingModel": "CPV/CPI",
+                    "features": ["HD Video Ads", "Playable Formats", "Creative Labs"],
+                    "minBudget": "$500"
+                }
+            ]
+        },
+        {
+            "id": "brand-awareness",
+            "name": "Brand Awareness",
+            "icon": "🌟",
+            "description": "Build brand recognition with premium display placements",
+            "platforms": [
+                {
+                    "name": "Taboola",
+                    "domain": "taboola.com",
+                    "bestOf": "Best for Content Discovery",
+                    "verified": true,
+                    "popularity": "Extremely High",
+                    "pricingModel": "CPC/vCPM",
+                    "features": ["Native Advertising", "Publisher Network", "Smart Bidding"],
+                    "minBudget": "$10/day"
+                },
+                {
+                    "name": "Outbrain",
+                    "domain": "outbrain.com",
+                    "bestOf": "Best for Premium Publishers",
+                    "verified": true,
+                    "popularity": "Extremely High",
+                    "pricingModel": "CPC",
+                    "features": ["Smartfeed", "Amplify Platform", "Native Video"],
+                    "minBudget": "$20/day"
+                },
+                {
+                    "name": "The Trade Desk",
+                    "domain": "thetradedesk.com",
+                    "bestOf": "Best for Omnichannel",
+                    "verified": true,
+                    "popularity": "Very High",
+                    "pricingModel": "CPM",
+                    "features": ["Unified ID 2.0", "Cross-Device", "CTV/OTT"],
+                    "minBudget": "$10,000"
+                },
+                {
+                    "name": "StackAdapt",
+                    "domain": "stackadapt.com",
+                    "bestOf": "Best for Native Display",
+                    "verified": true,
+                    "popularity": "High",
+                    "pricingModel": "CPM/CPC",
+                    "features": ["Multi-Channel", "Contextual Targeting", "Creative Studio"],
+                    "minBudget": "$5,000"
+                },
+                {
+                    "name": "Criteo",
+                    "domain": "criteo.com",
+                    "bestOf": "Best for Retargeting",
+                    "verified": true,
+                    "popularity": "Very High",
+                    "pricingModel": "CPC/CPM",
+                    "features": ["Dynamic Retargeting", "Commerce Media", "AI Engine"],
+                    "minBudget": "$1,000"
+                }
+            ]
+        },
+        {
+            "id": "crypto-promotion",
+            "name": "Promote Crypto Projects",
+            "icon": "₿",
+            "description": "Specialized networks for crypto and Web3 marketing",
+            "platforms": [
+                {
+                    "name": "Coinzilla",
+                    "domain": "coinzilla.com",
+                    "bestOf": "Best for Crypto Display",
+                    "verified": true,
+                    "popularity": "Very High",
+                    "pricingModel": "CPM/CPC",
+                    "features": ["Crypto Publishers", "Native Ads", "Press Releases"],
+                    "minBudget": "$100"
+                },
+                {
+                    "name": "Bitmedia",
+                    "domain": "bitmedia.io",
+                    "bestOf": "Best for BTC Payments",
+                    "verified": true,
+                    "popularity": "High",
+                    "pricingModel": "CPM/CPC/CPA",
+                    "features": ["Rich Media", "Retargeting", "Crypto Traffic"],
+                    "minBudget": "$100"
+                },
+                {
+                    "name": "Cointraffic",
+                    "domain": "cointraffic.io",
+                    "bestOf": "Best for NFT Projects",
+                    "verified": true,
+                    "popularity": "High",
+                    "pricingModel": "CPM/Flat Rate",
+                    "features": ["Exclusive Placements", "Banner Ads", "Newsletter Ads"],
+                    "minBudget": "$500"
+                },
+                {
+                    "name": "DOT Ads",
+                    "domain": "info.dot.io",
+                    "bestOf": "Best for Web3 Audience",
+                    "verified": true,
+                    "popularity": "Medium",
+                    "pricingModel": "CPM/CPC",
+                    "features": ["Wallet Targeting", "On-Chain Data", "Web3 Native"],
+                    "minBudget": "$1,000"
+                },
+                {
+                    "name": "Blockchain-Ads",
+                    "domain": "blockchain-ads.com",
+                    "bestOf": "Best for Token Projects",
+                    "verified": true,
+                    "popularity": "Medium",
+                    "pricingModel": "CPM/CPA",
+                    "features": ["Token Awareness", "DeFi Focus", "Crypto Traffic"],
+                    "minBudget": "$250"
+                }
+            ]
+        },
+        {
+            "id": "search-campaigns",
+            "name": "Search Campaigns",
+            "icon": "🔍",
+            "description": "Capture intent with search advertising platforms",
+            "platforms": [
+                {
+                    "name": "Google Ads Search",
+                    "domain": "ads.google.com",
+                    "bestOf": "Best Overall Search",
+                    "verified": true,
+                    "popularity": "Extremely High",
+                    "pricingModel": "CPC",
+                    "features": ["Keyword Planner", "Smart Bidding", "Responsive Ads"],
+                    "minBudget": "$1/day"
+                },
+                {
+                    "name": "Microsoft Advertising",
+                    "domain": "ads.microsoft.com",
+                    "bestOf": "Best for Bing/Edge",
+                    "verified": true,
+                    "popularity": "Very High",
+                    "pricingModel": "CPC",
+                    "features": ["LinkedIn Integration", "Audience Ads", "Import from Google"],
+                    "minBudget": "$5/day"
+                },
+                {
+                    "name": "Amazon Ads Sponsored",
+                    "domain": "advertising.amazon.com",
+                    "bestOf": "Best for E-commerce",
+                    "verified": true,
+                    "popularity": "Very High",
+                    "pricingModel": "CPC",
+                    "features": ["Product Targeting", "Brand Analytics", "A+ Content"],
+                    "minBudget": "$1/day"
+                },
+                {
+                    "name": "Apple Search Ads",
+                    "domain": "searchads.apple.com",
+                    "bestOf": "Best for App Store",
+                    "verified": true,
+                    "popularity": "High",
+                    "pricingModel": "CPT",
+                    "features": ["App Store Search", "Keyword Discovery", "Attribution"],
+                    "minBudget": "No Minimum"
+                },
+                {
+                    "name": "Yahoo Gemini",
+                    "domain": "gemini.yahoo.com",
+                    "bestOf": "Best for Yahoo Network",
+                    "verified": true,
+                    "popularity": "Medium",
+                    "pricingModel": "CPC/CPM",
+                    "features": ["Native + Search", "Mail Ads", "Video Search"],
+                    "minBudget": "$5/day"
+                }
+            ]
+        },
+        {
+            "id": "display-campaigns",
+            "name": "Display Campaigns",
+            "icon": "🖼️",
+            "description": "Visual advertising across premium publisher networks",
+            "platforms": [
+                {
+                    "name": "Google Display Network",
+                    "domain": "ads.google.com",
+                    "bestOf": "Best Reach",
+                    "verified": true,
+                    "popularity": "Extremely High",
+                    "pricingModel": "CPM/CPC/CPA",
+                    "features": ["3M+ Sites", "Smart Display", "In-Market Audiences"],
+                    "minBudget": "$1/day"
+                },
+                {
+                    "name": "DV360",
+                    "domain": "displayvideo.google.com",
+                    "bestOf": "Best for Enterprise",
+                    "verified": true,
+                    "popularity": "Very High",
+                    "pricingModel": "CPM",
+                    "features": ["Premium Inventory", "Cross-Exchange", "Unified Buying"],
+                    "minBudget": "$10,000/month"
+                },
+                {
+                    "name": "AdRoll",
+                    "domain": "adroll.com",
+                    "bestOf": "Best for SMBs",
+                    "verified": true,
+                    "popularity": "High",
+                    "pricingModel": "CPM/CPC",
+                    "features": ["Retargeting", "Email+Display", "AI Bidding"],
+                    "minBudget": "$25/day"
+                },
+                {
+                    "name": "MediaMath",
+                    "domain": "mediamath.com",
+                    "bestOf": "Best for Agencies",
+                    "verified": true,
+                    "popularity": "High",
+                    "pricingModel": "CPM",
+                    "features": ["Omnichannel DSP", "Brain Algorithm", "SOURCE Marketplace"],
+                    "minBudget": "$5,000"
+                },
+                {
+                    "name": "Xandr",
+                    "domain": "xandr.com",
+                    "bestOf": "Best for Video+Display",
+                    "verified": true,
+                    "popularity": "High",
+                    "pricingModel": "CPM/CPCV",
+                    "features": ["AT&T Data", "CTV Integration", "Curate Marketplace"],
+                    "minBudget": "$5,000"
+                }
+            ]
+        },
+        {
+            "id": "video-campaigns",
+            "name": "Video Campaigns",
+            "icon": "🎬",
+            "description": "Engage audiences with video advertising",
+            "platforms": [
+                {
+                    "name": "YouTube Ads",
+                    "domain": "ads.google.com",
+                    "bestOf": "Best Video Reach",
+                    "verified": true,
+                    "popularity": "Extremely High",
+                    "pricingModel": "CPV/CPM",
+                    "features": ["TrueView", "Bumper Ads", "Shorts Ads"],
+                    "minBudget": "$10/day"
+                },
+                {
+                    "name": "TikTok Ads",
+                    "domain": "ads.tiktok.com",
+                    "bestOf": "Best for Gen-Z",
+                    "verified": true,
+                    "popularity": "Extremely High",
+                    "pricingModel": "CPM/CPC/oCPM",
+                    "features": ["In-Feed Ads", "Spark Ads", "Hashtag Challenges"],
+                    "minBudget": "$50/day"
+                },
+                {
+                    "name": "Meta Video Ads",
+                    "domain": "business.facebook.com",
+                    "bestOf": "Best for Stories/Reels",
+                    "verified": true,
+                    "popularity": "Extremely High",
+                    "pricingModel": "CPM/CPC",
+                    "features": ["Reels Ads", "Story Ads", "In-Stream Video"],
+                    "minBudget": "$1/day"
+                },
+                {
+                    "name": "Snapchat Ads",
+                    "domain": "ads.snapchat.com",
+                    "bestOf": "Best for AR Video",
+                    "verified": true,
+                    "popularity": "High",
+                    "pricingModel": "CPM/oCPM",
+                    "features": ["Snap Ads", "Story Ads", "Spotlight Ads"],
+                    "minBudget": "$5/day"
+                },
+                {
+                    "name": "SpotX (Magnite)",
+                    "domain": "magnite.com",
+                    "bestOf": "Best for CTV/OTT",
+                    "verified": true,
+                    "popularity": "High",
+                    "pricingModel": "CPM/CPCV",
+                    "features": ["Connected TV", "Premium Video", "Programmatic"],
+                    "minBudget": "$5,000"
+                }
+            ]
+        },
+        {
+            "id": "app-campaigns",
+            "name": "App Campaigns (UAC)",
+            "icon": "📲",
+            "description": "Automated app install campaigns across networks",
+            "platforms": [
+                {
+                    "name": "Google App Campaigns",
+                    "domain": "ads.google.com",
+                    "bestOf": "Best Automation",
+                    "verified": true,
+                    "popularity": "Extremely High",
+                    "pricingModel": "CPI/CPA",
+                    "features": ["Cross-Network", "ML Optimization", "Asset Groups"],
+                    "minBudget": "$10/day"
+                },
+                {
+                    "name": "Meta App Ads",
+                    "domain": "business.facebook.com",
+                    "bestOf": "Best for Social Installs",
+                    "verified": true,
+                    "popularity": "Extremely High",
+                    "pricingModel": "CPI/CPA",
+                    "features": ["App Event Optimization", "Lookalike Audiences", "Automated Ads"],
+                    "minBudget": "$5/day"
+                },
+                {
+                    "name": "Adjust",
+                    "domain": "adjust.com",
+                    "bestOf": "Best for Attribution",
+                    "verified": true,
+                    "popularity": "Very High",
+                    "pricingModel": "Platform Fee",
+                    "features": ["MMP", "Fraud Prevention", "Analytics Suite"],
+                    "minBudget": "$500/month"
+                },
+                {
+                    "name": "Branch",
+                    "domain": "branch.io",
+                    "bestOf": "Best for Deep Linking",
+                    "verified": true,
+                    "popularity": "Very High",
+                    "pricingModel": "Platform Fee",
+                    "features": ["Universal Links", "Attribution", "Journeys"],
+                    "minBudget": "Custom"
+                },
+                {
+                    "name": "Singular",
+                    "domain": "singular.net",
+                    "bestOf": "Best for ROI Analytics",
+                    "verified": true,
+                    "popularity": "High",
+                    "pricingModel": "Platform Fee",
+                    "features": ["Cost Aggregation", "SKAdNetwork", "Creative Analytics"],
+                    "minBudget": "$500/month"
+                }
+            ]
+        },
+        {
+            "id": "performance-max",
+            "name": "Performance Max Campaigns",
+            "icon": "🚀",
+            "description": "AI-powered campaigns across all Google inventory",
+            "platforms": [
+                {
+                    "name": "Google Performance Max",
+                    "domain": "ads.google.com",
+                    "bestOf": "Best Overall PMax",
+                    "verified": true,
+                    "popularity": "Extremely High",
+                    "pricingModel": "CPA/ROAS",
+                    "features": ["All Google Channels", "AI Creative", "Smart Bidding"],
+                    "minBudget": "$10/day"
+                },
+                {
+                    "name": "Microsoft PMAX",
+                    "domain": "ads.microsoft.com",
+                    "bestOf": "Best for Microsoft Ecosystem",
+                    "verified": true,
+                    "popularity": "High",
+                    "pricingModel": "CPA/ROAS",
+                    "features": ["Bing+LinkedIn+Edge", "Automation", "Multimedia Ads"],
+                    "minBudget": "$10/day"
+                },
+                {
+                    "name": "Meta Advantage+",
+                    "domain": "business.facebook.com",
+                    "bestOf": "Best for Social Commerce",
+                    "verified": true,
+                    "popularity": "Very High",
+                    "pricingModel": "CPA/ROAS",
+                    "features": ["Advantage+ Shopping", "AI Targeting", "Dynamic Creative"],
+                    "minBudget": "$5/day"
+                },
+                {
+                    "name": "Amazon DSP",
+                    "domain": "advertising.amazon.com",
+                    "bestOf": "Best for Amazon Sellers",
+                    "verified": true,
+                    "popularity": "High",
+                    "pricingModel": "CPM/CPA",
+                    "features": ["Shopper Signals", "Streaming TV", "Audio Ads"],
+                    "minBudget": "$10,000"
+                },
+                {
+                    "name": "TikTok Smart+",
+                    "domain": "ads.tiktok.com",
+                    "bestOf": "Best for TikTok Automation",
+                    "verified": true,
+                    "popularity": "High",
+                    "pricingModel": "CPA",
+                    "features": ["Smart Performance", "Auto Creative", "Value Optimization"],
+                    "minBudget": "$50/day"
+                }
+            ]
+        },
+        {
+            "id": "shopping-campaigns",
+            "name": "Shopping Campaigns",
+            "icon": "🛒",
+            "description": "Product listing ads for e-commerce success",
+            "platforms": [
+                {
+                    "name": "Google Shopping",
+                    "domain": "ads.google.com",
+                    "bestOf": "Best for Product Ads",
+                    "verified": true,
+                    "popularity": "Extremely High",
+                    "pricingModel": "CPC",
+                    "features": ["Product Listing Ads", "Local Inventory", "Free Listings"],
+                    "minBudget": "$1/day"
+                },
+                {
+                    "name": "Microsoft Shopping",
+                    "domain": "ads.microsoft.com",
+                    "bestOf": "Best for Bing Shopping",
+                    "verified": true,
+                    "popularity": "High",
+                    "pricingModel": "CPC",
+                    "features": ["Product Ads", "Smart Shopping", "Audience Targeting"],
+                    "minBudget": "$5/day"
+                },
+                {
+                    "name": "Amazon Sponsored Products",
+                    "domain": "advertising.amazon.com",
+                    "bestOf": "Best for Amazon Sellers",
+                    "verified": true,
+                    "popularity": "Extremely High",
+                    "pricingModel": "CPC",
+                    "features": ["Product Targeting", "Automatic Campaigns", "Brand Analytics"],
+                    "minBudget": "$1/day"
+                },
+                {
+                    "name": "Meta Shops",
+                    "domain": "business.facebook.com",
+                    "bestOf": "Best for Social Shopping",
+                    "verified": true,
+                    "popularity": "Very High",
+                    "pricingModel": "CPC/CPM",
+                    "features": ["Instagram Shop", "Dynamic Ads", "Collection Ads"],
+                    "minBudget": "$1/day"
+                },
+                {
+                    "name": "Pinterest Shopping",
+                    "domain": "business.pinterest.com",
+                    "bestOf": "Best for Visual Discovery",
+                    "verified": true,
+                    "popularity": "High",
+                    "pricingModel": "CPC/CPM",
+                    "features": ["Product Pins", "Collections", "Shopping Spotlights"],
+                    "minBudget": "$5/day"
+                }
+            ]
+        },
+        {
+            "id": "discovery-campaigns",
+            "name": "Discovery Campaigns",
+            "icon": "✨",
+            "description": "Reach users discovering new content across platforms",
+            "platforms": [
+                {
+                    "name": "Google Discovery",
+                    "domain": "ads.google.com",
+                    "bestOf": "Best for Feed Ads",
+                    "verified": true,
+                    "popularity": "Extremely High",
+                    "pricingModel": "CPC/CPA",
+                    "features": ["Discover Feed", "YouTube Home", "Gmail Ads"],
+                    "minBudget": "$10/day"
+                },
+                {
+                    "name": "Taboola",
+                    "domain": "taboola.com",
+                    "bestOf": "Best for Content Discovery",
+                    "verified": true,
+                    "popularity": "Very High",
+                    "pricingModel": "CPC",
+                    "features": ["Native Widgets", "Video Discovery", "Attentive Audiences"],
+                    "minBudget": "$10/day"
+                },
+                {
+                    "name": "Outbrain",
+                    "domain": "outbrain.com",
+                    "bestOf": "Best for Premium Discovery",
+                    "verified": true,
+                    "popularity": "Very High",
+                    "pricingModel": "CPC",
+                    "features": ["Smartfeed", "Amplify", "Native Video"],
+                    "minBudget": "$20/day"
+                },
+                {
+                    "name": "Revcontent",
+                    "domain": "revcontent.com",
+                    "bestOf": "Best for Engagement",
+                    "verified": true,
+                    "popularity": "High",
+                    "pricingModel": "CPC/vCPM",
+                    "features": ["High-Quality Sites", "Native Widgets", "Viewability"],
+                    "minBudget": "$100"
+                },
+                {
+                    "name": "MGID",
+                    "domain": "mgid.com",
+                    "bestOf": "Best for Global Reach",
+                    "verified": true,
+                    "popularity": "High",
+                    "pricingModel": "CPC/CPM",
+                    "features": ["Native Advertising", "200+ Countries", "Smart Engine"],
+                    "minBudget": "$100"
+                }
+            ]
+        },
+        {
+            "id": "smart-campaigns",
+            "name": "Smart Campaigns",
+            "icon": "🤖",
+            "description": "Automated advertising for small businesses",
+            "platforms": [
+                {
+                    "name": "Google Smart Campaigns",
+                    "domain": "ads.google.com",
+                    "bestOf": "Best for Local Business",
+                    "verified": true,
+                    "popularity": "Extremely High",
+                    "pricingModel": "CPC",
+                    "features": ["Auto Targeting", "Google Maps", "Call Ads"],
+                    "minBudget": "$1/day"
+                },
+                {
+                    "name": "Meta Automated Ads",
+                    "domain": "business.facebook.com",
+                    "bestOf": "Best for Social Auto-Ads",
+                    "verified": true,
+                    "popularity": "Very High",
+                    "pricingModel": "CPC/CPM",
+                    "features": ["Advantage+ Creative", "Auto Placements", "Smart Budget"],
+                    "minBudget": "$1/day"
+                },
+                {
+                    "name": "LinkedIn Campaign Manager",
+                    "domain": "linkedin.com/campaignmanager",
+                    "bestOf": "Best for B2B",
+                    "verified": true,
+                    "popularity": "High",
+                    "pricingModel": "CPC/CPM",
+                    "features": ["Professional Audience", "Lead Gen Forms", "Account Targeting"],
+                    "minBudget": "$10/day"
+                },
+                {
+                    "name": "Twitter Ads",
+                    "domain": "ads.twitter.com",
+                    "bestOf": "Best for Real-Time",
+                    "verified": true,
+                    "popularity": "High",
+                    "pricingModel": "CPC/CPM/CPE",
+                    "features": ["Promoted Tweets", "Timeline Takeover", "Amplify"],
+                    "minBudget": "No Minimum"
+                },
+                {
+                    "name": "Pinterest Ads",
+                    "domain": "business.pinterest.com",
+                    "bestOf": "Best for Inspiration",
+                    "verified": true,
+                    "popularity": "High",
+                    "pricingModel": "CPC/CPM",
+                    "features": ["Idea Pins", "Auto-Targeting", "Shopping Ads"],
+                    "minBudget": "$5/day"
+                }
+            ]
+        }
+    ],
+    "stats": {
+        "totalPlatforms": 65,
+        "totalCategories": 13,
+        "globalSpend": "$800B+",
+        "avgROAS": "4.5x"
+    }
+}

@@ -1,0 +1,950 @@
+{
+    "stats": {
+        "totalPlatforms": 50,
+        "totalCategories": 10,
+        "globalPublishers": "600M+",
+        "avgRPM": "$2-25"
+    },
+    "categories": [
+        {
+            "id": "display-ad-networks",
+            "name": "Display Ad Networks",
+            "icon": "display",
+            "iconColor": "#F59E0B",
+            "description": "Banner and display advertising networks for websites and blogs",
+            "platforms": [
+                {
+                    "name": "Google AdSense",
+                    "domain": "adsense.google.com",
+                    "bestOf": "Largest Ad Network",
+                    "verified": true,
+                    "popularity": "Very High",
+                    "revenueModel": "68% Revenue Share",
+                    "features": [
+                        "Auto Ads",
+                        "Display",
+                        "In-feed",
+                        "In-article",
+                        "Matched Content"
+                    ],
+                    "requirements": "Quality Content",
+                    "paymentMethods": "Wire, Check, EFT"
+                },
+                {
+                    "name": "Ezoic",
+                    "domain": "ezoic.com",
+                    "bestOf": "AI-Optimized Ads",
+                    "verified": true,
+                    "popularity": "Very High",
+                    "revenueModel": "90% Revenue Share",
+                    "features": [
+                        "AI Optimization",
+                        "Speed Tools",
+                        "Video Player",
+                        "Leap",
+                        "Analytics"
+                    ],
+                    "requirements": "10K visits/month",
+                    "paymentMethods": "PayPal, Payoneer, Wire"
+                },
+                {
+                    "name": "Mediavine",
+                    "domain": "mediavine.com",
+                    "bestOf": "Premium Lifestyle Publishers",
+                    "verified": true,
+                    "popularity": "High",
+                    "revenueModel": "75% Revenue Share",
+                    "features": [
+                        "Video Ads",
+                        "Sidebar Ads",
+                        "In-Content",
+                        "Dashboard",
+                        "Support"
+                    ],
+                    "requirements": "50K sessions/month",
+                    "paymentMethods": "PayPal, Wire, ACH"
+                },
+                {
+                    "name": "AdThrive (Raptive)",
+                    "domain": "raptive.com",
+                    "bestOf": "Top-Tier Publishers",
+                    "verified": true,
+                    "popularity": "High",
+                    "revenueModel": "75%+ Revenue Share",
+                    "features": [
+                        "Video",
+                        "Premium Demand",
+                        "Page Speed",
+                        "SEO",
+                        "Support"
+                    ],
+                    "requirements": "100K pageviews/month",
+                    "paymentMethods": "Wire, PayPal"
+                },
+                {
+                    "name": "Monumetric",
+                    "domain": "monumetric.com",
+                    "bestOf": "Mid-Tier Publishers",
+                    "verified": true,
+                    "popularity": "High",
+                    "revenueModel": "70% Revenue Share",
+                    "features": [
+                        "Header Bidding",
+                        "Video",
+                        "Mobile",
+                        "Dashboard",
+                        "Optimization"
+                    ],
+                    "requirements": "10K pageviews/month",
+                    "paymentMethods": "PayPal, ACH"
+                }
+            ]
+        },
+        {
+            "id": "native-advertising",
+            "name": "Native Advertising",
+            "icon": "native",
+            "iconColor": "#3B82F6",
+            "description": "Content recommendation and native ad platforms",
+            "platforms": [
+                {
+                    "name": "Taboola",
+                    "domain": "taboola.com",
+                    "bestOf": "Largest Native Network",
+                    "verified": true,
+                    "popularity": "Very High",
+                    "revenueModel": "Revenue Share",
+                    "features": [
+                        "Content Recommendations",
+                        "Video",
+                        "Newsroom",
+                        "Feed",
+                        "Analytics"
+                    ],
+                    "requirements": "500K pageviews/month",
+                    "paymentMethods": "Wire Transfer"
+                },
+                {
+                    "name": "Outbrain",
+                    "domain": "outbrain.com",
+                    "bestOf": "Premium Native Ads",
+                    "verified": true,
+                    "popularity": "Very High",
+                    "revenueModel": "Revenue Share",
+                    "features": [
+                        "Smartfeed",
+                        "Video",
+                        "Native Display",
+                        "Carousel",
+                        "Amplify"
+                    ],
+                    "requirements": "3M pageviews/month",
+                    "paymentMethods": "Wire Transfer"
+                },
+                {
+                    "name": "MGID",
+                    "domain": "mgid.com",
+                    "bestOf": "Global Native Network",
+                    "verified": true,
+                    "popularity": "High",
+                    "revenueModel": "Revenue Share",
+                    "features": [
+                        "Widgets",
+                        "In-Content",
+                        "Smart Widget",
+                        "Video",
+                        "Push"
+                    ],
+                    "requirements": "No minimum",
+                    "paymentMethods": "PayPal, Wire, Payoneer"
+                },
+                {
+                    "name": "Revcontent",
+                    "domain": "revcontent.com",
+                    "bestOf": "Quality Native Traffic",
+                    "verified": true,
+                    "popularity": "High",
+                    "revenueModel": "80% Revenue Share",
+                    "features": [
+                        "Widgets",
+                        "API",
+                        "Video",
+                        "Infinite Scroll",
+                        "Exit Intent"
+                    ],
+                    "requirements": "50K visitors/month",
+                    "paymentMethods": "PayPal, Wire"
+                },
+                {
+                    "name": "Yahoo Gemini",
+                    "domain": "gemini.yahoo.com",
+                    "bestOf": "Yahoo/AOL Native",
+                    "verified": true,
+                    "popularity": "Medium",
+                    "revenueModel": "Revenue Share",
+                    "features": [
+                        "Native Ads",
+                        "Search Ads",
+                        "Mail Ads",
+                        "Video",
+                        "Audience"
+                    ],
+                    "requirements": "Apply",
+                    "paymentMethods": "Wire"
+                }
+            ]
+        },
+        {
+            "id": "video-ad-networks",
+            "name": "Video Ad Networks",
+            "icon": "video",
+            "iconColor": "#EF4444",
+            "description": "Video advertising and player monetization platforms",
+            "platforms": [
+                {
+                    "name": "JW Player",
+                    "domain": "jwplayer.com",
+                    "bestOf": "Premium Video Player",
+                    "verified": true,
+                    "popularity": "Very High",
+                    "revenueModel": "Revenue Share",
+                    "features": [
+                        "Video Player",
+                        "VAST/VPAID",
+                        "Analytics",
+                        "Recommendations",
+                        "Live"
+                    ],
+                    "requirements": "Apply",
+                    "paymentMethods": "Wire"
+                },
+                {
+                    "name": "Connatix",
+                    "domain": "connatix.com",
+                    "bestOf": "News Video Monetization",
+                    "verified": true,
+                    "popularity": "High",
+                    "revenueModel": "Revenue Share",
+                    "features": [
+                        "Video Player",
+                        "Contextual",
+                        "Outstream",
+                        "Stories",
+                        "Analytics"
+                    ],
+                    "requirements": "News Publishers",
+                    "paymentMethods": "Wire"
+                },
+                {
+                    "name": "Primis",
+                    "domain": "primis.tech",
+                    "bestOf": "Video Discovery",
+                    "verified": true,
+                    "popularity": "High",
+                    "revenueModel": "Revenue Share",
+                    "features": [
+                        "Video Discovery",
+                        "Floating Player",
+                        "In-Article",
+                        "Outstream",
+                        "CTV"
+                    ],
+                    "requirements": "Apply",
+                    "paymentMethods": "Wire"
+                },
+                {
+                    "name": "Teads",
+                    "domain": "teads.com",
+                    "bestOf": "Outstream Video Leader",
+                    "verified": true,
+                    "popularity": "High",
+                    "revenueModel": "CPM",
+                    "features": [
+                        "inRead Video",
+                        "Outstream",
+                        "Display",
+                        "Social",
+                        "CTV"
+                    ],
+                    "requirements": "Premium Publishers",
+                    "paymentMethods": "Wire"
+                },
+                {
+                    "name": "Ex.co (Playbuzz)",
+                    "domain": "ex.co",
+                    "bestOf": "Interactive Video",
+                    "verified": true,
+                    "popularity": "Medium",
+                    "revenueModel": "Revenue Share",
+                    "features": [
+                        "Video Player",
+                        "Interactive",
+                        "Stories",
+                        "Monetization",
+                        "Analytics"
+                    ],
+                    "requirements": "Apply",
+                    "paymentMethods": "Wire"
+                }
+            ]
+        },
+        {
+            "id": "blog-monetization",
+            "name": "Blogger & Website Owners",
+            "icon": "blog",
+            "iconColor": "#10B981",
+            "description": "Monetization platforms specifically for bloggers and content websites",
+            "platforms": [
+                {
+                    "name": "Carbon Ads",
+                    "domain": "carbonads.net",
+                    "bestOf": "Dev/Design Blogs",
+                    "verified": true,
+                    "popularity": "High",
+                    "revenueModel": "Premium CPM",
+                    "features": [
+                        "Non-Intrusive",
+                        "Tech Audience",
+                        "Quality Brands",
+                        "Fast Loading",
+                        "Ethical"
+                    ],
+                    "requirements": "Tech/Design Niche",
+                    "paymentMethods": "PayPal"
+                },
+                {
+                    "name": "BuySellAds",
+                    "domain": "buysellads.com",
+                    "bestOf": "Direct Ad Sales",
+                    "verified": true,
+                    "popularity": "High",
+                    "revenueModel": "75% Revenue Share",
+                    "features": [
+                        "Direct Deals",
+                        "Native",
+                        "Sponsored Content",
+                        "Email",
+                        "Podcasts"
+                    ],
+                    "requirements": "Quality Traffic",
+                    "paymentMethods": "PayPal, Wire"
+                },
+                {
+                    "name": "PropellerAds",
+                    "domain": "propellerads.com",
+                    "bestOf": "High Fill Rates",
+                    "verified": true,
+                    "popularity": "High",
+                    "revenueModel": "Revenue Share",
+                    "features": [
+                        "Push",
+                        "Onclick",
+                        "Interstitial",
+                        "In-Page Push",
+                        "Direct Link"
+                    ],
+                    "requirements": "No minimum",
+                    "paymentMethods": "PayPal, Payoneer, Wire"
+                },
+                {
+                    "name": "Infolinks",
+                    "domain": "infolinks.com",
+                    "bestOf": "In-Text Ads",
+                    "verified": true,
+                    "popularity": "Medium",
+                    "revenueModel": "Revenue Share",
+                    "features": [
+                        "InText",
+                        "InFold",
+                        "InTag",
+                        "InFrame",
+                        "InScreen"
+                    ],
+                    "requirements": "No minimum",
+                    "paymentMethods": "PayPal, Payoneer, Wire"
+                },
+                {
+                    "name": "Sovrn (formerly VigLink)",
+                    "domain": "sovrn.com",
+                    "bestOf": "Commerce + Display",
+                    "verified": true,
+                    "popularity": "High",
+                    "revenueModel": "Revenue Share",
+                    "features": [
+                        "Display",
+                        "Commerce Links",
+                        "Header Bidding",
+                        "Video",
+                        "API"
+                    ],
+                    "requirements": "Apply",
+                    "paymentMethods": "PayPal, Wire"
+                }
+            ]
+        },
+        {
+            "id": "news-portals",
+            "name": "News Portal Monetization",
+            "icon": "news",
+            "iconColor": "#6366F1",
+            "description": "Ad networks and tools for news websites and digital publishers",
+            "platforms": [
+                {
+                    "name": "Google Ad Manager",
+                    "domain": "admanager.google.com",
+                    "bestOf": "Enterprise Ad Server",
+                    "verified": true,
+                    "popularity": "Very High",
+                    "revenueModel": "Free + Premium",
+                    "features": [
+                        "Ad Serving",
+                        "Header Bidding",
+                        "Programmatic",
+                        "Video",
+                        "Mobile"
+                    ],
+                    "requirements": "Large Publishers",
+                    "paymentMethods": "Via AdSense/AdX"
+                },
+                {
+                    "name": "OpenX",
+                    "domain": "openx.com",
+                    "bestOf": "Premium Programmatic",
+                    "verified": true,
+                    "popularity": "High",
+                    "revenueModel": "Revenue Share",
+                    "features": [
+                        "Exchange",
+                        "Header Bidding",
+                        "Video",
+                        "CTV",
+                        "Identity"
+                    ],
+                    "requirements": "Premium Publishers",
+                    "paymentMethods": "Wire"
+                },
+                {
+                    "name": "PubMatic",
+                    "domain": "pubmatic.com",
+                    "bestOf": "SSP for Publishers",
+                    "verified": true,
+                    "popularity": "High",
+                    "revenueModel": "Revenue Share",
+                    "features": [
+                        "SSP",
+                        "Header Bidding",
+                        "Identity",
+                        "Video",
+                        "Mobile"
+                    ],
+                    "requirements": "Apply",
+                    "paymentMethods": "Wire"
+                },
+                {
+                    "name": "Index Exchange",
+                    "domain": "indexexchange.com",
+                    "bestOf": "Transparent Exchange",
+                    "verified": true,
+                    "popularity": "High",
+                    "revenueModel": "Revenue Share",
+                    "features": [
+                        "Exchange",
+                        "Header Bidding",
+                        "Identity Hub",
+                        "Video",
+                        "CTV"
+                    ],
+                    "requirements": "Premium Publishers",
+                    "paymentMethods": "Wire"
+                },
+                {
+                    "name": "Freestar",
+                    "domain": "freestar.com",
+                    "bestOf": "Full-Service Monetization",
+                    "verified": true,
+                    "popularity": "High",
+                    "revenueModel": "Revenue Share",
+                    "features": [
+                        "Header Bidding",
+                        "Video",
+                        "Consulting",
+                        "Analytics",
+                        "Optimization"
+                    ],
+                    "requirements": "10M pageviews/month",
+                    "paymentMethods": "Wire, PayPal"
+                }
+            ]
+        },
+        {
+            "id": "forum-community",
+            "name": "Forum & Community Monetization",
+            "icon": "forum",
+            "iconColor": "#8B5CF6",
+            "description": "Ad networks and monetization for forums, communities, and user-generated content sites",
+            "platforms": [
+                {
+                    "name": "Venatus",
+                    "domain": "venatus.com",
+                    "bestOf": "Gaming/Forums",
+                    "verified": true,
+                    "popularity": "High",
+                    "revenueModel": "Revenue Share",
+                    "features": [
+                        "Display",
+                        "Video",
+                        "Gaming Focus",
+                        "Header Bidding",
+                        "Direct"
+                    ],
+                    "requirements": "Gaming/Tech Sites",
+                    "paymentMethods": "Wire, PayPal"
+                },
+                {
+                    "name": "Playwire",
+                    "domain": "playwire.com",
+                    "bestOf": "Gaming Communities",
+                    "verified": true,
+                    "popularity": "High",
+                    "revenueModel": "55% Revenue Share",
+                    "features": [
+                        "RAMP Platform",
+                        "Video",
+                        "Display",
+                        "Direct Sales",
+                        "Gaming"
+                    ],
+                    "requirements": "500K pageviews/month",
+                    "paymentMethods": "Wire"
+                },
+                {
+                    "name": "Snigel",
+                    "domain": "snigel.com",
+                    "bestOf": "Tech Publishers",
+                    "verified": true,
+                    "popularity": "Medium",
+                    "revenueModel": "Revenue Share",
+                    "features": [
+                        "Header Bidding",
+                        "Video",
+                        "AdBlock Recovery",
+                        "Analytics",
+                        "Support"
+                    ],
+                    "requirements": "Apply",
+                    "paymentMethods": "Wire"
+                },
+                {
+                    "name": "Adsterra",
+                    "domain": "adsterra.com",
+                    "bestOf": "High CPM Alternative",
+                    "verified": true,
+                    "popularity": "High",
+                    "revenueModel": "Revenue Share",
+                    "features": [
+                        "Popunder",
+                        "Social Bar",
+                        "Native",
+                        "Banners",
+                        "Direct Links"
+                    ],
+                    "requirements": "No minimum",
+                    "paymentMethods": "PayPal, Wire, Crypto"
+                },
+                {
+                    "name": "HilltopAds",
+                    "domain": "hilltopads.com",
+                    "bestOf": "Forum Monetization",
+                    "verified": true,
+                    "popularity": "Medium",
+                    "revenueModel": "Revenue Share",
+                    "features": [
+                        "Popunder",
+                        "Video",
+                        "Direct Link",
+                        "Push",
+                        "In-Page"
+                    ],
+                    "requirements": "No minimum",
+                    "paymentMethods": "PayPal, Wire, Crypto"
+                }
+            ]
+        },
+        {
+            "id": "affiliate-networks",
+            "name": "Affiliate Networks",
+            "icon": "affiliate",
+            "iconColor": "#EC4899",
+            "description": "Affiliate marketing networks for content monetization",
+            "platforms": [
+                {
+                    "name": "Amazon Associates",
+                    "domain": "affiliate-program.amazon.com",
+                    "bestOf": "Largest Product Range",
+                    "verified": true,
+                    "popularity": "Very High",
+                    "revenueModel": "1-10% Commission",
+                    "features": [
+                        "Millions Products",
+                        "Native Ads",
+                        "OneLink",
+                        "SiteStripe",
+                        "Reports"
+                    ],
+                    "requirements": "Website/App",
+                    "paymentMethods": "Direct Deposit, Check, Gift Card"
+                },
+                {
+                    "name": "ShareASale",
+                    "domain": "shareasale.com",
+                    "bestOf": "Multi-Merchant Network",
+                    "verified": true,
+                    "popularity": "High",
+                    "revenueModel": "Varies",
+                    "features": [
+                        "6000+ Merchants",
+                        "Deep Linking",
+                        "API",
+                        "Reporting",
+                        "Tools"
+                    ],
+                    "requirements": "Website",
+                    "paymentMethods": "Check, Direct Deposit"
+                },
+                {
+                    "name": "CJ Affiliate",
+                    "domain": "cj.com",
+                    "bestOf": "Enterprise Affiliates",
+                    "verified": true,
+                    "popularity": "High",
+                    "revenueModel": "Varies",
+                    "features": [
+                        "Premium Brands",
+                        "Deep Linking",
+                        "Tracking",
+                        "Reporting",
+                        "APIs"
+                    ],
+                    "requirements": "Apply",
+                    "paymentMethods": "Direct Deposit, Check"
+                },
+                {
+                    "name": "Skimlinks",
+                    "domain": "skimlinks.com",
+                    "bestOf": "Auto-Affiliate Links",
+                    "verified": true,
+                    "popularity": "High",
+                    "revenueModel": "25% Commission Share",
+                    "features": [
+                        "Auto-Linking",
+                        "48K Merchants",
+                        "Editor Tools",
+                        "Reporting",
+                        "API"
+                    ],
+                    "requirements": "No minimum",
+                    "paymentMethods": "PayPal, Wire"
+                },
+                {
+                    "name": "Awin",
+                    "domain": "awin.com",
+                    "bestOf": "Global Affiliate Network",
+                    "verified": true,
+                    "popularity": "High",
+                    "revenueModel": "Varies",
+                    "features": [
+                        "Global Brands",
+                        "Cross-Device",
+                        "Tracking",
+                        "API",
+                        "Publisher Tools"
+                    ],
+                    "requirements": "Apply",
+                    "paymentMethods": "BACS, Wire, PayPal"
+                }
+            ]
+        },
+        {
+            "id": "push-notification",
+            "name": "Push Notification Ads",
+            "icon": "push",
+            "iconColor": "#14B8A6",
+            "description": "Push notification and subscription monetization platforms",
+            "platforms": [
+                {
+                    "name": "OneSignal",
+                    "domain": "onesignal.com",
+                    "bestOf": "Free Push Platform",
+                    "verified": true,
+                    "popularity": "Very High",
+                    "revenueModel": "Free + Paid",
+                    "features": [
+                        "Web Push",
+                        "Mobile Push",
+                        "Email",
+                        "SMS",
+                        "In-App"
+                    ],
+                    "requirements": "No minimum",
+                    "paymentMethods": "N/A (Tool)"
+                },
+                {
+                    "name": "PushEngage",
+                    "domain": "pushengage.com",
+                    "bestOf": "Easy Push Monetization",
+                    "verified": true,
+                    "popularity": "High",
+                    "revenueModel": "Subscription",
+                    "features": [
+                        "Web Push",
+                        "Segmentation",
+                        "Automation",
+                        "Analytics",
+                        "A/B Testing"
+                    ],
+                    "requirements": "No minimum",
+                    "paymentMethods": "N/A (Tool)"
+                },
+                {
+                    "name": "Subscribers",
+                    "domain": "subscribers.com",
+                    "bestOf": "Push Ad Network",
+                    "verified": true,
+                    "popularity": "Medium",
+                    "revenueModel": "CPM Revenue Share",
+                    "features": [
+                        "Push Monetization",
+                        "Native Ads",
+                        "Easy Setup",
+                        "Analytics",
+                        "Support"
+                    ],
+                    "requirements": "No minimum",
+                    "paymentMethods": "PayPal, Wire"
+                },
+                {
+                    "name": "Pushwoosh",
+                    "domain": "pushwoosh.com",
+                    "bestOf": "Enterprise Push",
+                    "verified": true,
+                    "popularity": "High",
+                    "revenueModel": "Subscription",
+                    "features": [
+                        "Cross-Platform",
+                        "Automation",
+                        "Segmentation",
+                        "Analytics",
+                        "API"
+                    ],
+                    "requirements": "No minimum",
+                    "paymentMethods": "N/A (Tool)"
+                },
+                {
+                    "name": "RollerAds",
+                    "domain": "rollerads.com",
+                    "bestOf": "Push Ad Network",
+                    "verified": true,
+                    "popularity": "High",
+                    "revenueModel": "Revenue Share",
+                    "features": [
+                        "Push Ads",
+                        "Onclick",
+                        "High CPM",
+                        "Real-Time Stats",
+                        "Global"
+                    ],
+                    "requirements": "No minimum",
+                    "paymentMethods": "PayPal, Wire, Crypto"
+                }
+            ]
+        },
+        {
+            "id": "email-monetization",
+            "name": "Email & Newsletter Monetization",
+            "icon": "email",
+            "iconColor": "#84CC16",
+            "description": "Monetize your email list and newsletters",
+            "platforms": [
+                {
+                    "name": "Beehiiv",
+                    "domain": "beehiiv.com",
+                    "bestOf": "Newsletter Platform",
+                    "verified": true,
+                    "popularity": "Very High",
+                    "revenueModel": "Built-in Ad Network",
+                    "features": [
+                        "Newsletter",
+                        "Ad Network",
+                        "Boosts",
+                        "Referrals",
+                        "Analytics"
+                    ],
+                    "requirements": "No minimum",
+                    "paymentMethods": "Stripe"
+                },
+                {
+                    "name": "Substack",
+                    "domain": "substack.com",
+                    "bestOf": "Paid Subscriptions",
+                    "verified": true,
+                    "popularity": "Very High",
+                    "revenueModel": "10% Fee",
+                    "features": [
+                        "Paid Newsletters",
+                        "Podcast",
+                        "Community",
+                        "App",
+                        "Notes"
+                    ],
+                    "requirements": "No minimum",
+                    "paymentMethods": "Stripe"
+                },
+                {
+                    "name": "ConvertKit",
+                    "domain": "convertkit.com",
+                    "bestOf": "Creator Email Marketing",
+                    "verified": true,
+                    "popularity": "High",
+                    "revenueModel": "Subscription",
+                    "features": [
+                        "Email",
+                        "Landing Pages",
+                        "Commerce",
+                        "Sponsorships",
+                        "Automation"
+                    ],
+                    "requirements": "No minimum",
+                    "paymentMethods": "Stripe"
+                },
+                {
+                    "name": "Paved",
+                    "domain": "paved.com",
+                    "bestOf": "Newsletter Sponsorships",
+                    "verified": true,
+                    "popularity": "High",
+                    "revenueModel": "Sponsor Matching",
+                    "features": [
+                        "Sponsor Marketplace",
+                        "Direct Deals",
+                        "Analytics",
+                        "Payments",
+                        "Templates"
+                    ],
+                    "requirements": "2K+ subscribers",
+                    "paymentMethods": "Wire, ACH"
+                },
+                {
+                    "name": "Sparkloop",
+                    "domain": "sparkloop.app",
+                    "bestOf": "Newsletter Growth",
+                    "verified": true,
+                    "popularity": "High",
+                    "revenueModel": "Per Referral",
+                    "features": [
+                        "Referral Program",
+                        "Partner Network",
+                        "Upscribe",
+                        "Analytics",
+                        "Automation"
+                    ],
+                    "requirements": "No minimum",
+                    "paymentMethods": "PayPal, Wire"
+                }
+            ]
+        },
+        {
+            "id": "paywall-subscription",
+            "name": "Paywall & Subscriptions",
+            "icon": "paywall",
+            "iconColor": "#F97316",
+            "description": "Subscription and paywall solutions for publishers",
+            "platforms": [
+                {
+                    "name": "Piano",
+                    "domain": "piano.io",
+                    "bestOf": "Enterprise Paywall",
+                    "verified": true,
+                    "popularity": "High",
+                    "revenueModel": "Platform Fee",
+                    "features": [
+                        "Paywall",
+                        "Subscriptions",
+                        "Analytics",
+                        "DMP",
+                        "Personalization"
+                    ],
+                    "requirements": "Enterprise",
+                    "paymentMethods": "Via Platform"
+                },
+                {
+                    "name": "Memberful",
+                    "domain": "memberful.com",
+                    "bestOf": "Simple Memberships",
+                    "verified": true,
+                    "popularity": "High",
+                    "revenueModel": "4.9% + Fee",
+                    "features": [
+                        "Memberships",
+                        "Paywalls",
+                        "Newsletters",
+                        "Podcasts",
+                        "WordPress"
+                    ],
+                    "requirements": "No minimum",
+                    "paymentMethods": "Stripe"
+                },
+                {
+                    "name": "Steady",
+                    "domain": "steadyhq.com",
+                    "bestOf": "European Publishers",
+                    "verified": true,
+                    "popularity": "Medium",
+                    "revenueModel": "10% Fee",
+                    "features": [
+                        "Memberships",
+                        "Donations",
+                        "Newsletter",
+                        "Embeds",
+                        "Community"
+                    ],
+                    "requirements": "No minimum",
+                    "paymentMethods": "Bank, PayPal"
+                },
+                {
+                    "name": "Pico",
+                    "domain": "pico.tools",
+                    "bestOf": "Modern Publisher Stack",
+                    "verified": true,
+                    "popularity": "Medium",
+                    "revenueModel": "Subscription",
+                    "features": [
+                        "Paywall",
+                        "Pop-ups",
+                        "Landing Pages",
+                        "Email",
+                        "Analytics"
+                    ],
+                    "requirements": "No minimum",
+                    "paymentMethods": "Stripe"
+                },
+                {
+                    "name": "LaterPay",
+                    "domain": "laterpay.net",
+                    "bestOf": "Micropayments",
+                    "verified": true,
+                    "popularity": "Medium",
+                    "revenueModel": "15% Fee",
+                    "features": [
+                        "Pay Later",
+                        "Subscriptions",
+                        "Time Passes",
+                        "Single Articles",
+                        "Integration"
+                    ],
+                    "requirements": "No minimum",
+                    "paymentMethods": "Via Platform"
+                }
+            ]
+        }
+    ]
+}

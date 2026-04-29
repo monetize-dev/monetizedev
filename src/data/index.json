@@ -1,0 +1,51 @@
+{
+    "name": "monetizedev",
+    "version": "1.0.0",
+    "lastUpdated": "2026-02-24",
+    "source": "https://monetizedev.com",
+    "description": "Comprehensive database of 500+ ad networks, monetization platforms, and digital creator tools",
+    "datasets": {
+        "ad-networks": {
+            "file": "ad-networks.json",
+            "description": "100+ ad networks across 25 categories with detailed info",
+            "records": "100+"
+        },
+        "content-creators": {
+            "file": "content-creators.json",
+            "description": "55 monetization platforms for content creators across 11 social platforms",
+            "records": 55
+        },
+        "developers": {
+            "file": "developers.json",
+            "description": "45 monetization platforms for app, game, web, and plugin developers",
+            "records": 45
+        },
+        "freelancers": {
+            "file": "freelancers.json",
+            "description": "50 freelance platforms across 10 skill categories",
+            "records": 50
+        },
+        "influencers": {
+            "file": "influencers.json",
+            "description": "50 tools and platforms for influencer brand deals and analytics",
+            "records": 50
+        },
+        "podcasts": {
+            "file": "podcasts.json",
+            "description": "50 podcast hosting, monetization, and production tools",
+            "records": 50
+        },
+        "publishers": {
+            "file": "publishers.json",
+            "description": "50 ad networks and monetization platforms for website publishers",
+            "records": 50
+        },
+        "advertisers": {
+            "file": "advertisers.json",
+            "description": "65 advertising platforms across 13 campaign types",
+            "records": 65
+        }
+    },
+    "totalRecords": "500+",
+    "license": "MIT"
+}
