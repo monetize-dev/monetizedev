@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://monetizedev.com/assets/images/favicon-32x32.png" alt="MonetizeDev Logo" width="80" />
+  <img src="https://monetizedev.com/assets/images/android-chrome-512x512.png" alt="MonetizeDev Logo" width="80" />
 
   <h1>monetizedev</h1>
 
